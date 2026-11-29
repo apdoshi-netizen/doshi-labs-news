@@ -1,13 +1,13 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T14:13:14.211617+00:00",
+  "generatedAt": "2026-11-29T17:49:14.009526+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
       "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’",
       "url": "https://www.wsj.com/economy/central-banking/ecb-saw-need-for-another-rate-hike-unless-inflation-outlook-improved-significantly-c9a68f2b",
-      "summary": "ECB signaled another rate hike possible unless inflation outlook improves significantly, a major policy signal.",
+      "summary": "ECB signaled another rate hike possible unless inflation outlook improves significantly, per account.",
       "storyKey": "ecb+hike+rate",
       "source": "WSJ"
     },
@@ -16,7 +16,7 @@
       "label": "Micro",
       "title": "Labor Deal Fends Off Strike Threat at Ports of L.A., Long Beach",
       "url": "https://www.wsj.com/logistics-report/labor-deal-fends-off-strike-threat-at-ports-of-l-a-long-beach-5d578a35",
-      "summary": "Labor agreement averts strike threat at Ports of Los Angeles and Long Beach, a concrete industry deal.",
+      "summary": "New labor deal averts strike threat at Ports of Los Angeles and Long Beach.",
       "storyKey": "deal+labor+ports",
       "source": "WSJ"
     },
@@ -25,7 +25,7 @@
       "label": "Op-Ed",
       "title": "Opinion | Investors Cheer Return of the Chip King",
       "url": "https://www.wsj.com/opinion/investors-cheer-return-of-the-chip-king-fc092103",
-      "summary": "Opinion argues investors are cheering the resurgence of a dominant chipmaker, a business-economics commentary.",
+      "summary": "Opinion column argues investors are cheering the return of the \"chip king\" amid AI trade.",
       "storyKey": "chip+king+nvidia",
       "source": "WSJ"
     },
@@ -34,17 +34,17 @@
       "label": "Tech",
       "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
       "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
-      "summary": "Biology is undermining investors' billion-dollar bets on AI-driven drug discovery, a consequential AI development.",
-      "storyKey": "ai+biology+drug",
+      "summary": "Biology is reportedly outsmarting investors who bet billions on AI-driven drug discovery.",
+      "storyKey": "ai+discovery+drug",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "Michigan’s Season Was Already a Catastrophe. Then Came Its Worst Nightmare.",
-      "url": "https://www.wsj.com/sports/football/michigan-ohio-state-kyle-whittingham-71300e26",
-      "summary": "Michigan's already disastrous football season worsens with an unexpected new setback, the top sports headline available.",
-      "storyKey": "football+michigan+season",
+      "title": "The Most Desperate Play in College Football: Begging for a Playoff Spot",
+      "url": "https://www.wsj.com/sports/football/college-football-playoff-coaches-6a075b4e",
+      "summary": "College football teams make desperate plays to beg for a playoff spot.",
+      "storyKey": "college+football+playoff",
       "source": "WSJ"
     }
   ],
