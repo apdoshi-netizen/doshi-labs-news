@@ -1,63 +1,52 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T17:31:20.813011+00:00",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T14:13:14.211617+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Saudi Engineer Accused of Bugging OpenAI to Be Released on $1 Million Bond",
-      "url": "https://www.wsj.com/tech/saudi-engineer-accused-of-bugging-openai-to-be-released-on-1-million-bond-954f048e",
-      "summary": "",
-      "storyKey": null,
+      "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’",
+      "url": "https://www.wsj.com/economy/central-banking/ecb-saw-need-for-another-rate-hike-unless-inflation-outlook-improved-significantly-c9a68f2b",
+      "summary": "ECB signaled another rate hike possible unless inflation outlook improves significantly, a major policy signal.",
+      "storyKey": "ecb+hike+rate",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Analog Devices Profit, Revenue Rise but Forecast Is Mixed",
-      "url": "https://www.wsj.com/business/earnings/analog-devices-profit-revenue-rise-as-industrial-data-center-demand-surges-3dfef138",
-      "summary": "Analog Devices reports rising profit and revenue but gives a mixed forecast for investors.",
-      "storyKey": "analog+devices+earnings",
+      "title": "Labor Deal Fends Off Strike Threat at Ports of L.A., Long Beach",
+      "url": "https://www.wsj.com/logistics-report/labor-deal-fends-off-strike-threat-at-ports-of-l-a-long-beach-5d578a35",
+      "summary": "Labor agreement averts strike threat at Ports of Los Angeles and Long Beach, a concrete industry deal.",
+      "storyKey": "deal+labor+ports",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Nvidia and Failing U.S. Export Controls",
-      "url": "https://www.wsj.com/opinion/nvidia-chips-u-s-export-controls-china-jensen-huang-c457c915",
-      "summary": "Opinion argues U.S. export controls on Nvidia chips are failing to curb China's AI ambitions.",
-      "storyKey": "controls+export+nvidia",
+      "title": "Opinion | Investors Cheer Return of the Chip King",
+      "url": "https://www.wsj.com/opinion/investors-cheer-return-of-the-chip-king-fc092103",
+      "summary": "Opinion argues investors are cheering the resurgence of a dominant chipmaker, a business-economics commentary.",
+      "storyKey": "chip+king+nvidia",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Cisco, OpenAI Launch Project to Safeguard Agentic AI",
-      "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
-      "summary": "Cisco and OpenAI launch a joint project to safeguard agentic AI systems from security risks.",
-      "storyKey": "agentic+cisco+openai",
+      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+      "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
+      "summary": "Biology is undermining investors' billion-dollar bets on AI-driven drug discovery, a consequential AI development.",
+      "storyKey": "ai+biology+drug",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "A Family Feud as Big as Texas Hangs Over Houston’s NFL Team",
-      "url": "https://www.wsj.com/sports/football/houston-texans-mcnair-family-feud-6ac45e98",
-      "summary": "A family ownership feud is reportedly roiling Houston's NFL franchise, raising governance concerns.",
-      "storyKey": "feud+houston+nfl",
+      "title": "Michigan’s Season Was Already a Catastrophe. Then Came Its Worst Nightmare.",
+      "url": "https://www.wsj.com/sports/football/michigan-ohio-state-kyle-whittingham-71300e26",
+      "summary": "Michigan's already disastrous football season worsens with an unexpected new setback, the top sports headline available.",
+      "storyKey": "football+michigan+season",
       "source": "WSJ"
     }
   ],
-  "research": [
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "A New Season of “What Should I Do With My Money?”",
-      "url": "https://podcasts.apple.com/us/podcast/a-new-season-of-what-should-i-do-with-my-money/id1466686717?i=1000804558462&uo=4",
-      "published": "2026-11-28T14:00:00+00:00",
-      "kind": "podcast",
-      "duration": "4 min",
-      "summary": "Morgan Stanley Wealth Management's “What Should I Do With My Money?” is back with a new season tackling more advanced topics like founder liquidity and accessing private markets. In this excerpt, client Gus and his longtime advisor Erik explain how they used an exchange fund to diversify his family's concentrated stock position while deferring taxes, and why they're now pairing it with a long-short strategy to harvest losses. Listen to the episode here."
-    }
-  ]
+  "research": []
 }
