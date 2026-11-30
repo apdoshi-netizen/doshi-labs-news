@@ -1,50 +1,50 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T17:49:14.009526+00:00",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T16:53:02.134105+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’",
-      "url": "https://www.wsj.com/economy/central-banking/ecb-saw-need-for-another-rate-hike-unless-inflation-outlook-improved-significantly-c9a68f2b",
-      "summary": "ECB signaled another rate hike possible unless inflation outlook improves significantly, per account.",
-      "storyKey": "ecb+hike+rate",
+      "title": "Bank of Japan’s Governor Signals Possible December Rate Hike",
+      "url": "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d",
+      "summary": "BoJ governor signals possible December rate hike, a major central bank policy shift affecting global markets.",
+      "storyKey": "boj+hike+rate",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Labor Deal Fends Off Strike Threat at Ports of L.A., Long Beach",
-      "url": "https://www.wsj.com/logistics-report/labor-deal-fends-off-strike-threat-at-ports-of-l-a-long-beach-5d578a35",
-      "summary": "New labor deal averts strike threat at Ports of Los Angeles and Long Beach.",
-      "storyKey": "deal+labor+ports",
+      "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
+      "url": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015",
+      "summary": "Targa Resources agrees to acquire Kinetik Holdings for $13.3 billion, a major energy sector M&A deal.",
+      "storyKey": "kinetik+targa",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Investors Cheer Return of the Chip King",
-      "url": "https://www.wsj.com/opinion/investors-cheer-return-of-the-chip-king-fc092103",
-      "summary": "Opinion column argues investors are cheering the return of the \"chip king\" amid AI trade.",
-      "storyKey": "chip+king+nvidia",
+      "title": "Opinion | The AI Revolution Has to Work for Everyone",
+      "url": "https://www.wsj.com/opinion/the-ai-revolution-has-to-work-for-everyone-c5a680ac",
+      "summary": "Opinion argues the AI revolution must benefit everyone, addressing economic impact and policy of AI boom.",
+      "storyKey": "ai+economy+revolution",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
-      "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
-      "summary": "Biology is reportedly outsmarting investors who bet billions on AI-driven drug discovery.",
-      "storyKey": "ai+discovery+drug",
+      "title": "Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
+      "url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a",
+      "summary": "Anthropic's Amodei calls for \"speed limits\" on self-improving AI, a major AI safety policy proposal.",
+      "storyKey": "ai+amodei+speedlimits",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Most Desperate Play in College Football: Begging for a Playoff Spot",
-      "url": "https://www.wsj.com/sports/football/college-football-playoff-coaches-6a075b4e",
-      "summary": "College football teams make desperate plays to beg for a playoff spot.",
-      "storyKey": "college+football+playoff",
+      "title": "The Super Bowl Champions Suddenly Have a Problem. It’s Their Quarterback.",
+      "url": "https://www.wsj.com/sports/football/sam-darnold-seattle-seahawks-drew-lock-6d94a9bd",
+      "summary": "Super Bowl champions face a quarterback problem, the day's most notable sports headline.",
+      "storyKey": "chiefs+problem+quarterback",
       "source": "WSJ"
     }
   ],

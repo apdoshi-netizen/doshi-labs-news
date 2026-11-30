@@ -1,31 +1,4 @@
 {
-  "2026-11-08": [
-    {
-      "title": "Bank of Canada Gov. Macklem Pledges to Proceed Carefully on Further Rate Increases",
-      "url": "https://www.wsj.com/economy/global/bank-of-canada-gov-macklem-pledges-to-proceed-carefully-on-further-rate-increases-a27c79ee",
-      "storyKey": "boc+pause+rate"
-    },
-    {
-      "title": "Germany’s DHL Group to Step Up Investments in Growth Push",
-      "url": "https://www.wsj.com/business/earnings/germanys-dhl-group-to-step-up-investments-in-growth-push-8a2c16ab",
-      "storyKey": "dhl+growth+investment"
-    },
-    {
-      "title": "Opinion | India’s Big Semiconductor Bet",
-      "url": "https://www.wsj.com/opinion/indias-big-semiconductor-bet-e0e60891",
-      "storyKey": "bet+india+semiconductor"
-    },
-    {
-      "title": "Bosch to Set Up Semiconductor Division to Cash in on Soaring Demand for Chips",
-      "url": "https://www.wsj.com/tech/bosch-to-set-up-semiconductor-division-to-cash-in-on-soaring-demand-for-chips-bb333692",
-      "storyKey": "bosch+division+semiconductor"
-    },
-    {
-      "title": "Notre Dame Is Back—and Just Took Down the No. 1 Team in the Country",
-      "url": "https://www.wsj.com/sports/football/notre-dame-cj-carr-952a9abf",
-      "storyKey": "dame+notre+upset"
-    }
-  ],
   "2026-11-09": [
     {
       "title": "China Producer Inflation Accelerates to Over Four-Year High",
@@ -588,10 +561,34 @@
       "storyKey": "college+football+playoff"
     }
   ],
+  "2026-11-30": [
+    {
+      "title": "Bank of Japan’s Governor Signals Possible December Rate Hike",
+      "url": "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d",
+      "storyKey": "boj+hike+rate"
+    },
+    {
+      "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
+      "url": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015",
+      "storyKey": "kinetik+targa"
+    },
+    {
+      "title": "Opinion | The AI Revolution Has to Work for Everyone",
+      "url": "https://www.wsj.com/opinion/the-ai-revolution-has-to-work-for-everyone-c5a680ac",
+      "storyKey": "ai+economy+revolution"
+    },
+    {
+      "title": "Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
+      "url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a",
+      "storyKey": "ai+amodei+speedlimits"
+    },
+    {
+      "title": "The Super Bowl Champions Suddenly Have a Problem. It’s Their Quarterback.",
+      "url": "https://www.wsj.com/sports/football/sam-darnold-seattle-seahawks-drew-lock-6d94a9bd",
+      "storyKey": "chiefs+problem+quarterback"
+    }
+  ],
   "_research": {
-    "2026-11-08": [
-      "https://podcasts.apple.com/us/podcast/rebuilding-resilience-in-americas-pharmaceutical-supply/id1456184829?i=1000800519739&uo=4"
-    ],
     "2026-11-09": [
       "https://podcasts.apple.com/us/podcast/us-midterms-fiscal-market-and-geopolitical/id1456184829?i=1000800784510&uo=4"
     ],
@@ -658,6 +655,7 @@
     "2026-11-28": [
       "https://podcasts.apple.com/us/podcast/a-new-season-of-what-should-i-do-with-my-money/id1466686717?i=1000804558462&uo=4"
     ],
-    "2026-11-29": []
+    "2026-11-29": [],
+    "2026-11-30": []
   }
 }
