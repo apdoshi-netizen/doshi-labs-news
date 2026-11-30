@@ -563,19 +563,9 @@
   ],
   "2026-11-30": [
     {
-      "title": "Bank of Japan’s Governor Signals Possible December Rate Hike",
-      "url": "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d",
-      "storyKey": "boj+hike+rate"
-    },
-    {
       "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
       "url": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015",
       "storyKey": "kinetik+targa"
-    },
-    {
-      "title": "Opinion | The AI Revolution Has to Work for Everyone",
-      "url": "https://www.wsj.com/opinion/the-ai-revolution-has-to-work-for-everyone-c5a680ac",
-      "storyKey": "ai+economy+revolution"
     },
     {
       "title": "Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
@@ -585,7 +575,7 @@
     {
       "title": "The Super Bowl Champions Suddenly Have a Problem. It’s Their Quarterback.",
       "url": "https://www.wsj.com/sports/football/sam-darnold-seattle-seahawks-drew-lock-6d94a9bd",
-      "storyKey": "chiefs+problem+quarterback"
+      "storyKey": "champions+quarterback+superbowl"
     }
   ],
   "_research": {

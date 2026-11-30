@@ -1,14 +1,14 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T16:53:02.134105+00:00",
+  "generatedAt": "2026-11-30T22:31:32.670490+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Bank of Japan’s Governor Signals Possible December Rate Hike",
-      "url": "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d",
-      "summary": "BoJ governor signals possible December rate hike, a major central bank policy shift affecting global markets.",
-      "storyKey": "boj+hike+rate",
+      "title": "",
+      "url": "",
+      "summary": "No WSJ pick today.",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
@@ -16,17 +16,17 @@
       "label": "Micro",
       "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
       "url": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015",
-      "summary": "Targa Resources agrees to acquire Kinetik Holdings for $13.3 billion, a major energy sector M&A deal.",
+      "summary": "Targa Resources to acquire Kinetik Holdings in $13.3 billion deal, expanding midstream energy footprint.",
       "storyKey": "kinetik+targa",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | The AI Revolution Has to Work for Everyone",
-      "url": "https://www.wsj.com/opinion/the-ai-revolution-has-to-work-for-everyone-c5a680ac",
-      "summary": "Opinion argues the AI revolution must benefit everyone, addressing economic impact and policy of AI boom.",
-      "storyKey": "ai+economy+revolution",
+      "title": "",
+      "url": "",
+      "summary": "No WSJ pick today.",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
@@ -34,7 +34,7 @@
       "label": "Tech",
       "title": "Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
       "url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a",
-      "summary": "Anthropic's Amodei calls for \"speed limits\" on self-improving AI, a major AI safety policy proposal.",
+      "summary": "Anthropic's Amodei calls for 'speed limits' on self-improving AI, raising industry safety and policy concerns.",
       "storyKey": "ai+amodei+speedlimits",
       "source": "WSJ"
     },
@@ -43,8 +43,8 @@
       "label": "Sports",
       "title": "The Super Bowl Champions Suddenly Have a Problem. It’s Their Quarterback.",
       "url": "https://www.wsj.com/sports/football/sam-darnold-seattle-seahawks-drew-lock-6d94a9bd",
-      "summary": "Super Bowl champions face a quarterback problem, the day's most notable sports headline.",
-      "storyKey": "chiefs+problem+quarterback",
+      "summary": "Super Bowl champions face a sudden problem centered on their quarterback's performance.",
+      "storyKey": "champions+quarterback+superbowl",
       "source": "WSJ"
     }
   ],
