@@ -1,31 +1,4 @@
 {
-  "2026-11-09": [
-    {
-      "title": "China Producer Inflation Accelerates to Over Four-Year High",
-      "url": "https://www.wsj.com/economy/china-producer-inflation-accelerates-to-over-four-year-high-a31d4985",
-      "storyKey": "china+inflation+producer"
-    },
-    {
-      "title": "Wendy’s Rejects $1.4 Billion Buyout Offer From Nelson Peltz’s Trian",
-      "url": "https://www.wsj.com/business/earnings/wendys-rejects-1-4-billion-buyout-offer-from-nelson-peltzs-trian-c97c7b0d",
-      "storyKey": "buyout+trian+wendy"
-    },
-    {
-      "title": "Opinion | Raise the Standards for Tax Return Preparers",
-      "url": "https://www.wsj.com/opinion/raise-the-standards-for-tax-return-preparers-fd6ed684",
-      "storyKey": "preparer+standards+tax"
-    },
-    {
-      "title": "Jensen Huang Doesn’t Believe in Succession Planning. It’s Become a Big Risk for Nvidia.",
-      "url": "https://www.wsj.com/tech/jensen-huang-doesnt-believe-in-succession-planning-its-become-a-big-risk-for-nvidia-abd9ea9d",
-      "storyKey": "nvidia+risk+succession"
-    },
-    {
-      "title": "Brock Purdy: The $265 Million Quarterback Who’s Somehow a Bargain",
-      "url": "https://www.wsj.com/sports/football/san-francisco-49ers-brock-purdy-3307b0af",
-      "storyKey": "contract+purdy+value"
-    }
-  ],
   "2026-11-10": [
     {
       "title": "Broad Price Pressures Firm Up Case for Fed Rate Increase in December",
@@ -578,10 +551,34 @@
       "storyKey": "champions+quarterback+superbowl"
     }
   ],
+  "2026-12-01": [
+    {
+      "title": "Jensen Speaks, Stocks Rise and Bond Yields Jump | Markets P.M. for Dec. 1",
+      "url": "https://www.wsj.com/finance/stocks/jensen-speaks-083137f4",
+      "storyKey": null
+    },
+    {
+      "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand",
+      "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4",
+      "storyKey": null
+    },
+    {
+      "title": "Opinion | Why Chuck Schumer Kept His Job",
+      "url": "https://www.wsj.com/opinion/chuck-schumer-senate-democratic-leader-chris-van-hollen-e6d43079",
+      "storyKey": null
+    },
+    {
+      "title": "OpenAI’s IPO Countdown Clock Is Ticking",
+      "url": "https://www.wsj.com/tech/ai/openais-ipo-countdown-clock-is-ticking-7e12436c",
+      "storyKey": null
+    },
+    {
+      "title": "The Baseball Lockout Is Coming. The Mets Went on a $700 Million Spree Anyway.",
+      "url": "https://www.wsj.com/sports/baseball/baseball-lockout-mets-steve-cohen-05b1b313",
+      "storyKey": null
+    }
+  ],
   "_research": {
-    "2026-11-09": [
-      "https://podcasts.apple.com/us/podcast/us-midterms-fiscal-market-and-geopolitical/id1456184829?i=1000800784510&uo=4"
-    ],
     "2026-11-10": [
       "https://podcasts.apple.com/us/podcast/a-stock-market-bottom-in-sight/id1466686717?i=1000800855238&uo=4"
     ],
@@ -646,6 +643,10 @@
       "https://podcasts.apple.com/us/podcast/a-new-season-of-what-should-i-do-with-my-money/id1466686717?i=1000804558462&uo=4"
     ],
     "2026-11-29": [],
-    "2026-11-30": []
+    "2026-11-30": [],
+    "2026-12-01": [
+      "https://podcasts.apple.com/us/podcast/can-robots-make-america-build-again/id1466686717?i=1000805146850&uo=4",
+      "https://podcasts.apple.com/us/podcast/former-speaker-of-the-house-paul-ryan-on-the/id1456184829?i=1000805106891&uo=4"
+    ]
   }
 }
