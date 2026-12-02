@@ -1,31 +1,4 @@
 {
-  "2026-11-10": [
-    {
-      "title": "Broad Price Pressures Firm Up Case for Fed Rate Increase in December",
-      "url": "https://www.wsj.com/economy/cpi-inflation-report-october-2026-369f8032",
-      "storyKey": "cpi+december+fed"
-    },
-    {
-      "title": "Anthropic to Seek $1.3 Trillion Valuation in IPO",
-      "url": "https://www.wsj.com/finance/stocks/anthropic-ipo-valuation-8337b669",
-      "storyKey": "anthropic+ipo"
-    },
-    {
-      "title": "Opinion | William Nordhaus Was a Great Teacher",
-      "url": "https://www.wsj.com/opinion/free-expression/william-nordhaus-was-a-great-teacher-a18ef0e6",
-      "storyKey": "economist+nordhaus"
-    },
-    {
-      "title": "How Hackers Steal Millions in AI Computing Power",
-      "url": "https://www.wsj.com/tech/ai/hackers-hunt-for-ais-most-valuable-commodity-computing-power-4c2054d5",
-      "storyKey": "ai+computing+hackers"
-    },
-    {
-      "title": "The Hotshot NFL Dealmaker Who Just Mortgaged His Team’s Future—Again",
-      "url": "https://www.wsj.com/sports/football/nfl-trade-deadline-jaguars-jordan-davis-13b1e8f4",
-      "storyKey": "dealmaker+mortgage+nfl"
-    }
-  ],
   "2026-11-11": [
     {
       "title": "Fed Forced to Confront Case for Bigger and Faster Rate Rises",
@@ -578,10 +551,34 @@
       "storyKey": null
     }
   ],
+  "2026-12-02": [
+    {
+      "title": "Eurozone Inflation Cools Quicker Than Expected",
+      "url": "https://www.wsj.com/economy/global/eurozone-inflation-cools-quicker-than-expected-852956f4",
+      "storyKey": "eurozone+inflation"
+    },
+    {
+      "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
+      "url": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b",
+      "storyKey": "ntech+veolia"
+    },
+    {
+      "title": "Opinion | How to Reform America’s Air-Traffic Control",
+      "url": "https://www.wsj.com/opinion/how-to-reform-americas-air-traffic-control-b8a3ed74",
+      "storyKey": "air+control+traffic"
+    },
+    {
+      "title": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+      "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+      "storyKey": "ai+amazon+chips"
+    },
+    {
+      "title": "He’s 6-Foot-5. He Can’t Dunk. But Nobody in the NBA Can Stop Him.",
+      "url": "https://www.wsj.com/sports/basketball/ty-jerome-grizzlies-954cf214",
+      "storyKey": "dunk+nba"
+    }
+  ],
   "_research": {
-    "2026-11-10": [
-      "https://podcasts.apple.com/us/podcast/a-stock-market-bottom-in-sight/id1466686717?i=1000800855238&uo=4"
-    ],
     "2026-11-11": [
       "https://podcasts.apple.com/us/podcast/playing-for-scale-the-future-of-sports-investing/id948913991?i=1000801144695&uo=4",
       "https://podcasts.apple.com/us/podcast/big-political-shift-narrow-economic-impact/id1466686717?i=1000801073394&uo=4"
@@ -647,6 +644,7 @@
     "2026-12-01": [
       "https://podcasts.apple.com/us/podcast/can-robots-make-america-build-again/id1466686717?i=1000805146850&uo=4",
       "https://podcasts.apple.com/us/podcast/former-speaker-of-the-house-paul-ryan-on-the/id1456184829?i=1000805106891&uo=4"
-    ]
+    ],
+    "2026-12-02": []
   }
 }

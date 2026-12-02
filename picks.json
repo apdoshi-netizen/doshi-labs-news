@@ -1,73 +1,52 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T23:50:07.897084+00:00",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T06:53:11.126317+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Jensen Speaks, Stocks Rise and Bond Yields Jump | Markets P.M. for Dec. 1",
-      "url": "https://www.wsj.com/finance/stocks/jensen-speaks-083137f4",
-      "summary": "",
-      "storyKey": null,
+      "title": "Eurozone Inflation Cools Quicker Than Expected",
+      "url": "https://www.wsj.com/economy/global/eurozone-inflation-cools-quicker-than-expected-852956f4",
+      "summary": "Eurozone inflation cooled faster than expected, bolstering case for ECB rate cuts.",
+      "storyKey": "eurozone+inflation",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand",
-      "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4",
-      "summary": "",
-      "storyKey": null,
+      "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
+      "url": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b",
+      "summary": "Veolia buys majority stake in China's N-Tech in a $218 million deal.",
+      "storyKey": "ntech+veolia",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Why Chuck Schumer Kept His Job",
-      "url": "https://www.wsj.com/opinion/chuck-schumer-senate-democratic-leader-chris-van-hollen-e6d43079",
-      "summary": "",
-      "storyKey": null,
+      "title": "Opinion | How to Reform America’s Air-Traffic Control",
+      "url": "https://www.wsj.com/opinion/how-to-reform-americas-air-traffic-control-b8a3ed74",
+      "summary": "Opinion argues for reforming America's air-traffic control system.",
+      "storyKey": "air+control+traffic",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "OpenAI’s IPO Countdown Clock Is Ticking",
-      "url": "https://www.wsj.com/tech/ai/openais-ipo-countdown-clock-is-ticking-7e12436c",
-      "summary": "",
-      "storyKey": null,
+      "title": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+      "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+      "summary": "Amazon unveils open-weight AI models paired with custom chips to run them.",
+      "storyKey": "ai+amazon+chips",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Baseball Lockout Is Coming. The Mets Went on a $700 Million Spree Anyway.",
-      "url": "https://www.wsj.com/sports/baseball/baseball-lockout-mets-steve-cohen-05b1b313",
-      "summary": "",
-      "storyKey": null,
+      "title": "He’s 6-Foot-5. He Can’t Dunk. But Nobody in the NBA Can Stop Him.",
+      "url": "https://www.wsj.com/sports/basketball/ty-jerome-grizzlies-954cf214",
+      "summary": "Profile of a 6-foot-5 NBA player who can't dunk but no one can stop him.",
+      "storyKey": "dunk+nba",
       "source": "WSJ"
     }
   ],
-  "research": [
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "Can Robots Make America Build Again?",
-      "url": "https://podcasts.apple.com/us/podcast/can-robots-make-america-build-again/id1466686717?i=1000805146850&uo=4",
-      "published": "2026-12-01T23:00:00+00:00",
-      "kind": "podcast",
-      "duration": "4 min",
-      "summary": "AI has an image problem in the U.S. Our Physical AI and Robotics Strategist Adam Jonas explains why robots might be AI’s best sales pitch yet. Listen to the episode here."
-    },
-    {
-      "firm": "J.P. Morgan",
-      "show": "Making Sense",
-      "title": "Former Speaker of the House Paul Ryan on the future of US economic resiliency",
-      "url": "https://podcasts.apple.com/us/podcast/former-speaker-of-the-house-paul-ryan-on-the/id1456184829?i=1000805106891&uo=4",
-      "published": "2026-12-01T18:45:00+00:00",
-      "kind": "podcast",
-      "duration": "10 min",
-      "summary": "Paul Ryan and J.P. Morgan's John Simmons discuss U.S. security and resilience, AI and the public-private investment needed to drive future growth."
-    }
-  ]
+  "research": []
 }
