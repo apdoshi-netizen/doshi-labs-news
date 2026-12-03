@@ -1,52 +1,73 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-03T04:59:35.319965+00:00",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T09:02:14.870389+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Treasury Yields Remain Elevated as Labor Data Comes In",
-      "url": "https://www.wsj.com/finance/jgb-yields-rise-across-curve-as-chip-stocks-jump-b8a71a50",
-      "summary": "Treasury yields stay elevated as new labor data signals continued economic resilience impacting rate expectations.",
-      "storyKey": "labor+treasury+yields",
+      "title": "Eurozone Jobless Rate Hits 6.6%, Adding to Signs of Economic Strain",
+      "url": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6",
+      "summary": "Eurozone unemployment rose to 6.6%, signaling deepening economic strain across the currency bloc.",
+      "storyKey": "eurozone+jobless",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
-      "url": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2",
-      "summary": "Safran negotiates to acquire night-vision maker Theon at a $4 billion valuation.",
-      "storyKey": "safran+theon",
+      "title": "Google to Invest $17 Billion in New Georgia Data-Center Campus",
+      "url": "https://www.wsj.com/politics/policy/google-to-invest-17-billion-in-new-georgia-data-center-campus-1710d215",
+      "summary": "Google will invest $17 billion to build a new data-center campus in Georgia.",
+      "storyKey": "datacenter+georgia+google",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | The Wrong Way to Shrink the Racial Wealth Gap",
-      "url": "https://www.wsj.com/opinion/the-wrong-way-to-shrink-the-racial-wealth-gap-01beb593",
-      "summary": "Opinion argues current policy approaches wrongly target closing the racial wealth gap.",
-      "storyKey": "gap+racial+wealth",
+      "title": "Opinion | The Talkies’ Lesson for AI",
+      "url": "https://www.wsj.com/opinion/the-talkies-lesson-for-ai-e46a33de",
+      "summary": "Op-ed draws parallels between the transition to talking pictures and today's AI-driven disruption.",
+      "storyKey": "ai+talkies",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "NSA Urges Immediate Cryptographic Upgrade, Citing AI and Quantum Advances",
-      "url": "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc",
-      "summary": "NSA urges immediate cryptographic upgrades citing advances in AI and quantum computing threats.",
-      "storyKey": "cryptography+nsa",
+      "title": "",
+      "url": "",
+      "summary": "No WSJ pick today.",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "A Leaner, Healthier Tiger Woods Is Making His Latest Comeback",
-      "url": "https://www.wsj.com/sports/golf/tiger-woods-masters-fd58d9d8",
-      "summary": "A leaner, healthier Tiger Woods attempts another comeback in professional golf.",
-      "storyKey": "comeback+tiger+woods",
+      "title": "Baseball Can’t Afford to Blow It All Up",
+      "url": "https://www.wsj.com/sports/baseball/baseball-cant-afford-to-blow-it-all-up-94e20a45",
+      "summary": "Column argues baseball's economics can't survive another full-scale labor shutdown and rebuild.",
+      "storyKey": "baseball+lockout",
       "source": "WSJ"
     }
   ],
-  "research": []
+  "research": [
+    {
+      "firm": "Goldman Sachs",
+      "show": "Exchanges",
+      "title": "How AI Is Reshaping the Workplace at Goldman Sachs",
+      "url": "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165&uo=4",
+      "published": "2026-12-02T13:00:00+00:00",
+      "kind": "podcast",
+      "duration": "30 min",
+      "summary": "Artificial intelligence (AI) is changing the nature of work at Goldman Sachs, say Chief Information Officer Marco Argenti and Global Head of Human Capital Management Jacqueline Arthur on the Exchanges podcast."
+    },
+    {
+      "firm": "Morgan Stanley",
+      "show": "Thoughts on the Market",
+      "title": "U.S.-China Tech Tensions Move Into New Territory",
+      "url": "https://podcasts.apple.com/us/podcast/u-s-china-tech-tensions-move-into-new-territory/id1466686717?i=1000805347218&uo=4",
+      "published": "2026-12-02T22:30:00+00:00",
+      "kind": "podcast",
+      "duration": "5 min",
+      "summary": "Our Head of Public Policy Research Ariana Salvatore examines what Washington’s efforts to curb China’s access to advanced technology could mean for both countries. Read more insights from Morgan Stanley."
+    }
+  ]
 }
