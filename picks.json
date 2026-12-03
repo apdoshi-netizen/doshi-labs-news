@@ -1,50 +1,50 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T06:53:11.126317+00:00",
+  "generatedAt": "2026-12-03T04:59:35.319965+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Eurozone Inflation Cools Quicker Than Expected",
-      "url": "https://www.wsj.com/economy/global/eurozone-inflation-cools-quicker-than-expected-852956f4",
-      "summary": "Eurozone inflation cooled faster than expected, bolstering case for ECB rate cuts.",
-      "storyKey": "eurozone+inflation",
+      "title": "Treasury Yields Remain Elevated as Labor Data Comes In",
+      "url": "https://www.wsj.com/finance/jgb-yields-rise-across-curve-as-chip-stocks-jump-b8a71a50",
+      "summary": "Treasury yields stay elevated as new labor data signals continued economic resilience impacting rate expectations.",
+      "storyKey": "labor+treasury+yields",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
-      "url": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b",
-      "summary": "Veolia buys majority stake in China's N-Tech in a $218 million deal.",
-      "storyKey": "ntech+veolia",
+      "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
+      "url": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2",
+      "summary": "Safran negotiates to acquire night-vision maker Theon at a $4 billion valuation.",
+      "storyKey": "safran+theon",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | How to Reform America’s Air-Traffic Control",
-      "url": "https://www.wsj.com/opinion/how-to-reform-americas-air-traffic-control-b8a3ed74",
-      "summary": "Opinion argues for reforming America's air-traffic control system.",
-      "storyKey": "air+control+traffic",
+      "title": "Opinion | The Wrong Way to Shrink the Racial Wealth Gap",
+      "url": "https://www.wsj.com/opinion/the-wrong-way-to-shrink-the-racial-wealth-gap-01beb593",
+      "summary": "Opinion argues current policy approaches wrongly target closing the racial wealth gap.",
+      "storyKey": "gap+racial+wealth",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them",
-      "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
-      "summary": "Amazon unveils open-weight AI models paired with custom chips to run them.",
-      "storyKey": "ai+amazon+chips",
+      "title": "NSA Urges Immediate Cryptographic Upgrade, Citing AI and Quantum Advances",
+      "url": "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc",
+      "summary": "NSA urges immediate cryptographic upgrades citing advances in AI and quantum computing threats.",
+      "storyKey": "cryptography+nsa",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "He’s 6-Foot-5. He Can’t Dunk. But Nobody in the NBA Can Stop Him.",
-      "url": "https://www.wsj.com/sports/basketball/ty-jerome-grizzlies-954cf214",
-      "summary": "Profile of a 6-foot-5 NBA player who can't dunk but no one can stop him.",
-      "storyKey": "dunk+nba",
+      "title": "A Leaner, Healthier Tiger Woods Is Making His Latest Comeback",
+      "url": "https://www.wsj.com/sports/golf/tiger-woods-masters-fd58d9d8",
+      "summary": "A leaner, healthier Tiger Woods attempts another comeback in professional golf.",
+      "storyKey": "comeback+tiger+woods",
       "source": "WSJ"
     }
   ],
