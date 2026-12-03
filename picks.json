@@ -1,23 +1,23 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T09:02:14.870389+00:00",
+  "generatedAt": "2026-12-03T11:33:28.389548+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
       "title": "Eurozone Jobless Rate Hits 6.6%, Adding to Signs of Economic Strain",
       "url": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6",
-      "summary": "Eurozone unemployment rose to 6.6%, signaling deepening economic strain across the currency bloc.",
+      "summary": "Eurozone jobless rate climbs to 6.6%, signaling deepening economic strain across the bloc.",
       "storyKey": "eurozone+jobless",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Google to Invest $17 Billion in New Georgia Data-Center Campus",
-      "url": "https://www.wsj.com/politics/policy/google-to-invest-17-billion-in-new-georgia-data-center-campus-1710d215",
-      "summary": "Google will invest $17 billion to build a new data-center campus in Georgia.",
-      "storyKey": "datacenter+georgia+google",
+      "title": "BHP, Lundin Approve $8.7 Billion Copper Project in Argentina",
+      "url": "https://www.wsj.com/finance/commodities-futures/bhp-lundin-approve-8-7-billion-copper-project-in-argentina-6ab6c493",
+      "summary": "BHP and Lundin approve $8.7 billion copper project in Argentina, a major mining investment.",
+      "storyKey": "bhp+copper+lundin",
       "source": "WSJ"
     },
     {
@@ -25,26 +25,26 @@
       "label": "Op-Ed",
       "title": "Opinion | The Talkies’ Lesson for AI",
       "url": "https://www.wsj.com/opinion/the-talkies-lesson-for-ai-e46a33de",
-      "summary": "Op-ed draws parallels between the transition to talking pictures and today's AI-driven disruption.",
+      "summary": "Op-ed argues cinema's shift to talkies offers lessons for how AI will reshape industries.",
       "storyKey": "ai+talkies",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "",
-      "url": "",
-      "summary": "No WSJ pick today.",
-      "storyKey": null,
+      "title": "EU Says Meta Might Be Breaching Digital Services Act Over Scam Ad Risks",
+      "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5",
+      "summary": "EU says Meta may be breaching Digital Services Act over risks from scam advertisements.",
+      "storyKey": "dsa+eu+meta",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "Baseball Can’t Afford to Blow It All Up",
-      "url": "https://www.wsj.com/sports/baseball/baseball-cant-afford-to-blow-it-all-up-94e20a45",
-      "summary": "Column argues baseball's economics can't survive another full-scale labor shutdown and rebuild.",
-      "storyKey": "baseball+lockout",
+      "title": "The Baseball Reformer Fighting His Players for a Salary Cap",
+      "url": "https://www.wsj.com/sports/baseball/rob-manfred-mlb-lockout-699ea5b2",
+      "summary": "Profile on baseball reformer pushing for a salary cap against player opposition, a labor economics fight.",
+      "storyKey": "baseball+cap+salary",
       "source": "WSJ"
     }
   ],
