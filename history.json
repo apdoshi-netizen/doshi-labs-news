@@ -1,31 +1,4 @@
 {
-  "2026-11-12": [
-    {
-      "title": "Treasury Selloff Accelerates, European Bonds Follow Suit",
-      "url": "https://www.wsj.com/economy/central-banking/treasury-yields-rise-as-fed-rate-hike-expectations-remain-strong-401fed89",
-      "storyKey": "selloff+treasury"
-    },
-    {
-      "title": "KKR, Germany’s RWE Invest $16 Billion in U.K. Wind-Power Projects",
-      "url": "https://www.wsj.com/business/deals/rwe-kkr-join-forces-on-16-billion-of-u-k-wind-power-projects-4b489bce",
-      "storyKey": "kkr+rwe+windpower"
-    },
-    {
-      "title": "The Wealth Taxman Cometh",
-      "url": "https://www.wsj.com/opinion/free-expression/the-wealth-taxman-cometh-139d8beb",
-      "storyKey": "tax+wealth"
-    },
-    {
-      "title": "OpenAI to Bring Pierre Computer’s Code Storage to Codex Through Acquisition",
-      "url": "https://www.wsj.com/tech/ai/openai-to-bring-pierre-computers-code-storage-to-codex-through-acquisition-05f53582",
-      "storyKey": "acquisition+openai"
-    },
-    {
-      "title": "The Most Demanding, Difficult, Impossible to Replace Job in America: NFL Quarterback",
-      "url": "https://www.wsj.com/sports/football/quarterback-nfl-josh-allen-kirk-cousins-ae0bf4f8",
-      "storyKey": "nfl+quarterback"
-    }
-  ],
   "2026-11-13": [
     {
       "title": "Treasury Yields Lose Steam After Soft Producer Price Index",
@@ -578,10 +551,34 @@
       "storyKey": "baseball+cap+salary"
     }
   ],
+  "2026-12-04": [
+    {
+      "title": "India’s Central Bank Surprises With Outsized Rate Hike",
+      "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d",
+      "storyKey": "india+ratehike+rbi"
+    },
+    {
+      "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
+      "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02",
+      "storyKey": "apollo+capitalpower"
+    },
+    {
+      "title": "Opinion | Jensen Huang’s Capitol Hill Crucible",
+      "url": "https://www.wsj.com/opinion/jensen-huang-testimony-congress-nvidia-china-aa9ceba8",
+      "storyKey": "capitolhill+huang"
+    },
+    {
+      "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+      "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
+      "storyKey": "deepseek+models"
+    },
+    {
+      "title": "What to Know About the Baseball Lockout",
+      "url": "https://www.wsj.com/sports/baseball/major-league-baseball-lockout-1ca1b328",
+      "storyKey": null
+    }
+  ],
   "_research": {
-    "2026-11-12": [
-      "https://podcasts.apple.com/us/podcast/midterms-could-delay-the-ai-buildout-not-derail-it/id1466686717?i=1000801292062&uo=4"
-    ],
     "2026-11-13": [
       "https://podcasts.apple.com/us/podcast/from-ai-to-air-conditioning-the-power-boom-in-asia/id1466686717?i=1000801594719&uo=4"
     ],
@@ -645,6 +642,10 @@
     "2026-12-03": [
       "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165&uo=4",
       "https://podcasts.apple.com/us/podcast/u-s-china-tech-tensions-move-into-new-territory/id1466686717?i=1000805347218&uo=4"
+    ],
+    "2026-12-04": [
+      "https://podcasts.apple.com/us/podcast/the-importance-of-staying-invested-through-market-cycles/id948913991?i=1000805616756&uo=4",
+      "https://podcasts.apple.com/us/podcast/how-inflation-and-ai-could-shape-consumer-spending-in-2027/id1466686717?i=1000805568884&uo=4"
     ]
   }
 }
