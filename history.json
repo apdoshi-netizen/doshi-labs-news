@@ -553,28 +553,28 @@
   ],
   "2026-12-04": [
     {
-      "title": "India’s Central Bank Surprises With Outsized Rate Hike",
-      "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d",
-      "storyKey": "india+ratehike+rbi"
+      "title": "Who Is—and Who Isn’t—Getting the Biggest Piece of the Booming Economy",
+      "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+      "storyKey": null
     },
     {
-      "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
-      "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02",
-      "storyKey": "apollo+capitalpower"
+      "title": "Safran Agrees to $4 Billion Deal to Buy Night-Vision Goggle Maker Theon",
+      "url": "https://www.wsj.com/business/deals/safran-agrees-to-4-billion-deal-to-buy-night-vision-goggle-maker-theon-40798522",
+      "storyKey": null
     },
     {
-      "title": "Opinion | Jensen Huang’s Capitol Hill Crucible",
-      "url": "https://www.wsj.com/opinion/jensen-huang-testimony-congress-nvidia-china-aa9ceba8",
-      "storyKey": "capitolhill+huang"
+      "title": "Opinion | The Labor Tensions in Major League Baseball",
+      "url": "https://www.wsj.com/opinion/the-labor-tensions-in-major-league-baseball-be44575e",
+      "storyKey": null
     },
     {
-      "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
-      "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
-      "storyKey": "deepseek+models"
+      "title": "Wave-Powered Buoys Aim to Move Data Centers Out to Sea",
+      "url": "https://www.wsj.com/tech/wave-powered-buoys-aim-to-move-data-centers-out-to-sea-568fc7e2",
+      "storyKey": null
     },
     {
-      "title": "What to Know About the Baseball Lockout",
-      "url": "https://www.wsj.com/sports/baseball/major-league-baseball-lockout-1ca1b328",
+      "title": "The New Side-Hustle for College Football Stars: Airbnb Host",
+      "url": "https://www.wsj.com/sports/football/texas-tech-real-estate-airbnb-host-8c5a36f4",
       "storyKey": null
     }
   ],
@@ -644,8 +644,11 @@
       "https://podcasts.apple.com/us/podcast/u-s-china-tech-tensions-move-into-new-territory/id1466686717?i=1000805347218&uo=4"
     ],
     "2026-12-04": [
+      "https://podcasts.apple.com/us/podcast/dame-amanda-blancs-playbook-for-transformational-leadership/id1373320104?i=1000805716623&uo=4",
+      "https://podcasts.apple.com/us/podcast/why-ai-capex-will-impact-markets-beyond-tech-in-2027/id1683802600?i=1000805708152&uo=4",
       "https://podcasts.apple.com/us/podcast/the-importance-of-staying-invested-through-market-cycles/id948913991?i=1000805616756&uo=4",
-      "https://podcasts.apple.com/us/podcast/how-inflation-and-ai-could-shape-consumer-spending-in-2027/id1466686717?i=1000805568884&uo=4"
+      "https://podcasts.apple.com/us/podcast/how-inflation-and-ai-could-shape-consumer-spending-in-2027/id1466686717?i=1000805568884&uo=4",
+      "https://podcasts.apple.com/us/podcast/2027-equities-outlook-whats-driving-markets-and-whats-next/id1456184829?i=1000805629378&uo=4"
     ]
   }
 }

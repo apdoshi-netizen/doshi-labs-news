@@ -1,54 +1,74 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T05:56:21.205244+00:00",
+  "generatedAt": "2026-12-04T17:56:24.908532+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "India’s Central Bank Surprises With Outsized Rate Hike",
-      "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d",
-      "summary": "India's central bank surprised markets with a larger-than-expected interest rate hike.",
-      "storyKey": "india+ratehike+rbi",
+      "title": "Who Is—and Who Isn’t—Getting the Biggest Piece of the Booming Economy",
+      "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
-      "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02",
-      "summary": "Capital Power agrees to $9.8 billion takeover by Apollo and CPP Investments.",
-      "storyKey": "apollo+capitalpower",
+      "title": "Safran Agrees to $4 Billion Deal to Buy Night-Vision Goggle Maker Theon",
+      "url": "https://www.wsj.com/business/deals/safran-agrees-to-4-billion-deal-to-buy-night-vision-goggle-maker-theon-40798522",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Jensen Huang’s Capitol Hill Crucible",
-      "url": "https://www.wsj.com/opinion/jensen-huang-testimony-congress-nvidia-china-aa9ceba8",
-      "summary": "Opinion argues Jensen Huang faces a defining test before Congress over AI policy.",
-      "storyKey": "capitolhill+huang",
+      "title": "Opinion | The Labor Tensions in Major League Baseball",
+      "url": "https://www.wsj.com/opinion/the-labor-tensions-in-major-league-baseball-be44575e",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
-      "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
-      "summary": "DeepSeek may limit its most powerful AI models, citing cyberattack concerns.",
-      "storyKey": "deepseek+models",
+      "title": "Wave-Powered Buoys Aim to Move Data Centers Out to Sea",
+      "url": "https://www.wsj.com/tech/wave-powered-buoys-aim-to-move-data-centers-out-to-sea-568fc7e2",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "What to Know About the Baseball Lockout",
-      "url": "https://www.wsj.com/sports/baseball/major-league-baseball-lockout-1ca1b328",
+      "title": "The New Side-Hustle for College Football Stars: Airbnb Host",
+      "url": "https://www.wsj.com/sports/football/texas-tech-real-estate-airbnb-host-8c5a36f4",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
     }
   ],
   "research": [
+    {
+      "firm": "Goldman Sachs",
+      "show": "Talks at GS",
+      "title": "Dame Amanda Blanc’s Playbook for Transformational Leadership",
+      "url": "https://podcasts.apple.com/us/podcast/dame-amanda-blancs-playbook-for-transformational-leadership/id1373320104?i=1000805716623&uo=4",
+      "published": "2026-12-04T14:00:00+00:00",
+      "kind": "podcast",
+      "duration": "20 min",
+      "summary": "Dame Amanda Blanc took charge of Aviva during a global pandemic and had just 30 days to set a new direction. In this episode of Talks at GS with Anna Skoglund, Goldman Sachs’ co-head of investment banking in EMEA, she shares how leaders can navigate volatility, strengthen their organizations, and build confidence for long-term growth."
+    },
+    {
+      "firm": "Goldman Sachs",
+      "show": "The Markets",
+      "title": "Why AI Capex Will Impact Markets Beyond Tech in 2027",
+      "url": "https://podcasts.apple.com/us/podcast/why-ai-capex-will-impact-markets-beyond-tech-in-2027/id1683802600?i=1000805708152&uo=4",
+      "published": "2026-12-04T13:42:00+00:00",
+      "kind": "podcast",
+      "duration": "12 min",
+      "summary": "While markets have priced a strong likelihood of a 25-basis point rate hike next week, what the Federal Reserve does in 2027 is a harder question, says Anshul Sehgal co-head of Fixed Income, Currencies and Commodities in Goldman Sachs FICC and Equities. The path for rates, and the direction of markets, will ultimately rest on the magnitude of artificial intelligence (AI) capital spending next year, Sehgal says. Stock and bond investors are sharply divided on whether AI capex is sustainable, and if bearish news boosts the cost of borrowing, that sentiment could be self-fulfilling, he argues. Sehgal is bullish on AI stocks, favoring the neo-clouds but paired with a long duration bond hedge."
+    },
     {
       "firm": "Goldman Sachs",
       "show": "Exchanges",
@@ -68,6 +88,16 @@
       "kind": "podcast",
       "duration": "11 min",
       "summary": "In this episode, recorded at the annual Morgan Stanley Global Consumer & Retail Conference, our analysts discuss how U.S. households and consumer companies are navigating an uncertain economy and where AI fits into the picture. Read more insights from Morgan Stanley."
+    },
+    {
+      "firm": "J.P. Morgan",
+      "show": "Making Sense",
+      "title": "2027 equities outlook: What’s driving markets and what’s next?",
+      "url": "https://podcasts.apple.com/us/podcast/2027-equities-outlook-whats-driving-markets-and-whats-next/id1456184829?i=1000805629378&uo=4",
+      "published": "2026-12-04T06:00:00+00:00",
+      "kind": "podcast",
+      "duration": "14 min",
+      "summary": "Equities may be heading for another year of gains, but the outlook is getting more complex. Join John Schlegel, head of the Global Data Assets and Alpha team, and Drew Tyler, global head of Market Intelligence, as they look ahead to 2027. They discuss the forces shaping markets — from consumer resiliency and AI investment to inflation, interest rates and a potential broadening beyond tech. They also discuss market themes to watch, including credit cards and cybersecurity."
     }
   ]
 }
