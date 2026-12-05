@@ -1,23 +1,23 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T14:19:48.217781+00:00",
+  "generatedAt": "2026-12-05T17:57:18.338329+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
       "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
       "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad",
-      "summary": "Fed to lead a busy week of global central bank rate decisions, setting tone for FX and bond markets.",
+      "summary": "Fed leads busy week of global central bank decisions, driving FX and bond market positioning.",
       "storyKey": "centralbanks+fed",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
-      "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02",
-      "summary": "Capital Power agrees to $9.8 billion takeover by Apollo and CPP Investments.",
-      "storyKey": "apollo+capitalpower",
+      "title": "Scotiabank Quarterly Earnings Rise With Fall in Credit-Loss Provision",
+      "url": "https://www.wsj.com/finance/banking/scotiabank-quarterly-earnings-rise-with-fall-in-credit-loss-provision-65ebbedb",
+      "summary": "Scotiabank quarterly earnings rose as credit-loss provisions declined.",
+      "storyKey": "earnings+scotiabank",
       "source": "WSJ"
     },
     {
@@ -25,7 +25,7 @@
       "label": "Op-Ed",
       "title": "Opinion | Congress Can Make a Deal on Tariffs",
       "url": "https://www.wsj.com/opinion/congress-can-make-a-deal-on-tariffs-fe7e4772",
-      "summary": "Column argues Congress can strike a bipartisan deal on tariff policy.",
+      "summary": "Op-ed argues Congress can strike a deal on tariffs policy.",
       "storyKey": "congress+tariffs",
       "source": "WSJ"
     },
@@ -43,7 +43,7 @@
       "label": "Sports",
       "title": "What the Baseball Lockout Is Really About",
       "url": "https://www.wsj.com/sports/baseball/what-the-baseball-lockout-is-really-about-2d8c6daa",
-      "summary": "Analysis explains the economic and labor issues driving the baseball lockout.",
+      "summary": "Analysis explains the underlying economic issues driving the baseball lockout.",
       "storyKey": "baseball+lockout",
       "source": "WSJ"
     }
