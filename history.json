@@ -1,31 +1,4 @@
 {
-  "2026-11-13": [
-    {
-      "title": "Treasury Yields Lose Steam After Soft Producer Price Index",
-      "url": "https://www.wsj.com/finance/jgb-yields-rise-after-selloff-in-u-s-treasurys-overnight-1eeb83e2",
-      "storyKey": "ppi+treasury+yields"
-    },
-    {
-      "title": "Nvidia-Backed Nscale Says It Needs Additional Financing Ahead of Planned IPO",
-      "url": "https://www.wsj.com/tech/nvidia-backed-nscale-says-it-needs-additional-financing-ahead-of-planned-ipo-58f4f8c1",
-      "storyKey": "financing+nscale+nvidia"
-    },
-    {
-      "title": "Opinion | Beware Socialism’s Moderate Makeover",
-      "url": "https://www.wsj.com/opinion/free-expression/beware-socialisms-moderate-makeover-be1126b6",
-      "storyKey": "makeover+moderate+socialism"
-    },
-    {
-      "title": "Widespread Microsoft Outage Roils Businesses, Governments",
-      "url": "https://www.wsj.com/tech/microsoft-working-to-fix-widespread-outage-8df67a4e",
-      "storyKey": "microsoft+outage"
-    },
-    {
-      "title": "The Top Yankees Executive at the Center of College Sports’ Big Fight",
-      "url": "https://www.wsj.com/sports/randy-levine-yankees-trump-protect-college-sports-act-6e118a2c",
-      "storyKey": "college+sports+yankees"
-    }
-  ],
   "2026-11-14": [
     {
       "title": "Bank of Canada Raised Rates to Mitigate Inflation Risk, Minutes Say",
@@ -578,10 +551,34 @@
       "storyKey": null
     }
   ],
+  "2026-12-05": [
+    {
+      "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
+      "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad",
+      "storyKey": "centralbanks+fed"
+    },
+    {
+      "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
+      "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02",
+      "storyKey": "apollo+capitalpower"
+    },
+    {
+      "title": "Opinion | Congress Can Make a Deal on Tariffs",
+      "url": "https://www.wsj.com/opinion/congress-can-make-a-deal-on-tariffs-fe7e4772",
+      "storyKey": "congress+tariffs"
+    },
+    {
+      "title": "Nvidia Should Not Be Too Big to Fail",
+      "url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea",
+      "storyKey": "nvidia+systemicrisk"
+    },
+    {
+      "title": "What the Baseball Lockout Is Really About",
+      "url": "https://www.wsj.com/sports/baseball/what-the-baseball-lockout-is-really-about-2d8c6daa",
+      "storyKey": "baseball+lockout"
+    }
+  ],
   "_research": {
-    "2026-11-13": [
-      "https://podcasts.apple.com/us/podcast/from-ai-to-air-conditioning-the-power-boom-in-asia/id1466686717?i=1000801594719&uo=4"
-    ],
     "2026-11-14": [
       "https://podcasts.apple.com/us/podcast/how-will-higher-than-expected-inflation-data-impact/id1683802600?i=1000801803950&uo=4",
       "https://podcasts.apple.com/us/podcast/can-ai-chip-demand-outrun-the-power-crunch/id1466686717?i=1000801816146&uo=4",
@@ -649,6 +646,9 @@
       "https://podcasts.apple.com/us/podcast/the-importance-of-staying-invested-through-market-cycles/id948913991?i=1000805616756&uo=4",
       "https://podcasts.apple.com/us/podcast/how-inflation-and-ai-could-shape-consumer-spending-in-2027/id1466686717?i=1000805568884&uo=4",
       "https://podcasts.apple.com/us/podcast/2027-equities-outlook-whats-driving-markets-and-whats-next/id1456184829?i=1000805629378&uo=4"
+    ],
+    "2026-12-05": [
+      "https://podcasts.apple.com/us/podcast/fixed-income-enters-2027-on-firmer-footing/id1466686717?i=1000805768496&uo=4"
     ]
   }
 }
