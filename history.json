@@ -553,29 +553,29 @@
   ],
   "2026-12-06": [
     {
-      "title": "Experienced Workers Are Winning in America’s AI Economy | The 10-Point for Dec. 6",
-      "url": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398",
-      "storyKey": null
+      "title": "ECB’s Lane Says Financial Tightening May Ease Need For Rate Rises",
+      "url": "https://www.wsj.com/economy/global/ecbs-lane-says-financial-tightening-may-ease-need-for-rate-rises-7772bf4b",
+      "storyKey": "ecb+lane+tightening"
     },
     {
       "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
       "url": "https://www.wsj.com/us-news/law/nvidia-investigation-who-is-joon-kim-60081d11",
-      "storyKey": null
+      "storyKey": "investigation+lawyer+nvidia"
     },
     {
-      "title": "Opinion | Canada’s Broken Healthcare System Isn’t Worth Envying",
-      "url": "https://www.wsj.com/opinion/canadas-broken-healthcare-system-isnt-worth-envying-c3e9aefd",
-      "storyKey": null
+      "title": "Opinion | Trump’s Tariffs Don’t Work",
+      "url": "https://www.wsj.com/opinion/trumps-tariffs-dont-work-8ca12115",
+      "storyKey": "column+tariffs+trump"
     },
     {
-      "title": "I Tried to Review Apple’s HomeView. I Ended Up in Smart-Home Hell.",
-      "url": "https://www.wsj.com/tech/personal-tech/apple-homeview-review-smart-home-1aa915fe",
-      "storyKey": null
+      "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
+      "url": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a",
+      "storyKey": "anthropic+openai+security"
     },
     {
-      "title": "The Bargain-Basement Team That Just Crashed the College Football Playoff",
-      "url": "https://www.wsj.com/sports/football/wake-forest-acc-championship-college-football-playoff-7d6be2fc",
-      "storyKey": null
+      "title": "The College Football Playoff Field Is Set. Here’s What You Need to Know.",
+      "url": "https://www.wsj.com/sports/football/the-college-football-playoff-field-is-set-heres-what-you-need-to-know-2b31457a",
+      "storyKey": "college+football+playoff"
     }
   ],
   "_research": {
