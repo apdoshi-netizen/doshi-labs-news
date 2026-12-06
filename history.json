@@ -1,31 +1,4 @@
 {
-  "2026-11-14": [
-    {
-      "title": "Bank of Canada Raised Rates to Mitigate Inflation Risk, Minutes Say",
-      "url": "https://www.wsj.com/economy/central-banking/bank-of-canada-raised-rates-to-mitigate-inflation-risk-minutes-say-1bece759",
-      "storyKey": null
-    },
-    {
-      "title": "Exclusive | Kevin Durant Lists U-Shaped Arizona House for $13.9 Million",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/kevin-durant-paradise-valley-arizona-home-0053e726",
-      "storyKey": null
-    },
-    {
-      "title": "Opinion | I Have a Beef With the Price of Steak",
-      "url": "https://www.wsj.com/opinion/free-expression/i-have-a-beef-with-the-price-of-steak-c37ae2b8",
-      "storyKey": null
-    },
-    {
-      "title": "What Jensen Huang’s Downfall Means for Big Tech",
-      "url": "https://www.wsj.com/tech/what-jensen-huangs-downfall-means-for-big-tech-9e6ca5df",
-      "storyKey": null
-    },
-    {
-      "title": "Baseball Digs In for a Long Winter",
-      "url": "https://www.wsj.com/sports/baseball/baseball-digs-in-for-a-long-winter-47746186",
-      "storyKey": null
-    }
-  ],
   "2026-11-15": [
     {
       "title": "Yen Slumps as Fed Rate-Hike Bets Boost Dollar",
@@ -578,12 +551,34 @@
       "storyKey": "baseball+lockout"
     }
   ],
+  "2026-12-06": [
+    {
+      "title": "Experienced Workers Are Winning in America’s AI Economy | The 10-Point for Dec. 6",
+      "url": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398",
+      "storyKey": null
+    },
+    {
+      "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
+      "url": "https://www.wsj.com/us-news/law/nvidia-investigation-who-is-joon-kim-60081d11",
+      "storyKey": null
+    },
+    {
+      "title": "Opinion | Canada’s Broken Healthcare System Isn’t Worth Envying",
+      "url": "https://www.wsj.com/opinion/canadas-broken-healthcare-system-isnt-worth-envying-c3e9aefd",
+      "storyKey": null
+    },
+    {
+      "title": "I Tried to Review Apple’s HomeView. I Ended Up in Smart-Home Hell.",
+      "url": "https://www.wsj.com/tech/personal-tech/apple-homeview-review-smart-home-1aa915fe",
+      "storyKey": null
+    },
+    {
+      "title": "The Bargain-Basement Team That Just Crashed the College Football Playoff",
+      "url": "https://www.wsj.com/sports/football/wake-forest-acc-championship-college-football-playoff-7d6be2fc",
+      "storyKey": null
+    }
+  ],
   "_research": {
-    "2026-11-14": [
-      "https://podcasts.apple.com/us/podcast/how-will-higher-than-expected-inflation-data-impact/id1683802600?i=1000801803950&uo=4",
-      "https://podcasts.apple.com/us/podcast/can-ai-chip-demand-outrun-the-power-crunch/id1466686717?i=1000801816146&uo=4",
-      "https://podcasts.apple.com/us/podcast/revving-the-etf-vehicle-roundhills-ceo-on-dram-next/id1456184829?i=1000801754981&uo=4"
-    ],
     "2026-11-15": [
       "https://podcasts.apple.com/us/podcast/financing-the-future-of-defense-admiral-pierre/id1456184829?i=1000802039471&uo=4"
     ],
@@ -649,6 +644,7 @@
     ],
     "2026-12-05": [
       "https://podcasts.apple.com/us/podcast/fixed-income-enters-2027-on-firmer-footing/id1466686717?i=1000805768496&uo=4"
-    ]
+    ],
+    "2026-12-06": []
   }
 }

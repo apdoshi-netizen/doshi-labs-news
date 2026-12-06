@@ -1,63 +1,52 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T17:57:18.338329+00:00",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T14:23:08.013607+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
-      "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad",
-      "summary": "Fed leads busy week of global central bank decisions, driving FX and bond market positioning.",
-      "storyKey": "centralbanks+fed",
+      "title": "Experienced Workers Are Winning in America’s AI Economy | The 10-Point for Dec. 6",
+      "url": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Scotiabank Quarterly Earnings Rise With Fall in Credit-Loss Provision",
-      "url": "https://www.wsj.com/finance/banking/scotiabank-quarterly-earnings-rise-with-fall-in-credit-loss-provision-65ebbedb",
-      "summary": "Scotiabank quarterly earnings rose as credit-loss provisions declined.",
-      "storyKey": "earnings+scotiabank",
+      "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
+      "url": "https://www.wsj.com/us-news/law/nvidia-investigation-who-is-joon-kim-60081d11",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Congress Can Make a Deal on Tariffs",
-      "url": "https://www.wsj.com/opinion/congress-can-make-a-deal-on-tariffs-fe7e4772",
-      "summary": "Op-ed argues Congress can strike a deal on tariffs policy.",
-      "storyKey": "congress+tariffs",
+      "title": "Opinion | Canada’s Broken Healthcare System Isn’t Worth Envying",
+      "url": "https://www.wsj.com/opinion/canadas-broken-healthcare-system-isnt-worth-envying-c3e9aefd",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Nvidia Should Not Be Too Big to Fail",
-      "url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea",
-      "summary": "Opinion warns Nvidia's dominance makes it a systemic risk, \"too big to fail.\"",
-      "storyKey": "nvidia+systemicrisk",
+      "title": "I Tried to Review Apple’s HomeView. I Ended Up in Smart-Home Hell.",
+      "url": "https://www.wsj.com/tech/personal-tech/apple-homeview-review-smart-home-1aa915fe",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "What the Baseball Lockout Is Really About",
-      "url": "https://www.wsj.com/sports/baseball/what-the-baseball-lockout-is-really-about-2d8c6daa",
-      "summary": "Analysis explains the underlying economic issues driving the baseball lockout.",
-      "storyKey": "baseball+lockout",
+      "title": "The Bargain-Basement Team That Just Crashed the College Football Playoff",
+      "url": "https://www.wsj.com/sports/football/wake-forest-acc-championship-college-football-playoff-7d6be2fc",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     }
   ],
-  "research": [
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "Fixed Income Enters 2027 on Firmer Footing",
-      "url": "https://podcasts.apple.com/us/podcast/fixed-income-enters-2027-on-firmer-footing/id1466686717?i=1000805768496&uo=4",
-      "published": "2026-12-04T21:00:00+00:00",
-      "kind": "podcast",
-      "duration": "4 min",
-      "summary": "After a year that tested every asset class, our Global Head of Fixed Income Research Andrew Sheets lays out a constructive view for bonds in 2027. Read more insights from Morgan Stanley."
-    }
-  ]
+  "research": []
 }
