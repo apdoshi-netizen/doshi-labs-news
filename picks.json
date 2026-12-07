@@ -1,50 +1,50 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T16:57:32.527118+00:00",
+  "generatedAt": "2026-12-07T22:50:44.988276+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Copper Trade Flow Flips to China From U.S.",
-      "url": "https://www.wsj.com/logistics-report/copper-trade-flow-flips-to-china-from-u-s-d0f16d0a",
-      "summary": "",
-      "storyKey": null,
+      "title": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation",
+      "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d",
+      "summary": "India's central bank delivered a jumbo rate hike, signaling serious commitment to fighting inflation.",
+      "storyKey": "india+ratehike+rbi",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Norwegian Budget Airline Norse Atlantic Files For Bankruptcy",
-      "url": "https://www.wsj.com/business/airlines/norwegian-budget-airline-norse-atlantic-files-for-bankruptcy-400335ef",
-      "summary": "",
-      "storyKey": null,
+      "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
+      "url": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995",
+      "summary": "SpaceX and Tesla called off talks for what would have been history's largest corporate merger.",
+      "storyKey": "merger+spacex+tesla",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | The Poor Are Getting Richer",
-      "url": "https://www.wsj.com/opinion/the-poor-are-getting-richer-652d7190",
-      "summary": "",
-      "storyKey": null,
+      "title": "Opinion | Don’t Mistake an Oil Shock for an Overheated Economy",
+      "url": "https://www.wsj.com/opinion/dont-mistake-an-oil-shock-for-an-overheated-economy-a144652a",
+      "summary": "Column argues current oil shock shouldn't be mistaken for signs of an overheated economy.",
+      "storyKey": "economy+oilshock",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "​​Practical Gifts From a Tech Columnist’s List",
-      "url": "https://www.wsj.com/tech/personal-tech/practical-gifts-from-a-tech-columnists-list-b083df67",
-      "summary": "",
-      "storyKey": null,
+      "title": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+      "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+      "summary": "Amazon unveils strategy pairing open-weight AI models with custom chips built to run them.",
+      "storyKey": "ai+amazon+chips",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "Miserable Michigan Fires Its Coach. Will Alabama’s Take the Job?",
-      "url": "https://www.wsj.com/sports/football/michigan-whittingham-alabama-deboer-71f4049c",
-      "summary": "",
-      "storyKey": null,
+      "title": "Star MLB Pitcher Found Guilty of Rigging Games",
+      "url": "https://www.wsj.com/sports/baseball/clase-trial-gambling-5bf39ca7",
+      "summary": "A star MLB pitcher was found guilty of rigging games, a major legal/integrity scandal.",
+      "storyKey": "mlb+pitcher+rigging",
       "source": "WSJ"
     }
   ],
