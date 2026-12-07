@@ -1,52 +1,63 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T17:52:04.783602+00:00",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T16:57:32.527118+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "ECB’s Lane Says Financial Tightening May Ease Need For Rate Rises",
-      "url": "https://www.wsj.com/economy/global/ecbs-lane-says-financial-tightening-may-ease-need-for-rate-rises-7772bf4b",
-      "summary": "ECB's Lane says financial tightening may reduce need for further rate increases, signaling policy flexibility.",
-      "storyKey": "ecb+lane+tightening",
+      "title": "Copper Trade Flow Flips to China From U.S.",
+      "url": "https://www.wsj.com/logistics-report/copper-trade-flow-flips-to-china-from-u-s-d0f16d0a",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
-      "url": "https://www.wsj.com/us-news/law/nvidia-investigation-who-is-joon-kim-60081d11",
-      "summary": "Lawyer faces difficult task investigating what happened at Nvidia amid ongoing controversy.",
-      "storyKey": "investigation+lawyer+nvidia",
+      "title": "Norwegian Budget Airline Norse Atlantic Files For Bankruptcy",
+      "url": "https://www.wsj.com/business/airlines/norwegian-budget-airline-norse-atlantic-files-for-bankruptcy-400335ef",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Trump’s Tariffs Don’t Work",
-      "url": "https://www.wsj.com/opinion/trumps-tariffs-dont-work-8ca12115",
-      "summary": "Opinion argues Trump's tariffs are ineffective, offering economic policy critique.",
-      "storyKey": "column+tariffs+trump",
+      "title": "Opinion | The Poor Are Getting Richer",
+      "url": "https://www.wsj.com/opinion/the-poor-are-getting-richer-652d7190",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
-      "url": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a",
-      "summary": "Anthropic and OpenAI tighten research access after an encryption threat emerges.",
-      "storyKey": "anthropic+openai+security",
+      "title": "​​Practical Gifts From a Tech Columnist’s List",
+      "url": "https://www.wsj.com/tech/personal-tech/practical-gifts-from-a-tech-columnists-list-b083df67",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The College Football Playoff Field Is Set. Here’s What You Need to Know.",
-      "url": "https://www.wsj.com/sports/football/the-college-football-playoff-field-is-set-heres-what-you-need-to-know-2b31457a",
-      "summary": "College Football Playoff field is officially set, detailing bracket and matchups.",
-      "storyKey": "college+football+playoff",
+      "title": "Miserable Michigan Fires Its Coach. Will Alabama’s Take the Job?",
+      "url": "https://www.wsj.com/sports/football/michigan-whittingham-alabama-deboer-71f4049c",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     }
   ],
-  "research": []
+  "research": [
+    {
+      "firm": "J.P. Morgan",
+      "show": "Making Sense",
+      "title": "2027 market outlook: Resilient markets, evolving risks",
+      "url": "https://podcasts.apple.com/us/podcast/2027-market-outlook-resilient-markets-evolving-risks/id1456184829?i=1000806203206&uo=4",
+      "published": "2026-12-07T16:15:39+00:00",
+      "kind": "podcast",
+      "duration": "54 min",
+      "summary": "What could shape global markets in 2027? J.P. Morgan Global Research analysts explore the growth outlook, persistent inflation and the path for central banks. They also discuss AI's evolving investment cycle and what it could mean across equities, rates, currencies, emerging markets, credit and commodities."
+    }
+  ]
 }

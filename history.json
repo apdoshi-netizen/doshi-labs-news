@@ -1,31 +1,4 @@
 {
-  "2026-11-15": [
-    {
-      "title": "Yen Slumps as Fed Rate-Hike Bets Boost Dollar",
-      "url": "https://www.wsj.com/economy/central-banking/yen-slumps-to-over-one-month-low-on-fed-hike-bets-fc05bf61",
-      "storyKey": null
-    },
-    {
-      "title": "SpaceX Plans More Than $74 Billion in Texas, Arizona Data-Center Investments",
-      "url": "https://www.wsj.com/business/spacex-plans-more-than-74-billion-in-texas-arizona-data-center-investments-b9ff4ba3",
-      "storyKey": null
-    },
-    {
-      "title": "Opinion | Stacy Keach Had a Head Made for Movies",
-      "url": "https://www.wsj.com/opinion/free-expression/stacy-keach-had-a-head-made-for-movies-401e8fbf",
-      "storyKey": null
-    },
-    {
-      "title": "Microsoft Service Restored After Widespread Outage, Company Says",
-      "url": "https://www.wsj.com/tech/microsoft-service-restored-after-outage-dddae34b",
-      "storyKey": null
-    },
-    {
-      "title": "The Stunning Comeback That Saved Arch Manning’s Season",
-      "url": "https://www.wsj.com/sports/football/arch-manning-texas-lsu-3ed5b2e6",
-      "storyKey": null
-    }
-  ],
   "2026-11-16": [
     {
       "title": "Japan’s Economy Contracts Amid Inflation Squeeze",
@@ -578,10 +551,34 @@
       "storyKey": "college+football+playoff"
     }
   ],
+  "2026-12-07": [
+    {
+      "title": "Copper Trade Flow Flips to China From U.S.",
+      "url": "https://www.wsj.com/logistics-report/copper-trade-flow-flips-to-china-from-u-s-d0f16d0a",
+      "storyKey": null
+    },
+    {
+      "title": "Norwegian Budget Airline Norse Atlantic Files For Bankruptcy",
+      "url": "https://www.wsj.com/business/airlines/norwegian-budget-airline-norse-atlantic-files-for-bankruptcy-400335ef",
+      "storyKey": null
+    },
+    {
+      "title": "Opinion | The Poor Are Getting Richer",
+      "url": "https://www.wsj.com/opinion/the-poor-are-getting-richer-652d7190",
+      "storyKey": null
+    },
+    {
+      "title": "​​Practical Gifts From a Tech Columnist’s List",
+      "url": "https://www.wsj.com/tech/personal-tech/practical-gifts-from-a-tech-columnists-list-b083df67",
+      "storyKey": null
+    },
+    {
+      "title": "Miserable Michigan Fires Its Coach. Will Alabama’s Take the Job?",
+      "url": "https://www.wsj.com/sports/football/michigan-whittingham-alabama-deboer-71f4049c",
+      "storyKey": null
+    }
+  ],
   "_research": {
-    "2026-11-15": [
-      "https://podcasts.apple.com/us/podcast/financing-the-future-of-defense-admiral-pierre/id1456184829?i=1000802039471&uo=4"
-    ],
     "2026-11-16": [],
     "2026-11-17": [
       "https://podcasts.apple.com/us/podcast/citadels-pablo-salame-on-risk-taking-leadership-and/id1373320104?i=1000802490970&uo=4",
@@ -645,6 +642,9 @@
     "2026-12-05": [
       "https://podcasts.apple.com/us/podcast/fixed-income-enters-2027-on-firmer-footing/id1466686717?i=1000805768496&uo=4"
     ],
-    "2026-12-06": []
+    "2026-12-06": [],
+    "2026-12-07": [
+      "https://podcasts.apple.com/us/podcast/2027-market-outlook-resilient-markets-evolving-risks/id1456184829?i=1000806203206&uo=4"
+    ]
   }
 }
