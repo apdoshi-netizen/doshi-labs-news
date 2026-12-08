@@ -1,31 +1,4 @@
 {
-  "2026-11-16": [
-    {
-      "title": "Japan’s Economy Contracts Amid Inflation Squeeze",
-      "url": "https://www.wsj.com/economy/japan-economy-contracts-for-first-time-in-four-quarters-468f74f5",
-      "storyKey": "economy+gdp+japan"
-    },
-    {
-      "title": "Quebecor Makes $21.96 Billion Bid for Telus in Canadian Telecom Deal",
-      "url": "https://www.wsj.com/business/deals/quebecor-proposes-combination-with-telus-a6b8a209",
-      "storyKey": "quebecor+telus"
-    },
-    {
-      "title": "Opinion | The Battle for Faster Cures at the FDA",
-      "url": "https://www.wsj.com/opinion/heidi-overton-fda-nominee-senate-gop-cc585f7e",
-      "storyKey": "cures+drug+fda"
-    },
-    {
-      "title": "California AG Accuses OpenAI of Misleading and Endangering the Public",
-      "url": "https://www.wsj.com/tech/ai/california-ag-accuses-openai-of-misleading-and-endangering-the-public-8e5c60d0",
-      "storyKey": "ag+california+openai"
-    },
-    {
-      "title": "The Dallas Cowboys Are Stuck in a Never-Ending Nightmare",
-      "url": "https://www.wsj.com/sports/football/dallas-cowboys-defense-c15c6558",
-      "storyKey": "cowboys+dallas"
-    }
-  ],
   "2026-11-17": [
     {
       "title": "Inside the Frenetic Month That Shook Wall Street’s AI Trade",
@@ -578,8 +551,34 @@
       "storyKey": "mlb+pitcher+rigging"
     }
   ],
+  "2026-12-08": [
+    {
+      "title": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More.",
+      "url": "https://www.wsj.com/economy/central-banking/fed-meeting-interest-rate-hike-0d2aefc9",
+      "storyKey": "fed+ratehike"
+    },
+    {
+      "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
+      "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02",
+      "storyKey": "apollo+capitalpower"
+    },
+    {
+      "title": "Opinion | Hochul: The Tax Hikes Will Continue Until Morale Improves",
+      "url": "https://www.wsj.com/opinion/free-expression/hochul-the-tax-hikes-will-continue-until-morale-improves-f51d6727",
+      "storyKey": "hochul+taxes"
+    },
+    {
+      "title": "Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software",
+      "url": "https://www.wsj.com/tech/microsoft-amazon-get-tighter-eu-scrutiny-over-cloud-software-1c1b9449",
+      "storyKey": "amazon+eu+microsoft"
+    },
+    {
+      "title": "If LeBron James Was Supposed to Take It Easy, No One Told Him",
+      "url": "https://www.wsj.com/sports/basketball/lebron-james-76ers-689870b1",
+      "storyKey": "james+lebron"
+    }
+  ],
   "_research": {
-    "2026-11-16": [],
     "2026-11-17": [
       "https://podcasts.apple.com/us/podcast/citadels-pablo-salame-on-risk-taking-leadership-and/id1373320104?i=1000802490970&uo=4",
       "https://podcasts.apple.com/us/podcast/2027-global-outlook-powered-by-ai-tested-by-oil/id1466686717?i=1000802358769&uo=4",
@@ -645,6 +644,9 @@
     "2026-12-06": [],
     "2026-12-07": [
       "https://podcasts.apple.com/us/podcast/2027-market-outlook-resilient-markets-evolving-risks/id1456184829?i=1000806203206&uo=4"
+    ],
+    "2026-12-08": [
+      "https://podcasts.apple.com/us/podcast/the-feds-final-pitch-before-a-market-rally/id1466686717?i=1000806401861&uo=4"
     ]
   }
 }
