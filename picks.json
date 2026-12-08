@@ -1,63 +1,52 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T16:41:08.352063+00:00",
+  "generatedAt": "2026-12-08T21:21:13.190516+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More.",
-      "url": "https://www.wsj.com/economy/central-banking/fed-meeting-interest-rate-hike-0d2aefc9",
-      "summary": "Fed set to raise rates; market debate shifts to how much further increases in the hiking cycle will go.",
-      "storyKey": "fed+ratehike",
+      "title": "Canada’s Trade Surplus Narrows in October With Drop in Aircraft, Gold Shipments",
+      "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
-      "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02",
-      "summary": "Capital Power agrees to $9.8 billion takeover by Apollo and CPP Investments, a major buyout deal.",
-      "storyKey": "apollo+capitalpower",
+      "title": "Nvidia Raised Doubts but Bayer Shows Flat Structures Work",
+      "url": "https://www.wsj.com/business/nvidia-raised-doubts-but-bayer-shows-flat-structures-work-b9003f38",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Hochul: The Tax Hikes Will Continue Until Morale Improves",
-      "url": "https://www.wsj.com/opinion/free-expression/hochul-the-tax-hikes-will-continue-until-morale-improves-f51d6727",
-      "summary": "Opinion piece argues New York's tax hikes under Hochul will keep escalating despite economic costs.",
-      "storyKey": "hochul+taxes",
+      "title": "Opinion | Buffett and Huang: The Best and Worst of American Business",
+      "url": "https://www.wsj.com/opinion/the-best-and-worst-of-american-business-6d545b71",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software",
-      "url": "https://www.wsj.com/tech/microsoft-amazon-get-tighter-eu-scrutiny-over-cloud-software-1c1b9449",
-      "summary": "EU regulators tighten scrutiny of Microsoft and Amazon over cloud software practices, raising antitrust stakes.",
-      "storyKey": "amazon+eu+microsoft",
+      "title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It",
+      "url": "https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "If LeBron James Was Supposed to Take It Easy, No One Told Him",
-      "url": "https://www.wsj.com/sports/basketball/lebron-james-76ers-689870b1",
-      "summary": "LeBron James continues playing at a high intensity despite expectations he would ease his workload.",
-      "storyKey": "james+lebron",
+      "title": "The Chess Kingpin Accused of Masterminding a $4 Billion Fraud",
+      "url": "https://www.wsj.com/sports/timur-turlov-chess-fide-sec-fraud-4b0f94f2",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     }
   ],
-  "research": [
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "The Fed’s Final Pitch Before a Market Rally?",
-      "url": "https://podcasts.apple.com/us/podcast/the-feds-final-pitch-before-a-market-rally/id1466686717?i=1000806401861&uo=4",
-      "published": "2026-12-07T23:00:00+00:00",
-      "kind": "podcast",
-      "duration": "5 min",
-      "summary": "Our CIO and Chief U.S. Equity Strategist Mike Wilson explains why this week’s Fed decision could be the final hurdle before U.S. stocks rebound. Read more insights from Morgan Stanley."
-    }
-  ]
+  "research": []
 }

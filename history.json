@@ -553,29 +553,29 @@
   ],
   "2026-12-08": [
     {
-      "title": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More.",
-      "url": "https://www.wsj.com/economy/central-banking/fed-meeting-interest-rate-hike-0d2aefc9",
-      "storyKey": "fed+ratehike"
+      "title": "Canada’s Trade Surplus Narrows in October With Drop in Aircraft, Gold Shipments",
+      "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685",
+      "storyKey": null
     },
     {
-      "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
-      "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02",
-      "storyKey": "apollo+capitalpower"
+      "title": "Nvidia Raised Doubts but Bayer Shows Flat Structures Work",
+      "url": "https://www.wsj.com/business/nvidia-raised-doubts-but-bayer-shows-flat-structures-work-b9003f38",
+      "storyKey": null
     },
     {
-      "title": "Opinion | Hochul: The Tax Hikes Will Continue Until Morale Improves",
-      "url": "https://www.wsj.com/opinion/free-expression/hochul-the-tax-hikes-will-continue-until-morale-improves-f51d6727",
-      "storyKey": "hochul+taxes"
+      "title": "Opinion | Buffett and Huang: The Best and Worst of American Business",
+      "url": "https://www.wsj.com/opinion/the-best-and-worst-of-american-business-6d545b71",
+      "storyKey": null
     },
     {
-      "title": "Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software",
-      "url": "https://www.wsj.com/tech/microsoft-amazon-get-tighter-eu-scrutiny-over-cloud-software-1c1b9449",
-      "storyKey": "amazon+eu+microsoft"
+      "title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It",
+      "url": "https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088",
+      "storyKey": null
     },
     {
-      "title": "If LeBron James Was Supposed to Take It Easy, No One Told Him",
-      "url": "https://www.wsj.com/sports/basketball/lebron-james-76ers-689870b1",
-      "storyKey": "james+lebron"
+      "title": "The Chess Kingpin Accused of Masterminding a $4 Billion Fraud",
+      "url": "https://www.wsj.com/sports/timur-turlov-chess-fide-sec-fraud-4b0f94f2",
+      "storyKey": null
     }
   ],
   "_research": {
@@ -645,8 +645,6 @@
     "2026-12-07": [
       "https://podcasts.apple.com/us/podcast/2027-market-outlook-resilient-markets-evolving-risks/id1456184829?i=1000806203206&uo=4"
     ],
-    "2026-12-08": [
-      "https://podcasts.apple.com/us/podcast/the-feds-final-pitch-before-a-market-rally/id1466686717?i=1000806401861&uo=4"
-    ]
+    "2026-12-08": []
   }
 }
