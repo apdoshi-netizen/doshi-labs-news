@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T21:21:13.190516+00:00",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T18:56:23.961314+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Canada’s Trade Surplus Narrows in October With Drop in Aircraft, Gold Shipments",
-      "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685",
+      "title": "Major U.S. Stock Indexes Down Ahead of Fed Decision",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -14,8 +14,8 @@
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Nvidia Raised Doubts but Bayer Shows Flat Structures Work",
-      "url": "https://www.wsj.com/business/nvidia-raised-doubts-but-bayer-shows-flat-structures-work-b9003f38",
+      "title": "Thyssenkrupp Shares Slip After Guidance Disappoints",
+      "url": "https://www.wsj.com/business/earnings/thyssenkrupp-slips-to-net-loss-despite-flat-sales-e199b8da",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -23,8 +23,8 @@
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Buffett and Huang: The Best and Worst of American Business",
-      "url": "https://www.wsj.com/opinion/the-best-and-worst-of-american-business-6d545b71",
+      "title": "Opinion | Closing the Racial Gap in Accredited Investing",
+      "url": "https://www.wsj.com/opinion/closing-the-racial-gap-in-accredited-investing-37a159b3",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -32,8 +32,8 @@
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It",
-      "url": "https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088",
+      "title": "Exclusive | A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean",
+      "url": "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -41,12 +41,53 @@
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Chess Kingpin Accused of Masterminding a $4 Billion Fraud",
-      "url": "https://www.wsj.com/sports/timur-turlov-chess-fide-sec-fraud-4b0f94f2",
+      "title": "How a Salary Cap Would Reshape Major League Baseball, in Charts",
+      "url": "https://www.wsj.com/sports/baseball/mlb-lockout-salary-cap-891d6e57",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
     }
   ],
-  "research": []
+  "research": [
+    {
+      "firm": "Goldman Sachs",
+      "show": "Exchanges",
+      "title": "Why Scale Matters More in an Uncertain Economy",
+      "url": "https://podcasts.apple.com/us/podcast/why-scale-matters-more-in-an-uncertain-economy/id948913991?i=1000806495577&uo=4",
+      "published": "2026-12-09T05:00:00+00:00",
+      "kind": "podcast",
+      "duration": "32 min",
+      "summary": "Bigger companies have more levers to navigate an uncertain economy, from accessing capital to managing costs, Tim Ingrassia, co-chairman of Global Mergers & Acquisitions in Goldman Sachs Global Banking & Markets, explains says on the Exchanges podcast."
+    },
+    {
+      "firm": "Goldman Sachs",
+      "show": "Talks at GS",
+      "title": "Microsoft's Amy Hood on Making AI Spending Count",
+      "url": "https://podcasts.apple.com/us/podcast/microsofts-amy-hood-on-making-ai-spending-count/id1373320104?i=1000806454287&uo=4",
+      "published": "2026-12-08T22:13:00+00:00",
+      "kind": "podcast",
+      "duration": "18 min",
+      "summary": "The future of AI involves multiple models for different use cases—and Microsoft is focused on supporting that to deliver the best value to its clients, Amy Hood, the company's CFO, says. Speaking to Goldman Sachs’ Gabriela Borges, Hood discusses the addition of intelligence into Microsoft's enduring technical stack as well as the company's strategies on driving efficiency out of every unit of AI capex."
+    },
+    {
+      "firm": "Morgan Stanley",
+      "show": "Thoughts on the Market",
+      "title": "Asia’s $16 Trillion Investment Boom",
+      "url": "https://podcasts.apple.com/us/podcast/asias-%2416-trillion-investment-boom/id1466686717?i=1000806446873&uo=4",
+      "published": "2026-12-08T21:00:00+00:00",
+      "kind": "podcast",
+      "duration": "5 min",
+      "summary": "Our Chief Asia Economist Chetan Ahya explains why Asia’s industrial investment boom extends beyond AI and how it could sustain the region’s growth through 2030. Read more insights from Morgan Stanley."
+    },
+    {
+      "firm": "J.P. Morgan",
+      "show": "Eye on the Market",
+      "title": "The Wages of Sin: the enormous pre-IPO gains and mounting regulatory risks of online sports betting",
+      "url": "https://podcasts.apple.com/us/podcast/the-wages-of-sin-the-enormous-pre-ipo/id1367963156?i=1000806578679&uo=4",
+      "published": "2026-12-09T14:29:55+00:00",
+      "kind": "podcast",
+      "duration": "26 min",
+      "summary": "The rise of online sports betting has resulted in enormous gains for pre-IPO investors, but has also spawned a cottage industry of social scientists tracking a wide range of potentially adverse social and economic outcomes. In this Eye on the Market we take a closer look, including the 80% sports share of prediction market volumes, sections on the melee of litigation between the states, the prediction markets and the CFTC, the beginnings of a regulatory backlash, how a small number of liquidity providers earn the majority of sports betting returns, evidence that the state revenue rationale for sports betting may be flawed, the arbitraged connection between sportsbooks and prediction markets, how parlays are often wildly mispriced and the impact of sports betting on player fraud and sports…"
+    }
+  ]
 }
