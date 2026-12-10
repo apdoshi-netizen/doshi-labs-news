@@ -1,26 +1,4 @@
 {
-  "2026-11-18": [
-    {
-      "title": "U.K. Inflation Rises as Energy Costs Keep Pressure on Bank of England",
-      "url": "https://www.wsj.com/economy/central-banking/u-k-inflation-rises-as-energy-costs-keep-pressure-on-bank-of-england-68f3edbb",
-      "storyKey": "boe+inflation+uk"
-    },
-    {
-      "title": "Textron Selling Industrial Segment to Kingswood Capital for $1.2 Billion",
-      "url": "https://www.wsj.com/business/deals/textron-selling-industrial-segment-to-kingswood-capital-for-1-2-billion-5caba969",
-      "storyKey": "kingswood+textron"
-    },
-    {
-      "title": "Nvidia Reports Faster Growth, Says Jensen Huang Won’t Return as CEO",
-      "url": "https://www.wsj.com/tech/ai/nvidia-nvda-3q-2027-earnings-report-stock-6e642303",
-      "storyKey": "ceo+huang+nvidia"
-    },
-    {
-      "title": "FIFA President Attempts to Outrun a $20 Billion Blowup in Re-Election Bid",
-      "url": "https://www.wsj.com/sports/soccer/fifa-president-infantino-kushner-a4a802e3",
-      "storyKey": "fifa+president"
-    }
-  ],
   "2026-11-19": [
     {
       "title": "Oil Futures Pick Up as Middle East Risks Remain",
@@ -578,12 +556,34 @@
       "storyKey": "rodgers+steelers"
     }
   ],
+  "2026-12-10": [
+    {
+      "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+      "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108",
+      "storyKey": null
+    },
+    {
+      "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
+      "url": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987",
+      "storyKey": null
+    },
+    {
+      "title": "Opinion | Healthcare Isn’t a Normal Competitive Market",
+      "url": "https://www.wsj.com/opinion/healthcare-isnt-a-normal-competitive-market-fa48213d",
+      "storyKey": null
+    },
+    {
+      "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
+      "url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679",
+      "storyKey": null
+    },
+    {
+      "title": "How a Salary Cap Would Reshape Major League Baseball, in Charts",
+      "url": "https://www.wsj.com/sports/baseball/mlb-lockout-salary-cap-891d6e57",
+      "storyKey": null
+    }
+  ],
   "_research": {
-    "2026-11-18": [
-      "https://podcasts.apple.com/us/podcast/steady-global-economic-growth-in-2027-outlook-but-risks/id948913991?i=1000802544399&uo=4",
-      "https://podcasts.apple.com/us/podcast/adam-goldston-and-ryan-goldston-on-defining-luxury/id1373320104?i=1000802549105&uo=4",
-      "https://podcasts.apple.com/us/podcast/2027-global-outlook-the-case-for-a-stronger/id1466686717?i=1000802553704&uo=4"
-    ],
     "2026-11-19": [
       "https://podcasts.apple.com/us/podcast/espns-jimmy-pitaro-on-the-new-playbook-for-sports-fans/id1373320104?i=1000802763795&uo=4",
       "https://podcasts.apple.com/us/podcast/2027-equities-outlook-why-the-correction-isnt-the/id1466686717?i=1000802792448&uo=4"
@@ -646,6 +646,9 @@
       "https://podcasts.apple.com/us/podcast/microsofts-amy-hood-on-making-ai-spending-count/id1373320104?i=1000806454287&uo=4",
       "https://podcasts.apple.com/us/podcast/why-the-market-can-outrun-the-economy/id1466686717?i=1000806637075&uo=4",
       "https://podcasts.apple.com/us/podcast/the-wages-of-sin-the-enormous-pre-ipo/id1367963156?i=1000806578679&uo=4"
+    ],
+    "2026-12-10": [
+      "https://podcasts.apple.com/us/podcast/harvey-ceo-winston-weinberg-on-the-future-of/id1373320104?i=1000806837028&uo=4"
     ]
   }
 }

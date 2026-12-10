@@ -1,93 +1,63 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-10T00:04:29.604571+00:00",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T20:51:10.021339+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Fed Hikes Rates Again and Signals More Increases Are Likely",
-      "url": "https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b",
-      "summary": "Fed hikes rates again and signals further increases likely, continuing tightening cycle into 2027.",
-      "storyKey": "centralbanks+fed",
+      "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+      "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push",
-      "url": "https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37",
-      "summary": "Samsung agrees to buy Modexus for $14.5 billion to boost AI infrastructure capabilities.",
-      "storyKey": "modexus+samsung",
+      "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
+      "url": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | The Working Man’s Interest Rate Hike",
-      "url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-interest-rates-081b2e5a",
-      "summary": "Opinion argues the Fed's rate hike disproportionately burdens working-class Americans amid tightening policy.",
-      "storyKey": "fed+ratehike+workers",
+      "title": "Opinion | Healthcare Isn’t a Normal Competitive Market",
+      "url": "https://www.wsj.com/opinion/healthcare-isnt-a-normal-competitive-market-fa48213d",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-      "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
-      "summary": "OpenAI and Anthropic face threat as users shift en masse to cheaper Chinese AI models.",
-      "storyKey": "anthropic+competition+openai",
+      "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
+      "url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Transformation That Saved the Steelers’ Season From Aaron Rodgers",
-      "url": "https://www.wsj.com/sports/football/pittsburgh-steelers-aaron-rodgers-mason-rudolph-fc5ce098",
-      "summary": "Steelers' season transformation overcomes early struggles tied to quarterback Aaron Rodgers' performance.",
-      "storyKey": "rodgers+steelers",
+      "title": "How a Salary Cap Would Reshape Major League Baseball, in Charts",
+      "url": "https://www.wsj.com/sports/baseball/mlb-lockout-salary-cap-891d6e57",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     }
   ],
   "research": [
     {
       "firm": "Goldman Sachs",
-      "show": "Exchanges",
-      "title": "Why Scale Matters More in an Uncertain Economy",
-      "url": "https://podcasts.apple.com/us/podcast/why-scale-matters-more-in-an-uncertain-economy/id948913991?i=1000806495577&uo=4",
-      "published": "2026-12-09T05:00:00+00:00",
-      "kind": "podcast",
-      "duration": "32 min",
-      "summary": "Bigger companies have more levers to navigate an uncertain economy, from accessing capital to managing costs, Tim Ingrassia, co-chairman of Global Mergers & Acquisitions in Goldman Sachs Global Banking & Markets, explains says on the Exchanges podcast."
-    },
-    {
-      "firm": "Goldman Sachs",
       "show": "Talks at GS",
-      "title": "Microsoft's Amy Hood on Making AI Spending Count",
-      "url": "https://podcasts.apple.com/us/podcast/microsofts-amy-hood-on-making-ai-spending-count/id1373320104?i=1000806454287&uo=4",
-      "published": "2026-12-08T22:13:00+00:00",
-      "kind": "podcast",
-      "duration": "18 min",
-      "summary": "The future of AI involves multiple models for different use cases—and Microsoft is focused on supporting that to deliver the best value to its clients, Amy Hood, the company's CFO, says. Speaking to Goldman Sachs’ Gabriela Borges, Hood discusses the addition of intelligence into Microsoft's enduring technical stack as well as the company's strategies on driving efficiency out of every unit of AI capex."
-    },
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "Why the Market Can Outrun the Economy",
-      "url": "https://podcasts.apple.com/us/podcast/why-the-market-can-outrun-the-economy/id1466686717?i=1000806637075&uo=4",
-      "published": "2026-12-09T21:00:00+00:00",
-      "kind": "podcast",
-      "duration": "5 min",
-      "summary": "Sarah Wolfe, Senior Economist and Strategist in Morgan Stanley's Global Investment Office, explains why the stock market can outpace the economy consumers feel day to day. Read more insights from Morgan Stanley."
-    },
-    {
-      "firm": "J.P. Morgan",
-      "show": "Eye on the Market",
-      "title": "The Wages of Sin: the enormous pre-IPO gains and mounting regulatory risks of online sports betting",
-      "url": "https://podcasts.apple.com/us/podcast/the-wages-of-sin-the-enormous-pre-ipo/id1367963156?i=1000806578679&uo=4",
-      "published": "2026-12-09T14:29:55+00:00",
+      "title": "Harvey CEO Winston Weinberg on the Future of Legal and Professional Services",
+      "url": "https://podcasts.apple.com/us/podcast/harvey-ceo-winston-weinberg-on-the-future-of/id1373320104?i=1000806837028&uo=4",
+      "published": "2026-12-10T20:00:00+00:00",
       "kind": "podcast",
       "duration": "26 min",
-      "summary": "The rise of online sports betting has resulted in enormous gains for pre-IPO investors, but has also spawned a cottage industry of social scientists tracking a wide range of potentially adverse social and economic outcomes. In this Eye on the Market we take a closer look, including the 80% sports share of prediction market volumes, sections on the melee of litigation between the states, the prediction markets and the CFTC, the beginnings of a regulatory backlash, how a small number of liquidity providers earn the majority of sports betting returns, evidence that the state revenue rationale for sports betting may be flawed, the arbitraged connection between sportsbooks and prediction markets, how parlays are often wildly mispriced and the impact of sports betting on player fraud and sports…"
+      "summary": "Artificial intelligence (AI) is beginning to change not only how lawyers work, but also how legal services are priced, delivered, and scaled, says Winston Weinberg, co-founder and CEO of Harvey. He examines the rise of legal AI, the shift toward new business models, and what law firms must do to remain competitive. Weinberg speaks with Susie Scher, senior advisor in the Capital Solutions Group in Goldman Sachs Global Banking & Markets, on an episode of Talks at GS."
     }
   ]
 }
