@@ -553,29 +553,29 @@
   ],
   "2026-12-09": [
     {
-      "title": "Major U.S. Stock Indexes Down Ahead of Fed Decision",
-      "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71",
-      "storyKey": null
+      "title": "Fed Hikes Rates Again and Signals More Increases Are Likely",
+      "url": "https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b",
+      "storyKey": "centralbanks+fed"
     },
     {
-      "title": "Thyssenkrupp Shares Slip After Guidance Disappoints",
-      "url": "https://www.wsj.com/business/earnings/thyssenkrupp-slips-to-net-loss-despite-flat-sales-e199b8da",
-      "storyKey": null
+      "title": "Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push",
+      "url": "https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37",
+      "storyKey": "modexus+samsung"
     },
     {
-      "title": "Opinion | Closing the Racial Gap in Accredited Investing",
-      "url": "https://www.wsj.com/opinion/closing-the-racial-gap-in-accredited-investing-37a159b3",
-      "storyKey": null
+      "title": "Opinion | The Working Man’s Interest Rate Hike",
+      "url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-interest-rates-081b2e5a",
+      "storyKey": "fed+ratehike+workers"
     },
     {
-      "title": "Exclusive | A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean",
-      "url": "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d",
-      "storyKey": null
+      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+      "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
+      "storyKey": "anthropic+competition+openai"
     },
     {
-      "title": "How a Salary Cap Would Reshape Major League Baseball, in Charts",
-      "url": "https://www.wsj.com/sports/baseball/mlb-lockout-salary-cap-891d6e57",
-      "storyKey": null
+      "title": "The Transformation That Saved the Steelers’ Season From Aaron Rodgers",
+      "url": "https://www.wsj.com/sports/football/pittsburgh-steelers-aaron-rodgers-mason-rudolph-fc5ce098",
+      "storyKey": "rodgers+steelers"
     }
   ],
   "_research": {
@@ -644,7 +644,7 @@
     "2026-12-09": [
       "https://podcasts.apple.com/us/podcast/why-scale-matters-more-in-an-uncertain-economy/id948913991?i=1000806495577&uo=4",
       "https://podcasts.apple.com/us/podcast/microsofts-amy-hood-on-making-ai-spending-count/id1373320104?i=1000806454287&uo=4",
-      "https://podcasts.apple.com/us/podcast/asias-%2416-trillion-investment-boom/id1466686717?i=1000806446873&uo=4",
+      "https://podcasts.apple.com/us/podcast/why-the-market-can-outrun-the-economy/id1466686717?i=1000806637075&uo=4",
       "https://podcasts.apple.com/us/podcast/the-wages-of-sin-the-enormous-pre-ipo/id1367963156?i=1000806578679&uo=4"
     ]
   }
