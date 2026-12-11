@@ -1,31 +1,4 @@
 {
-  "2026-11-19": [
-    {
-      "title": "Oil Futures Pick Up as Middle East Risks Remain",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-mixed-as-traders-weigh-supply-outlook-middle-east-shipping-risks-224e2724",
-      "storyKey": null
-    },
-    {
-      "title": "Brookfield Earnings Buoyed by Fund Raising, Wealth Solutions Growth",
-      "url": "https://www.wsj.com/finance/investing/brookfield-earnings-buoyed-by-fund-raising-wealth-solutions-growth-05a27297",
-      "storyKey": null
-    },
-    {
-      "title": "Opinion | A Lesson on the Economics of Tariff Leverage",
-      "url": "https://www.wsj.com/opinion/a-lesson-on-the-economics-of-tariff-leverage-ccb74d5c",
-      "storyKey": null
-    },
-    {
-      "title": "Jensen Huang Breaks Silence, Signals Willingness to Return as Nvidia CEO",
-      "url": "https://www.wsj.com/tech/jensen-huang-statement-nvidia-ceo-9dedca36",
-      "storyKey": null
-    },
-    {
-      "title": "MLB Insists It Will Not Compromise on Salary Cap",
-      "url": "https://www.wsj.com/sports/baseball/mlb-insists-it-will-not-compromise-on-salary-cap-8f1ab583",
-      "storyKey": null
-    }
-  ],
   "2026-11-20": [
     {
       "title": "Canada and China Draw Closer with Expanded Trade Pact",
@@ -583,11 +556,34 @@
       "storyKey": null
     }
   ],
+  "2026-12-11": [
+    {
+      "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
+      "url": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070",
+      "storyKey": "fed+ratehike"
+    },
+    {
+      "title": "Exclusive | Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
+      "url": "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027",
+      "storyKey": null
+    },
+    {
+      "title": "Opinion | Americans Aren’t Standing in Line for Blue-Collar Jobs",
+      "url": "https://www.wsj.com/opinion/americans-arent-standing-in-line-for-blue-collar-jobs-ba03eae3",
+      "storyKey": "bluecollar+jobs"
+    },
+    {
+      "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+      "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
+      "storyKey": "cyberattacks+deepseek"
+    },
+    {
+      "title": "The Rigged Fights at the Center of the UFC Fixing Scandal",
+      "url": "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f",
+      "storyKey": "fixing+ufc"
+    }
+  ],
   "_research": {
-    "2026-11-19": [
-      "https://podcasts.apple.com/us/podcast/espns-jimmy-pitaro-on-the-new-playbook-for-sports-fans/id1373320104?i=1000802763795&uo=4",
-      "https://podcasts.apple.com/us/podcast/2027-equities-outlook-why-the-correction-isnt-the/id1466686717?i=1000802792448&uo=4"
-    ],
     "2026-11-20": [],
     "2026-11-21": [
       "https://podcasts.apple.com/us/podcast/the-outlook-for-retail-stocks-as-black-friday-approaches/id1683802600?i=1000803182357&uo=4",
@@ -649,6 +645,10 @@
     ],
     "2026-12-10": [
       "https://podcasts.apple.com/us/podcast/harvey-ceo-winston-weinberg-on-the-future-of/id1373320104?i=1000806837028&uo=4"
+    ],
+    "2026-12-11": [
+      "https://podcasts.apple.com/us/podcast/is-the-bond-market-ready-for-more-rate-hikes/id1683802600?i=1000806901867&uo=4",
+      "https://podcasts.apple.com/us/podcast/the-feds-path-to-more-hikes/id1466686717?i=1000806854858&uo=4"
     ]
   }
 }

@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T20:51:10.021339+00:00",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T21:56:26.728426+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
-      "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108",
-      "summary": "",
-      "storyKey": null,
+      "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
+      "url": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070",
+      "summary": "Fed signals prolonged inflation fight with another rate hike, a fresh cross-asset market-moving policy move.",
+      "storyKey": "fed+ratehike",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
-      "url": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987",
+      "title": "Exclusive | Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
+      "url": "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -23,41 +23,51 @@
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Healthcare Isn’t a Normal Competitive Market",
-      "url": "https://www.wsj.com/opinion/healthcare-isnt-a-normal-competitive-market-fa48213d",
-      "summary": "",
-      "storyKey": null,
+      "title": "Opinion | Americans Aren’t Standing in Line for Blue-Collar Jobs",
+      "url": "https://www.wsj.com/opinion/americans-arent-standing-in-line-for-blue-collar-jobs-ba03eae3",
+      "summary": "Column argues Americans aren't filling blue-collar job openings, raising labor-market and economic policy questions.",
+      "storyKey": "bluecollar+jobs",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
-      "url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679",
-      "summary": "",
-      "storyKey": null,
+      "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+      "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
+      "summary": "DeepSeek may limit its most powerful AI models after citing cyberattacks, a notable AI security development.",
+      "storyKey": "cyberattacks+deepseek",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "How a Salary Cap Would Reshape Major League Baseball, in Charts",
-      "url": "https://www.wsj.com/sports/baseball/mlb-lockout-salary-cap-891d6e57",
-      "summary": "",
-      "storyKey": null,
+      "title": "The Rigged Fights at the Center of the UFC Fixing Scandal",
+      "url": "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f",
+      "summary": "Investigation details rigged fights at the center of the UFC match-fixing scandal roiling the sport.",
+      "storyKey": "fixing+ufc",
       "source": "WSJ"
     }
   ],
   "research": [
     {
       "firm": "Goldman Sachs",
-      "show": "Talks at GS",
-      "title": "Harvey CEO Winston Weinberg on the Future of Legal and Professional Services",
-      "url": "https://podcasts.apple.com/us/podcast/harvey-ceo-winston-weinberg-on-the-future-of/id1373320104?i=1000806837028&uo=4",
-      "published": "2026-12-10T20:00:00+00:00",
+      "show": "The Markets",
+      "title": "Is the Bond Market Ready for More Rate Hikes?",
+      "url": "https://podcasts.apple.com/us/podcast/is-the-bond-market-ready-for-more-rate-hikes/id1683802600?i=1000806901867&uo=4",
+      "published": "2026-12-11T05:00:00+00:00",
       "kind": "podcast",
-      "duration": "26 min",
-      "summary": "Artificial intelligence (AI) is beginning to change not only how lawyers work, but also how legal services are priced, delivered, and scaled, says Winston Weinberg, co-founder and CEO of Harvey. He examines the rise of legal AI, the shift toward new business models, and what law firms must do to remain competitive. Weinberg speaks with Susie Scher, senior advisor in the Capital Solutions Group in Goldman Sachs Global Banking & Markets, on an episode of Talks at GS."
+      "duration": "12 min",
+      "summary": "This week's hotter-than-expected inflation report and hawkish Federal Reserve meeting were taken in stride by US Treasury markets, says Mike Mitchell, head of the US Treasuries and Inflation trading desks in Goldman Sachs FICC and Equities. Investors have priced in two more rate hikes in 2027, and higher bond yields stem more from economic strength than inflation or new fiscal concerns, Mitchell says on the Markets podcast. He also explains why he likes the five-year Treasury right now, in part as a hedge for stocks, and why inflation is likely to cool in the second half of 2027, potentially allowing the Fed to shift to rate cuts."
+    },
+    {
+      "firm": "Morgan Stanley",
+      "show": "Thoughts on the Market",
+      "title": "The Fed's Path to More Hikes",
+      "url": "https://podcasts.apple.com/us/podcast/the-feds-path-to-more-hikes/id1466686717?i=1000806854858&uo=4",
+      "published": "2026-12-10T22:00:00+00:00",
+      "kind": "podcast",
+      "duration": "12 min",
+      "summary": "November inflation data came in as expected a day after the Fed raised interest rates and signaled more hikes in 2027. Our Global Head of Macro Strategy Matthew Hornbach and Chief U.S. Economist Michael Gapen discuss what the Fed’s decision and the inflation figures could mean for markets. Read more insights from Morgan Stanley."
     }
   ]
 }
