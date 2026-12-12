@@ -558,9 +558,9 @@
   ],
   "2026-12-11": [
     {
-      "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
-      "url": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070",
-      "storyKey": "fed+ratehike"
+      "title": "Inflation Was 3.7% in November, Helped by Falling Gas Prices",
+      "url": "https://www.wsj.com/economy/cpi-inflation-report-november-2026-6e5b4cf9",
+      "storyKey": "cpi+data+inflation"
     },
     {
       "title": "Exclusive | Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
@@ -568,19 +568,19 @@
       "storyKey": null
     },
     {
-      "title": "Opinion | Americans Aren’t Standing in Line for Blue-Collar Jobs",
-      "url": "https://www.wsj.com/opinion/americans-arent-standing-in-line-for-blue-collar-jobs-ba03eae3",
-      "storyKey": "bluecollar+jobs"
+      "title": "Opinion | Does Anyone in Washington Want to Avoid a Debt Crisis?",
+      "url": "https://www.wsj.com/opinion/does-anyone-in-washington-want-to-avoid-a-debt-crisis-49f31d3b",
+      "storyKey": "crisis+debt+washington"
     },
     {
-      "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
-      "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
-      "storyKey": "cyberattacks+deepseek"
+      "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "storyKey": "financials+openai"
     },
     {
       "title": "The Rigged Fights at the Center of the UFC Fixing Scandal",
       "url": "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f",
-      "storyKey": "fixing+ufc"
+      "storyKey": "fixing+scandal+ufc"
     }
   ],
   "_research": {
@@ -648,7 +648,7 @@
     ],
     "2026-12-11": [
       "https://podcasts.apple.com/us/podcast/is-the-bond-market-ready-for-more-rate-hikes/id1683802600?i=1000806901867&uo=4",
-      "https://podcasts.apple.com/us/podcast/the-feds-path-to-more-hikes/id1466686717?i=1000806854858&uo=4"
+      "https://podcasts.apple.com/us/podcast/south-koreas-next-act-after-chip-boom/id1466686717?i=1000807060540&uo=4"
     ]
   }
 }
