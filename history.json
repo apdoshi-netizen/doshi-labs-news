@@ -1,31 +1,4 @@
 {
-  "2026-11-20": [
-    {
-      "title": "Canada and China Draw Closer with Expanded Trade Pact",
-      "url": "https://www.wsj.com/world/canada-and-china-draw-closer-with-expanded-trade-pact-b4566a38",
-      "storyKey": "canada+china+trade"
-    },
-    {
-      "title": "TPG, Corpay to Buy Finance Platform Bill for About $6 Billion",
-      "url": "https://www.wsj.com/business/deals/tpg-corpay-to-buy-finance-platform-bill-for-about-6-billion-9f8be10c",
-      "storyKey": "bill+corpay+tpg"
-    },
-    {
-      "title": "Opinion | No AI Company Is Too Big to Fail",
-      "url": "https://www.wsj.com/opinion/no-ai-company-is-too-big-to-fail-462bf066",
-      "storyKey": "ai+big+fail+too"
-    },
-    {
-      "title": "China’s AI Firms Are Addicted to Nvidia Chips. Now They Are Facing Withdrawal.",
-      "url": "https://www.wsj.com/tech/ai/chinas-ai-firms-are-addicted-to-nvidia-chips-now-they-are-facing-withdrawal-ba851ca9",
-      "storyKey": "china+chips+nvidia"
-    },
-    {
-      "title": "San Diego Padres Owners Nearing Record Deal for Mark Walter’s WNBA Team",
-      "url": "https://www.wsj.com/sports/basketball/los-angeles-sparks-wnba-sale-mark-walter-1005ff0c",
-      "storyKey": "padres+walter+wnba"
-    }
-  ],
   "2026-11-21": [
     {
       "title": "These Charts Show Why Young People Across the World Are Fed Up With the Economy",
@@ -583,8 +556,34 @@
       "storyKey": "fixing+scandal+ufc"
     }
   ],
+  "2026-12-12": [
+    {
+      "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
+      "url": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070",
+      "storyKey": "fed+inflation+ratehike"
+    },
+    {
+      "title": "Gold Fields Walks Away From $25 Billion Northern Star Bid After Being Rebuffed",
+      "url": "https://www.wsj.com/business/deals/northern-star-rejects-latest-25-billion-bid-by-gold-fields-declines-to-talk-a9473396",
+      "storyKey": "goldfields+northernstar"
+    },
+    {
+      "title": "Opinion | Americans Aren’t Standing in Line for Blue-Collar Jobs",
+      "url": "https://www.wsj.com/opinion/americans-arent-standing-in-line-for-blue-collar-jobs-ba03eae3",
+      "storyKey": "bluecollar+jobs+labor"
+    },
+    {
+      "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+      "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e",
+      "storyKey": "datacenter+softbank"
+    },
+    {
+      "title": "Manchester United Now Faces an Unthinkable Prospect: Relegation",
+      "url": "https://www.wsj.com/sports/soccer/manchester-united-relegation-premier-league-3c07314b",
+      "storyKey": "manchester+relegation+united"
+    }
+  ],
   "_research": {
-    "2026-11-20": [],
     "2026-11-21": [
       "https://podcasts.apple.com/us/podcast/the-outlook-for-retail-stocks-as-black-friday-approaches/id1683802600?i=1000803182357&uo=4",
       "https://podcasts.apple.com/us/podcast/chinas-bet-on-physical-ai/id1466686717?i=1000803198216&uo=4"
@@ -649,6 +648,7 @@
     "2026-12-11": [
       "https://podcasts.apple.com/us/podcast/is-the-bond-market-ready-for-more-rate-hikes/id1683802600?i=1000806901867&uo=4",
       "https://podcasts.apple.com/us/podcast/south-koreas-next-act-after-chip-boom/id1466686717?i=1000807060540&uo=4"
-    ]
+    ],
+    "2026-12-12": []
   }
 }

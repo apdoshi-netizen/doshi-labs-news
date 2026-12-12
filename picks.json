@@ -1,73 +1,52 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-12T02:27:10.205156+00:00",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T20:42:38.037997+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Inflation Was 3.7% in November, Helped by Falling Gas Prices",
-      "url": "https://www.wsj.com/economy/cpi-inflation-report-november-2026-6e5b4cf9",
-      "summary": "November CPI rose 3.7%, aided by falling gas prices, latest key inflation data print.",
-      "storyKey": "cpi+data+inflation",
+      "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
+      "url": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070",
+      "summary": "Fed delivers another rate hike, signaling extended fight against inflation despite market uncertainty.",
+      "storyKey": "fed+inflation+ratehike",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Exclusive | Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
-      "url": "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027",
-      "summary": "",
-      "storyKey": null,
+      "title": "Gold Fields Walks Away From $25 Billion Northern Star Bid After Being Rebuffed",
+      "url": "https://www.wsj.com/business/deals/northern-star-rejects-latest-25-billion-bid-by-gold-fields-declines-to-talk-a9473396",
+      "summary": "Gold Fields abandons its $25 billion bid for Northern Star after being rebuffed by the target.",
+      "storyKey": "goldfields+northernstar",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Does Anyone in Washington Want to Avoid a Debt Crisis?",
-      "url": "https://www.wsj.com/opinion/does-anyone-in-washington-want-to-avoid-a-debt-crisis-49f31d3b",
-      "summary": "Opinion piece questions whether Washington has any real appetite to avert a looming debt crisis.",
-      "storyKey": "crisis+debt+washington",
+      "title": "Opinion | Americans Aren’t Standing in Line for Blue-Collar Jobs",
+      "url": "https://www.wsj.com/opinion/americans-arent-standing-in-line-for-blue-collar-jobs-ba03eae3",
+      "summary": "Op-ed argues Americans aren't filling available blue-collar job openings despite economic need.",
+      "storyKey": "bluecollar+jobs+labor",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "summary": "Exclusive report details OpenAI's financials and heavy reliance on new model launches for revenue.",
-      "storyKey": "financials+openai",
+      "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+      "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e",
+      "summary": "SoftBank sold a data-center startup over a possible link to Alice Huang, raising scrutiny.",
+      "storyKey": "datacenter+softbank",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Rigged Fights at the Center of the UFC Fixing Scandal",
-      "url": "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f",
-      "summary": "Investigation details rigged fights at the center of a UFC match-fixing scandal.",
-      "storyKey": "fixing+scandal+ufc",
+      "title": "Manchester United Now Faces an Unthinkable Prospect: Relegation",
+      "url": "https://www.wsj.com/sports/soccer/manchester-united-relegation-premier-league-3c07314b",
+      "summary": "Manchester United faces the unthinkable prospect of relegation from the Premier League.",
+      "storyKey": "manchester+relegation+united",
       "source": "WSJ"
     }
   ],
-  "research": [
-    {
-      "firm": "Goldman Sachs",
-      "show": "The Markets",
-      "title": "Is the Bond Market Ready for More Rate Hikes?",
-      "url": "https://podcasts.apple.com/us/podcast/is-the-bond-market-ready-for-more-rate-hikes/id1683802600?i=1000806901867&uo=4",
-      "published": "2026-12-11T05:00:00+00:00",
-      "kind": "podcast",
-      "duration": "12 min",
-      "summary": "This week's hotter-than-expected inflation report and hawkish Federal Reserve meeting were taken in stride by US Treasury markets, says Mike Mitchell, head of the US Treasuries and Inflation trading desks in Goldman Sachs FICC and Equities. Investors have priced in two more rate hikes in 2027, and higher bond yields stem more from economic strength than inflation or new fiscal concerns, Mitchell says on the Markets podcast. He also explains why he likes the five-year Treasury right now, in part as a hedge for stocks, and why inflation is likely to cool in the second half of 2027, potentially allowing the Fed to shift to rate cuts."
-    },
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "South Korea’s Next Act After Chip Boom",
-      "url": "https://podcasts.apple.com/us/podcast/south-koreas-next-act-after-chip-boom/id1466686717?i=1000807060540&uo=4",
-      "published": "2026-12-12T00:30:00+00:00",
-      "kind": "podcast",
-      "duration": "4 min",
-      "summary": "Our Chief Korea Equity Strategist Joon Seok discusses how South Korea could use surging demand for AI chips to reshape the local economy and what it would take to sustain the country’s stock market rally. Read more insights from Morgan Stanley."
-    }
-  ]
+  "research": []
 }
