@@ -1,32 +1,32 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T22:51:13.918499+00:00",
+  "generatedAt": "2026-12-14T00:52:54.920615+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
-      "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0",
-      "summary": "Treasury yields fluctuate as markets digest the Federal Reserve's recent rate hike decision.",
-      "storyKey": "centralbanks+fed",
+      "title": "U.S. Stocks Up Ahead of Fed Decision",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion",
-      "url": "https://www.wsj.com/health/pharma/astrazeneca-nears-rhythm-deal-that-could-top-10-5-billion-29877e77",
-      "summary": "AstraZeneca nears acquisition of Rhythm that could exceed $10.5 billion.",
-      "storyKey": "astrazeneca+rhythm",
+      "title": "The 83-Year-Old Nonna Whose Meatballs Are Delighting Millions",
+      "url": "https://www.wsj.com/arts-culture/food-cooking/nonna-gracie-baccala-recipe-0c4ded88",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Christopher Waller Has Followed the Evidence on Inflation",
-      "url": "https://www.wsj.com/opinion/christopher-waller-has-followed-the-evidence-on-inflation-76876bd9",
-      "summary": "Opinion argues Christopher Waller has rightly followed inflation evidence in Fed policy.",
-      "storyKey": "inflation+waller",
+      "title": "Opinion | The IMF Raids the Trump Treasury",
+      "url": "https://www.wsj.com/opinion/the-imf-raids-the-trump-treasury-b6b79dcd",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
@@ -34,8 +34,8 @@
       "label": "Tech",
       "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
       "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
-      "summary": "New millisecond test aims to keep Nvidia AI chips from reaching China.",
-      "storyKey": "china+chips+nvidia",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
@@ -43,8 +43,8 @@
       "label": "Sports",
       "title": "The Celtics’ Nightmare Summer Is Turning Into a Dream Season",
       "url": "https://www.wsj.com/sports/basketball/nba-cup-celtics-spurs-27b4578a",
-      "summary": "Celtics turn a rocky summer into a surprisingly strong season on the court.",
-      "storyKey": "celtics+season",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     }
   ],
