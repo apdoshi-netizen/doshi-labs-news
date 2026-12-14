@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-14T00:52:54.920615+00:00",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T22:33:58.269092+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "U.S. Stocks Up Ahead of Fed Decision",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5",
+      "title": "Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus",
+      "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus-6753bfae",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -14,37 +14,37 @@
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "The 83-Year-Old Nonna Whose Meatballs Are Delighting Millions",
-      "url": "https://www.wsj.com/arts-culture/food-cooking/nonna-gracie-baccala-recipe-0c4ded88",
-      "summary": "",
-      "storyKey": null,
+      "title": "BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion",
+      "url": "https://www.wsj.com/business/energy-oil/bp-agrees-to-sell-u-k-north-sea-business-for-up-to-3-6-billion-c7a3f933",
+      "summary": "BP agrees to sell its U.K. North Sea business for up to $3.6 billion.",
+      "storyKey": "bp+northsea",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | The IMF Raids the Trump Treasury",
-      "url": "https://www.wsj.com/opinion/the-imf-raids-the-trump-treasury-b6b79dcd",
-      "summary": "",
-      "storyKey": null,
+      "title": "Opinion | China’s WTO Accession Was a Grave Mistake",
+      "url": "https://www.wsj.com/opinion/chinas-wto-accession-was-a-grave-mistake-bfc28709",
+      "summary": "Opinion argues China's WTO accession was a grave policy mistake with lasting economic consequences.",
+      "storyKey": "accession+china+wto",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
-      "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
-      "summary": "",
-      "storyKey": null,
+      "title": "Google Unveils Redesigned Personal Agent for Gemini",
+      "url": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241",
+      "summary": "Google unveils a redesigned personal AI agent for Gemini, a major product update.",
+      "storyKey": "gemini+google",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Celtics’ Nightmare Summer Is Turning Into a Dream Season",
-      "url": "https://www.wsj.com/sports/basketball/nba-cup-celtics-spurs-27b4578a",
-      "summary": "",
-      "storyKey": null,
+      "title": "Shedeur Sanders and the Cleveland Browns Are Soaring. Really.",
+      "url": "https://www.wsj.com/sports/football/shedeur-sanders-cleveland-browns-8febc728",
+      "summary": "Shedeur Sanders and the Cleveland Browns are surging unexpectedly this NFL season.",
+      "storyKey": "browns+shedeur",
       "source": "WSJ"
     }
   ],
