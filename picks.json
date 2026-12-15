@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T22:33:58.269092+00:00",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T06:36:38.568785+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus",
-      "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus-6753bfae",
+      "title": "Oil Treads Water as Supply Expectations Vie With War Risk",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-treads-water-as-supply-expectations-vie-with-war-risk-ce2c8c28",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -14,37 +14,37 @@
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion",
-      "url": "https://www.wsj.com/business/energy-oil/bp-agrees-to-sell-u-k-north-sea-business-for-up-to-3-6-billion-c7a3f933",
-      "summary": "BP agrees to sell its U.K. North Sea business for up to $3.6 billion.",
-      "storyKey": "bp+northsea",
+      "title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
+      "url": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9",
+      "summary": "Goldman Sachs sets record with $134 million fee from a single deal advisory assignment.",
+      "storyKey": "dealfee+goldman",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | China’s WTO Accession Was a Grave Mistake",
-      "url": "https://www.wsj.com/opinion/chinas-wto-accession-was-a-grave-mistake-bfc28709",
-      "summary": "Opinion argues China's WTO accession was a grave policy mistake with lasting economic consequences.",
-      "storyKey": "accession+china+wto",
+      "title": "Opinion | Let Jensen Huang Win the AI Race",
+      "url": "https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997",
+      "summary": "Opinion argues for letting Nvidia's Jensen Huang and U.S. firms win the global AI race.",
+      "storyKey": "ai+huang+jensen",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Google Unveils Redesigned Personal Agent for Gemini",
-      "url": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241",
-      "summary": "Google unveils a redesigned personal AI agent for Gemini, a major product update.",
-      "storyKey": "gemini+google",
+      "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+      "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
+      "summary": "China's DeepSeek releases upgraded AI model trained on Nvidia and Huawei chips.",
+      "storyKey": "ai+deepseek+model",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "Shedeur Sanders and the Cleveland Browns Are Soaring. Really.",
-      "url": "https://www.wsj.com/sports/football/shedeur-sanders-cleveland-browns-8febc728",
-      "summary": "Shedeur Sanders and the Cleveland Browns are surging unexpectedly this NFL season.",
-      "storyKey": "browns+shedeur",
+      "title": "The Rams Built an NFL Superteam. Now They Could Miss the Playoffs.",
+      "url": "https://www.wsj.com/sports/football/los-angeles-rams-playoff-picture-59a30055",
+      "summary": "The Rams built a star-studded roster but risk missing the NFL playoffs this season.",
+      "storyKey": "nfl+playoffs+rams",
       "source": "WSJ"
     }
   ],
