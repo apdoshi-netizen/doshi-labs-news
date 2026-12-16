@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-16T01:08:14.823333+00:00",
+  "generatedAt": "2026-12-16T04:18:45.132074+00:00",
   "picks": [
     {
       "slot": "Macro",
@@ -14,8 +14,8 @@
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Wall Street’s Feared Investor Fights to Save His Crumbling Empire",
-      "url": "https://www.wsj.com/tech/ai/wall-streets-feared-investor-fights-to-save-his-crumbling-empire-5c4c75a4",
+      "title": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+      "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -32,9 +32,9 @@
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "",
-      "url": "",
-      "summary": "No WSJ pick today.",
+      "title": "When Google’s AI Told a Teen to Cut Off Her Parents",
+      "url": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
+      "summary": "",
       "storyKey": null,
       "source": "WSJ"
     },
