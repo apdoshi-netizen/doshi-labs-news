@@ -1,31 +1,4 @@
 {
-  "2026-11-24": [
-    {
-      "title": "Bank of Japan’s Ueda Vows to Keep Careful Eye on Fed Moves",
-      "url": "https://www.wsj.com/economy/central-banking/bank-of-japans-ueda-reaffirms-readiness-to-keep-raising-rates-8365bc0a",
-      "storyKey": null
-    },
-    {
-      "title": "Intuit Selling Mailchimp for $3.68 Billion to Berkshire Hathaway-Backed Bending Spoons",
-      "url": "https://www.wsj.com/business/earnings/intuit-to-sell-mailchimp-for-3-68-billion-33f03f9c",
-      "storyKey": null
-    },
-    {
-      "title": "Opinion | Chicago Can’t Keep a Chief Financial Officer",
-      "url": "https://www.wsj.com/opinion/chicago-cant-keep-a-cfo-mayor-brandon-johnson-913dd920",
-      "storyKey": null
-    },
-    {
-      "title": "Huang Tells Staff He Is in Therapy, Apologizes in Nvidia Town Hall",
-      "url": "https://www.wsj.com/tech/huang-tells-staff-he-is-in-therapy-apologizes-in-nvidia-town-hall-b79647f0",
-      "storyKey": null
-    },
-    {
-      "title": "Big Mess in Big Ten: College Football Power Bumbles Through Baffling Season",
-      "url": "https://www.wsj.com/sports/football/big-mess-in-big-ten-michigan-ohio-state-3bf13c62",
-      "storyKey": null
-    }
-  ],
   "2026-11-25": [
     {
       "title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
@@ -583,10 +556,34 @@
       "storyKey": null
     }
   ],
+  "2026-12-16": [
+    {
+      "title": "Gold Weighed Down by Interest-Rates Outlook",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2",
+      "storyKey": null
+    },
+    {
+      "title": "AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion",
+      "url": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8",
+      "storyKey": "astrazeneca+rhythm"
+    },
+    {
+      "title": "Opinion | Republicans Need to Resist the Temptation of Price Controls",
+      "url": "https://www.wsj.com/opinion/republicans-need-to-resist-the-temptation-of-price-controls-2158e0bf",
+      "storyKey": "controls+price+republicans"
+    },
+    {
+      "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+      "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
+      "storyKey": "aimodel+deepseek"
+    },
+    {
+      "title": "Texas Tech’s QB Charged Into the Playoff. Now He’s Legally Barred From Playing.",
+      "url": "https://www.wsj.com/sports/football/texas-tech-tommy-castellanos-playoff-eligibility-1ab2084d",
+      "storyKey": "playoff+qb+texastech"
+    }
+  ],
   "_research": {
-    "2026-11-24": [
-      "https://podcasts.apple.com/us/podcast/from-evs-to-robots-chinas-edge-in-physical-ai/id1466686717?i=1000803674669&uo=4"
-    ],
     "2026-11-25": [
       "https://podcasts.apple.com/us/podcast/lord-chris-holmes-on-turning-ambition-into-action/id1373320104?i=1000804030194&uo=4",
       "https://podcasts.apple.com/us/podcast/how-hedge-funds-are-navigating-stock-market-volatility/id1683802600?i=1000803911981&uo=4",
@@ -648,6 +645,7 @@
       "https://podcasts.apple.com/us/podcast/central-park-conservancy-ceo-betsy-smith-on-philanthropy/id1373320104?i=1000807688855&uo=4",
       "https://podcasts.apple.com/us/podcast/finding-balance-and-opportunity-in-a-more-demanding-market/id948913991?i=1000807574475&uo=4",
       "https://podcasts.apple.com/us/podcast/who-gets-paid-when-ai-saves-time/id1466686717?i=1000807715154&uo=4"
-    ]
+    ],
+    "2026-12-16": []
   }
 }
