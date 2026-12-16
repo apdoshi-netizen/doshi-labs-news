@@ -558,29 +558,24 @@
   ],
   "2026-12-15": [
     {
-      "title": "Oil Treads Water as Supply Expectations Vie With War Risk",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-treads-water-as-supply-expectations-vie-with-war-risk-ce2c8c28",
+      "title": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
+      "url": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0",
       "storyKey": null
     },
     {
-      "title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
-      "url": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9",
-      "storyKey": "dealfee+goldman"
+      "title": "Wall Street’s Feared Investor Fights to Save His Crumbling Empire",
+      "url": "https://www.wsj.com/tech/ai/wall-streets-feared-investor-fights-to-save-his-crumbling-empire-5c4c75a4",
+      "storyKey": null
     },
     {
-      "title": "Opinion | Let Jensen Huang Win the AI Race",
-      "url": "https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997",
-      "storyKey": "ai+huang+jensen"
+      "title": "Opinion | The Remedy to Venezuela’s Empty Oil Fortune",
+      "url": "https://www.wsj.com/opinion/the-remedy-to-venezuelas-empty-oil-fortune-e7befe9f",
+      "storyKey": null
     },
     {
-      "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-      "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
-      "storyKey": "ai+deepseek+model"
-    },
-    {
-      "title": "The Rams Built an NFL Superteam. Now They Could Miss the Playoffs.",
-      "url": "https://www.wsj.com/sports/football/los-angeles-rams-playoff-picture-59a30055",
-      "storyKey": "nfl+playoffs+rams"
+      "title": "Colleges Spent $150 Million to Fire Football Coaches. Congress Has Seen Enough.",
+      "url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-4b6dca1d",
+      "storyKey": null
     }
   ],
   "_research": {
@@ -644,6 +639,10 @@
     "2026-12-12": [],
     "2026-12-13": [],
     "2026-12-14": [],
-    "2026-12-15": []
+    "2026-12-15": [
+      "https://podcasts.apple.com/us/podcast/central-park-conservancy-ceo-betsy-smith-on-philanthropy/id1373320104?i=1000807688855&uo=4",
+      "https://podcasts.apple.com/us/podcast/finding-balance-and-opportunity-in-a-more-demanding-market/id948913991?i=1000807574475&uo=4",
+      "https://podcasts.apple.com/us/podcast/who-gets-paid-when-ai-saves-time/id1466686717?i=1000807715154&uo=4"
+    ]
   }
 }

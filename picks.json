@@ -1,12 +1,12 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T06:36:38.568785+00:00",
+  "generatedAt": "2026-12-16T01:08:14.823333+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Oil Treads Water as Supply Expectations Vie With War Risk",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-treads-water-as-supply-expectations-vie-with-war-risk-ce2c8c28",
+      "title": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
+      "url": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -14,39 +14,70 @@
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
-      "url": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9",
-      "summary": "Goldman Sachs sets record with $134 million fee from a single deal advisory assignment.",
-      "storyKey": "dealfee+goldman",
+      "title": "Wall Street’s Feared Investor Fights to Save His Crumbling Empire",
+      "url": "https://www.wsj.com/tech/ai/wall-streets-feared-investor-fights-to-save-his-crumbling-empire-5c4c75a4",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Let Jensen Huang Win the AI Race",
-      "url": "https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997",
-      "summary": "Opinion argues for letting Nvidia's Jensen Huang and U.S. firms win the global AI race.",
-      "storyKey": "ai+huang+jensen",
+      "title": "Opinion | The Remedy to Venezuela’s Empty Oil Fortune",
+      "url": "https://www.wsj.com/opinion/the-remedy-to-venezuelas-empty-oil-fortune-e7befe9f",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-      "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
-      "summary": "China's DeepSeek releases upgraded AI model trained on Nvidia and Huawei chips.",
-      "storyKey": "ai+deepseek+model",
+      "title": "",
+      "url": "",
+      "summary": "No WSJ pick today.",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Rams Built an NFL Superteam. Now They Could Miss the Playoffs.",
-      "url": "https://www.wsj.com/sports/football/los-angeles-rams-playoff-picture-59a30055",
-      "summary": "The Rams built a star-studded roster but risk missing the NFL playoffs this season.",
-      "storyKey": "nfl+playoffs+rams",
+      "title": "Colleges Spent $150 Million to Fire Football Coaches. Congress Has Seen Enough.",
+      "url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-4b6dca1d",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     }
   ],
-  "research": []
+  "research": [
+    {
+      "firm": "Goldman Sachs",
+      "show": "Talks at GS",
+      "title": "Central Park Conservancy CEO Betsy Smith on Philanthropy and the Future of the Park",
+      "url": "https://podcasts.apple.com/us/podcast/central-park-conservancy-ceo-betsy-smith-on-philanthropy/id1373320104?i=1000807688855&uo=4",
+      "published": "2026-12-15T17:43:00+00:00",
+      "kind": "podcast",
+      "duration": "24 min",
+      "summary": "Central Park receives only about 20% of its operating costs from New York City, and the Central Park Conservancy raises the rest, relying on philanthropy to sustain one of the world's most valuable public spaces. In a session of Talks at GS, Betsy Smith, president and CEO of the Central Park Conservancy, joins Tucker York, chair of global Wealth Management at Goldman Sachs, to explain the high-stakes model behind the park and the Conservancy’s uncompromising standard for excellence."
+    },
+    {
+      "firm": "Goldman Sachs",
+      "show": "Exchanges",
+      "title": "Finding Balance and Opportunity in a More Demanding Market",
+      "url": "https://podcasts.apple.com/us/podcast/finding-balance-and-opportunity-in-a-more-demanding-market/id948913991?i=1000807574475&uo=4",
+      "published": "2026-12-15T05:00:00+00:00",
+      "kind": "podcast",
+      "duration": "30 min",
+      "summary": "Investors will have to continue navigating a more demanding market environment in 2027 but the economic expansion should continue and may offer opportunities, Christian Mueller-Glissmann of Goldman Sachs Research and Alexandra Wilson-Elizondo of Goldman Sachs Asset Management, say on the Exchanges podcast."
+    },
+    {
+      "firm": "Morgan Stanley",
+      "show": "Thoughts on the Market",
+      "title": "Who Gets Paid When AI Saves Time?",
+      "url": "https://podcasts.apple.com/us/podcast/who-gets-paid-when-ai-saves-time/id1466686717?i=1000807715154&uo=4",
+      "published": "2026-12-15T21:00:00+00:00",
+      "kind": "podcast",
+      "duration": "4 min",
+      "summary": "Our Head of Asia and Europe Technology Shawn Kim explains why Europe’s aging population and weak productivity make AI adoption critical and where the first financial benefits are showing up. Read more insights from Morgan Stanley."
+    }
+  ]
 }
