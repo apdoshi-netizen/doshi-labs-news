@@ -1,23 +1,23 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T11:39:30.748746+00:00",
+  "generatedAt": "2026-12-17T15:48:10.426570+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "China’s Economy Sputters Further, Leaving Exports as the Only Plus",
-      "url": "https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f",
-      "summary": "China's economy weakens further, leaving exports as sole growth driver amid broader slowdown concerns.",
-      "storyKey": "china+economy+exports",
+      "title": "Gilt Yields Little Changed After BOE Keeps Rates on Hold",
+      "url": "https://www.wsj.com/finance/jgb-futures-fall-tracking-declines-in-treasurys-9d4686e4",
+      "summary": "BOE holds rates steady, gilt yields little changed as markets await further guidance.",
+      "storyKey": "boe+rates",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Marlboro Maker Altria, Japan Tobacco Make $37 Billion Move for Britain’s Imperial Brands",
-      "url": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec",
-      "summary": "Marlboro maker Altria and Japan Tobacco make $37 billion bid for Britain's Imperial Brands.",
-      "storyKey": "altria+brands+imperial",
+      "title": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
+      "url": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7",
+      "summary": "Imperial Brands rejects Altria consortium's $36 billion takeover approach.",
+      "storyKey": "altria+imperial",
       "source": "WSJ"
     },
     {
@@ -25,8 +25,8 @@
       "label": "Op-Ed",
       "title": "Opinion | JD Vance Is Trying to Rebuild the Free Market",
       "url": "https://www.wsj.com/opinion/jd-vance-is-trying-to-rebuild-the-free-market-1ca7e0af",
-      "summary": "Opinion piece argues JD Vance is attempting to rebuild and reshape the free market.",
-      "storyKey": "free+market+vance",
+      "summary": "Op-ed argues JD Vance is attempting to rebuild free-market economic policy.",
+      "storyKey": "freemarket+vance",
       "source": "WSJ"
     },
     {
@@ -34,17 +34,17 @@
       "label": "Tech",
       "title": "Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion",
       "url": "https://www.wsj.com/tech/samsung-raises-u-s-semiconductor-investment-plans-to-133-billion-30703090",
-      "summary": "Samsung raises its U.S. semiconductor investment plans to $133 billion.",
-      "storyKey": "investment+samsung+semiconductor",
+      "summary": "Samsung raises U.S. semiconductor investment plans to $133 billion.",
+      "storyKey": "samsung+semiconductor",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "Curt Cignetti Broke College Football. Now the Whole Sport Is Copying Him.",
-      "url": "https://www.wsj.com/sports/football/curt-cignetti-indiana-transfer-portal-f4458189",
-      "summary": "Curt Cignetti's innovative approach reshapes college football as other programs begin copying his strategies.",
-      "storyKey": "cignetti+college+football",
+      "title": "College Football’s Most Valuable Players: Lawyers",
+      "url": "https://www.wsj.com/sports/football/college-footballs-most-valuable-players-lawyers-c9b23ef4",
+      "summary": "Lawyers emerge as pivotal, highly valuable players in college football's NIL era.",
+      "storyKey": "college+football+lawyers",
       "source": "WSJ"
     }
   ],
