@@ -1,52 +1,73 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T15:57:25.062438+00:00",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T11:39:30.748746+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Gold Weighed Down by Interest-Rates Outlook",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2",
-      "summary": "",
-      "storyKey": null,
+      "title": "China’s Economy Sputters Further, Leaving Exports as the Only Plus",
+      "url": "https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f",
+      "summary": "China's economy weakens further, leaving exports as sole growth driver amid broader slowdown concerns.",
+      "storyKey": "china+economy+exports",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion",
-      "url": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8",
-      "summary": "AstraZeneca agrees to buy U.S. obesity specialist Rhythm Pharmaceuticals for up to $11.2 billion.",
-      "storyKey": "astrazeneca+rhythm",
+      "title": "Marlboro Maker Altria, Japan Tobacco Make $37 Billion Move for Britain’s Imperial Brands",
+      "url": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec",
+      "summary": "Marlboro maker Altria and Japan Tobacco make $37 billion bid for Britain's Imperial Brands.",
+      "storyKey": "altria+brands+imperial",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Republicans Need to Resist the Temptation of Price Controls",
-      "url": "https://www.wsj.com/opinion/republicans-need-to-resist-the-temptation-of-price-controls-2158e0bf",
-      "summary": "Opinion argues Republicans must resist pursuing price controls despite political temptation.",
-      "storyKey": "controls+price+republicans",
+      "title": "Opinion | JD Vance Is Trying to Rebuild the Free Market",
+      "url": "https://www.wsj.com/opinion/jd-vance-is-trying-to-rebuild-the-free-market-1ca7e0af",
+      "summary": "Opinion piece argues JD Vance is attempting to rebuild and reshape the free market.",
+      "storyKey": "free+market+vance",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-      "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
-      "summary": "China’s DeepSeek releases upgraded AI model trained using Nvidia and Huawei chips.",
-      "storyKey": "aimodel+deepseek",
+      "title": "Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion",
+      "url": "https://www.wsj.com/tech/samsung-raises-u-s-semiconductor-investment-plans-to-133-billion-30703090",
+      "summary": "Samsung raises its U.S. semiconductor investment plans to $133 billion.",
+      "storyKey": "investment+samsung+semiconductor",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "Texas Tech’s QB Charged Into the Playoff. Now He’s Legally Barred From Playing.",
-      "url": "https://www.wsj.com/sports/football/texas-tech-tommy-castellanos-playoff-eligibility-1ab2084d",
-      "summary": "Texas Tech’s playoff quarterback legally barred from playing after being charged.",
-      "storyKey": "playoff+qb+texastech",
+      "title": "Curt Cignetti Broke College Football. Now the Whole Sport Is Copying Him.",
+      "url": "https://www.wsj.com/sports/football/curt-cignetti-indiana-transfer-portal-f4458189",
+      "summary": "Curt Cignetti's innovative approach reshapes college football as other programs begin copying his strategies.",
+      "storyKey": "cignetti+college+football",
       "source": "WSJ"
     }
   ],
-  "research": []
+  "research": [
+    {
+      "firm": "Goldman Sachs",
+      "show": "Exchanges",
+      "title": "Graham Capital on Macro Investing, AI, and Market Volatility",
+      "url": "https://podcasts.apple.com/us/podcast/graham-capital-on-macro-investing-ai-and-market-volatility/id948913991?i=1000807968198&uo=4",
+      "published": "2026-12-17T05:00:00+00:00",
+      "kind": "podcast",
+      "duration": "25 min",
+      "summary": "As central banks shift policy and bonds move more closely with stocks, macro investing has new opportunities, says Ken Tropin, founder and chairman of Graham Capital Management. On the Goldman Sachs Exchanges: Great Investors podcast, he notes that bonds are providing less portfolio diversification amid elevated inflation, making cash more attractive in the short run. Meanwhile higher borrowing costs are “an overhang” for companies building artificial intelligence. He also discusses the risks to bonds from elevated US deficits and his views on hedge fund risk management. Tropin spoke with Tony Pasquariello, global head of hedge fund coverage for Goldman Sachs Global Banking & Markets."
+    },
+    {
+      "firm": "Morgan Stanley",
+      "show": "Thoughts on the Market",
+      "title": "Where Companies Are Putting Their AI Dollars",
+      "url": "https://podcasts.apple.com/us/podcast/where-companies-are-putting-their-ai-dollars/id1466686717?i=1000807914388&uo=4",
+      "published": "2026-12-16T21:30:00+00:00",
+      "kind": "podcast",
+      "duration": "9 min",
+      "summary": "Are companies spending enough on AI to justify the substantial investment? Our analysts Michelle Weaver and Sabrina Hao discuss who stands to benefit. Read more insights from Morgan Stanley."
+    }
+  ]
 }

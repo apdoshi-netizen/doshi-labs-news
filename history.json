@@ -1,31 +1,4 @@
 {
-  "2026-11-25": [
-    {
-      "title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
-      "url": "https://www.wsj.com/logistics-report/china-and-other-countries-face-higher-u-s-tariffs-over-industrial-subsidies-399e2747",
-      "storyKey": "china+subsidies+tariffs"
-    },
-    {
-      "title": "Sanofi’s CEO, Hired for Turnaround, Starts With Industry’s Biggest Deal",
-      "url": "https://www.wsj.com/health/pharma/sanofis-ceo-hired-for-turnaround-starts-with-industrys-biggest-deal-11b47402",
-      "storyKey": "ceo+deal+sanofi"
-    },
-    {
-      "title": "Opinion | Nvidia and Federal Intervention",
-      "url": "https://www.wsj.com/opinion/nvidia-and-federal-intervention-b812b8ef",
-      "storyKey": "federal+intervention+nvidia"
-    },
-    {
-      "title": "U.S. Blacklists Alibaba-Owned Company Over Chip Curbs",
-      "url": "https://www.wsj.com/tech/u-s-blacklists-alibaba-owned-company-over-chip-curbs-cefc3246",
-      "storyKey": "alibaba+blacklist+chip"
-    },
-    {
-      "title": "Exclusive | MLB Launches Legal Action Against Its Players—Before the Lockout Even Begins",
-      "url": "https://www.wsj.com/sports/baseball/major-league-baseball-lockout-3efcfabc",
-      "storyKey": "lockout+mlb+players"
-    }
-  ],
   "2026-11-26": [
     {
       "title": "Germany and France on Diverging Economic Paths, Surveys Show",
@@ -583,13 +556,34 @@
       "storyKey": "playoff+qb+texastech"
     }
   ],
+  "2026-12-17": [
+    {
+      "title": "China’s Economy Sputters Further, Leaving Exports as the Only Plus",
+      "url": "https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f",
+      "storyKey": "china+economy+exports"
+    },
+    {
+      "title": "Marlboro Maker Altria, Japan Tobacco Make $37 Billion Move for Britain’s Imperial Brands",
+      "url": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec",
+      "storyKey": "altria+brands+imperial"
+    },
+    {
+      "title": "Opinion | JD Vance Is Trying to Rebuild the Free Market",
+      "url": "https://www.wsj.com/opinion/jd-vance-is-trying-to-rebuild-the-free-market-1ca7e0af",
+      "storyKey": "free+market+vance"
+    },
+    {
+      "title": "Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion",
+      "url": "https://www.wsj.com/tech/samsung-raises-u-s-semiconductor-investment-plans-to-133-billion-30703090",
+      "storyKey": "investment+samsung+semiconductor"
+    },
+    {
+      "title": "Curt Cignetti Broke College Football. Now the Whole Sport Is Copying Him.",
+      "url": "https://www.wsj.com/sports/football/curt-cignetti-indiana-transfer-portal-f4458189",
+      "storyKey": "cignetti+college+football"
+    }
+  ],
   "_research": {
-    "2026-11-25": [
-      "https://podcasts.apple.com/us/podcast/lord-chris-holmes-on-turning-ambition-into-action/id1373320104?i=1000804030194&uo=4",
-      "https://podcasts.apple.com/us/podcast/how-hedge-funds-are-navigating-stock-market-volatility/id1683802600?i=1000803911981&uo=4",
-      "https://podcasts.apple.com/us/podcast/what-will-determine-the-durability-of-the/id948913991?i=1000803846902&uo=4",
-      "https://podcasts.apple.com/us/podcast/can-treasuries-still-protect-your-portfolio/id1466686717?i=1000803862333&uo=4"
-    ],
     "2026-11-26": [
       "https://podcasts.apple.com/us/podcast/holiday-shopping-in-2026-higher-spending-fewer-bags/id1466686717?i=1000804068385&uo=4"
     ],
@@ -646,6 +640,10 @@
       "https://podcasts.apple.com/us/podcast/finding-balance-and-opportunity-in-a-more-demanding-market/id948913991?i=1000807574475&uo=4",
       "https://podcasts.apple.com/us/podcast/who-gets-paid-when-ai-saves-time/id1466686717?i=1000807715154&uo=4"
     ],
-    "2026-12-16": []
+    "2026-12-16": [],
+    "2026-12-17": [
+      "https://podcasts.apple.com/us/podcast/graham-capital-on-macro-investing-ai-and-market-volatility/id948913991?i=1000807968198&uo=4",
+      "https://podcasts.apple.com/us/podcast/where-companies-are-putting-their-ai-dollars/id1466686717?i=1000807914388&uo=4"
+    ]
   }
 }
