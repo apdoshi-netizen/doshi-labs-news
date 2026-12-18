@@ -1,73 +1,83 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T15:48:10.426570+00:00",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T11:16:25.756802+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Gilt Yields Little Changed After BOE Keeps Rates on Hold",
-      "url": "https://www.wsj.com/finance/jgb-futures-fall-tracking-declines-in-treasurys-9d4686e4",
-      "summary": "BOE holds rates steady, gilt yields little changed as markets await further guidance.",
-      "storyKey": "boe+rates",
+      "title": "Gold on Track for Weekly Loss on Fed Rate-Hike Outlook",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
-      "url": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7",
-      "summary": "Imperial Brands rejects Altria consortium's $36 billion takeover approach.",
-      "storyKey": "altria+imperial",
+      "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+      "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb",
+      "summary": "ExxonMobil and partners commit to $13.85 billion Papua LNG project, reaching final investment decision.",
+      "storyKey": "exxonmobil+lng+papua",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | JD Vance Is Trying to Rebuild the Free Market",
-      "url": "https://www.wsj.com/opinion/jd-vance-is-trying-to-rebuild-the-free-market-1ca7e0af",
-      "summary": "Op-ed argues JD Vance is attempting to rebuild free-market economic policy.",
-      "storyKey": "freemarket+vance",
+      "title": "Opinion | Sam Altman Can Save Us From Himself",
+      "url": "https://www.wsj.com/opinion/sam-altman-can-save-us-from-himself-da47e97c",
+      "summary": "Opinion argues Sam Altman needs saving from himself amid OpenAI's challenges and ambitions.",
+      "storyKey": "altman+openai",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion",
-      "url": "https://www.wsj.com/tech/samsung-raises-u-s-semiconductor-investment-plans-to-133-billion-30703090",
-      "summary": "Samsung raises U.S. semiconductor investment plans to $133 billion.",
-      "storyKey": "samsung+semiconductor",
+      "title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
+      "url": "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9",
+      "summary": "TSMC selects Texas site for $22.6 billion chip-making campus, expanding U.S. manufacturing footprint.",
+      "storyKey": "texas+tsmc",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "College Football’s Most Valuable Players: Lawyers",
-      "url": "https://www.wsj.com/sports/football/college-footballs-most-valuable-players-lawyers-c9b23ef4",
-      "summary": "Lawyers emerge as pivotal, highly valuable players in college football's NIL era.",
-      "storyKey": "college+football+lawyers",
+      "title": "The Walmart Heiress Paying $13 Billion to Expand a Sports Empire",
+      "url": "https://www.wsj.com/sports/basketball/nancy-walton-laurie-walmart-nba-las-vegas-510b4b17",
+      "summary": "Walmart heiress pays $13 billion to expand her sports business empire.",
+      "storyKey": "empire+sports+walton",
       "source": "WSJ"
     }
   ],
   "research": [
     {
       "firm": "Goldman Sachs",
-      "show": "Exchanges",
-      "title": "Graham Capital on Macro Investing, AI, and Market Volatility",
-      "url": "https://podcasts.apple.com/us/podcast/graham-capital-on-macro-investing-ai-and-market-volatility/id948913991?i=1000807968198&uo=4",
-      "published": "2026-12-17T05:00:00+00:00",
+      "show": "The Markets",
+      "title": "Oil, Gold, and Copper: The Impact of Geopolitics and AI",
+      "url": "https://podcasts.apple.com/us/podcast/oil-gold-and-copper-the-impact-of-geopolitics-and-ai/id1683802600?i=1000808160453&uo=4",
+      "published": "2026-12-18T05:00:00+00:00",
       "kind": "podcast",
-      "duration": "25 min",
-      "summary": "As central banks shift policy and bonds move more closely with stocks, macro investing has new opportunities, says Ken Tropin, founder and chairman of Graham Capital Management. On the Goldman Sachs Exchanges: Great Investors podcast, he notes that bonds are providing less portfolio diversification amid elevated inflation, making cash more attractive in the short run. Meanwhile higher borrowing costs are “an overhang” for companies building artificial intelligence. He also discusses the risks to bonds from elevated US deficits and his views on hedge fund risk management. Tropin spoke with Tony Pasquariello, global head of hedge fund coverage for Goldman Sachs Global Banking & Markets."
+      "duration": "12 min",
+      "summary": "Oil price risks may skew to the upside going into 2027 having sold off materially after US midterm elections, says Sarah Kiernan, co-head of Global Commodities Sales and Global Commodities Financing & Structured Trading in Goldman Sachs FICC and Equities. On the Markets podcast, she notes that prices for refined oil products may normalize at a higher level due to pressure on refinery capacity. Kiernan also discusses how geopolitics and artificial intelligence are driving the markets for natural gas, gold, copper, and US power."
+    },
+    {
+      "firm": "Goldman Sachs",
+      "show": "Talks at GS",
+      "title": "Sal Khan on the Evolution of Learning in the AI Age",
+      "url": "https://podcasts.apple.com/us/podcast/sal-khan-on-the-evolution-of-learning-in-the-ai-age/id1373320104?i=1000808059639&uo=4",
+      "published": "2026-12-17T15:40:00+00:00",
+      "kind": "podcast",
+      "duration": "26 min",
+      "summary": "Education has long been constrained by geography, cost, and unequal access to one-on-one teaching support. In a Talks at GS session, Sal Khan, founder and CEO of the nonprofit Khan Academy, explains to Greg Shell of Goldman Sachs Asset Management how AI, combined with skilled teachers and evidence-based personalized learning, skilled teaching, and AI can broaden access to high-quality education to billions of people."
     },
     {
       "firm": "Morgan Stanley",
       "show": "Thoughts on the Market",
-      "title": "Where Companies Are Putting Their AI Dollars",
-      "url": "https://podcasts.apple.com/us/podcast/where-companies-are-putting-their-ai-dollars/id1466686717?i=1000807914388&uo=4",
-      "published": "2026-12-16T21:30:00+00:00",
+      "title": "The CEO Agenda for 2027",
+      "url": "https://podcasts.apple.com/us/podcast/the-ceo-agenda-for-2027/id1466686717?i=1000808125023&uo=4",
+      "published": "2026-12-17T23:30:00+00:00",
       "kind": "podcast",
-      "duration": "9 min",
-      "summary": "Are companies spending enough on AI to justify the substantial investment? Our analysts Michelle Weaver and Sabrina Hao discuss who stands to benefit. Read more insights from Morgan Stanley."
+      "duration": "13 min",
+      "summary": "Description: Morgan Stanley's Co-Heads of Investment Banking, Mo Assomull and Eli Gross, sit down with Global Head of Fixed Income Research Andrew Sheets to discuss what is top of mind for CEOs and boards, including AI strategy, the cost of capital and the risks of standing still. Read more insights from Morgan Stanley."
     }
   ]
 }

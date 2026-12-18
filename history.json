@@ -1,31 +1,4 @@
 {
-  "2026-11-26": [
-    {
-      "title": "Germany and France on Diverging Economic Paths, Surveys Show",
-      "url": "https://www.wsj.com/economy/global/germany-and-france-on-diverging-economic-paths-surveys-show-fe961a0d",
-      "storyKey": null
-    },
-    {
-      "title": "Marlboro Maker Altria Explores Deal for Rival Imperial Brands",
-      "url": "https://www.wsj.com/business/deals/altria-considering-possible-offer-for-imperial-brands-7cef494b",
-      "storyKey": null
-    },
-    {
-      "title": "Opinion | Searching for God in the AI Machine",
-      "url": "https://www.wsj.com/opinion/searching-for-god-in-the-ai-machine-4b52e760",
-      "storyKey": null
-    },
-    {
-      "title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
-      "url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0",
-      "storyKey": null
-    },
-    {
-      "title": "Aaron Rodgers Crashes America’s Thanksgiving",
-      "url": "https://www.wsj.com/sports/football/aaron-rodgers-steelers-thanksgiving-9e9ba621",
-      "storyKey": null
-    }
-  ],
   "2026-11-27": [
     {
       "title": "U.S. Set to Raise Tariffs on China, EU and Others",
@@ -583,10 +556,34 @@
       "storyKey": "college+football+lawyers"
     }
   ],
+  "2026-12-18": [
+    {
+      "title": "Gold on Track for Weekly Loss on Fed Rate-Hike Outlook",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9",
+      "storyKey": null
+    },
+    {
+      "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+      "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb",
+      "storyKey": "exxonmobil+lng+papua"
+    },
+    {
+      "title": "Opinion | Sam Altman Can Save Us From Himself",
+      "url": "https://www.wsj.com/opinion/sam-altman-can-save-us-from-himself-da47e97c",
+      "storyKey": "altman+openai"
+    },
+    {
+      "title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
+      "url": "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9",
+      "storyKey": "texas+tsmc"
+    },
+    {
+      "title": "The Walmart Heiress Paying $13 Billion to Expand a Sports Empire",
+      "url": "https://www.wsj.com/sports/basketball/nancy-walton-laurie-walmart-nba-las-vegas-510b4b17",
+      "storyKey": "empire+sports+walton"
+    }
+  ],
   "_research": {
-    "2026-11-26": [
-      "https://podcasts.apple.com/us/podcast/holiday-shopping-in-2026-higher-spending-fewer-bags/id1466686717?i=1000804068385&uo=4"
-    ],
     "2026-11-27": [
       "https://podcasts.apple.com/us/podcast/giving-thanks-after-a-bumpy-year-in-markets/id1466686717?i=1000804405128&uo=4"
     ],
@@ -644,6 +641,11 @@
     "2026-12-17": [
       "https://podcasts.apple.com/us/podcast/graham-capital-on-macro-investing-ai-and-market-volatility/id948913991?i=1000807968198&uo=4",
       "https://podcasts.apple.com/us/podcast/where-companies-are-putting-their-ai-dollars/id1466686717?i=1000807914388&uo=4"
+    ],
+    "2026-12-18": [
+      "https://podcasts.apple.com/us/podcast/oil-gold-and-copper-the-impact-of-geopolitics-and-ai/id1683802600?i=1000808160453&uo=4",
+      "https://podcasts.apple.com/us/podcast/sal-khan-on-the-evolution-of-learning-in-the-ai-age/id1373320104?i=1000808059639&uo=4",
+      "https://podcasts.apple.com/us/podcast/the-ceo-agenda-for-2027/id1466686717?i=1000808125023&uo=4"
     ]
   }
 }
