@@ -1,31 +1,4 @@
 {
-  "2026-11-27": [
-    {
-      "title": "U.S. Set to Raise Tariffs on China, EU and Others",
-      "url": "https://www.wsj.com/economy/trade/u-s-set-to-raise-tariffs-on-china-eu-and-others-e991efdb",
-      "storyKey": "tariffs+trade+us"
-    },
-    {
-      "title": "Lumibird Shares Surge After Thales Targets Majority Stake in $483 Million Laser Deal",
-      "url": "https://www.wsj.com/business/deals/lumibird-shares-surge-after-thales-targets-majority-stake-in-483-million-laser-deal-48d6e693",
-      "storyKey": "lumibird+thales"
-    },
-    {
-      "title": "Opinion | America Hits the Brakes on AI",
-      "url": "https://www.wsj.com/opinion/america-hits-the-brakes-on-ai-84a63996",
-      "storyKey": "ai+america+brakes"
-    },
-    {
-      "title": "The AI Boom Looks Alive and Well in Asia",
-      "url": "https://www.wsj.com/tech/ai/the-ai-boom-looks-alive-and-well-in-asia-59841697",
-      "storyKey": "ai+asia+boom"
-    },
-    {
-      "title": "They Call Him Bazooka Joe—and He Just Blew Up the Dallas Cowboys’ Season",
-      "url": "https://www.wsj.com/sports/football/joe-milton-eagles-cowboys-22c44f1e",
-      "storyKey": "bazooka+cowboys+joe"
-    }
-  ],
   "2026-11-28": [
     {
       "title": "Saudi Engineer Accused of Bugging OpenAI to Be Released on $1 Million Bond",
@@ -583,10 +556,34 @@
       "storyKey": "sportsempire+waltonfamily"
     }
   ],
+  "2026-12-19": [
+    {
+      "title": "Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him",
+      "url": "https://www.wsj.com/economy/trade/eight-charts-showing-how-trumps-trade-breakup-will-outlast-him-7494854f",
+      "storyKey": null
+    },
+    {
+      "title": "Bayer Partners With China’s Ribo in Up to $1 Billion Deal for Heart Drugs",
+      "url": "https://www.wsj.com/tech/biotech/bayer-partners-with-chinas-ribo-in-up-to-1-billion-deal-for-heart-drugs-b8a6f373",
+      "storyKey": "bayer+ribo"
+    },
+    {
+      "title": "Opinion | The Fed’s Inflation Target Will Hurt Our Kids",
+      "url": "https://www.wsj.com/opinion/the-feds-inflation-target-will-hurt-our-kids-6d87645c",
+      "storyKey": "fed+inflationtarget"
+    },
+    {
+      "title": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+      "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
+      "storyKey": "openai+safety"
+    },
+    {
+      "title": "The Senate Will Vote on the College Sports Bill—Again. Here’s What to Know.",
+      "url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5",
+      "storyKey": "bill+college+sports"
+    }
+  ],
   "_research": {
-    "2026-11-27": [
-      "https://podcasts.apple.com/us/podcast/giving-thanks-after-a-bumpy-year-in-markets/id1466686717?i=1000804405128&uo=4"
-    ],
     "2026-11-28": [
       "https://podcasts.apple.com/us/podcast/a-new-season-of-what-should-i-do-with-my-money/id1466686717?i=1000804558462&uo=4"
     ],
@@ -646,6 +643,10 @@
       "https://podcasts.apple.com/us/podcast/oil-gold-and-copper-the-impact-of-geopolitics-and-ai/id1683802600?i=1000808160453&uo=4",
       "https://podcasts.apple.com/us/podcast/sal-khan-on-the-evolution-of-learning-in-the-ai-age/id1373320104?i=1000808059639&uo=4",
       "https://podcasts.apple.com/us/podcast/the-ceo-agenda-for-2027/id1466686717?i=1000808125023&uo=4"
+    ],
+    "2026-12-19": [
+      "https://podcasts.apple.com/us/podcast/how-a-divided-washington-could-move-markets-in-2027/id1466686717?i=1000808309488&uo=4",
+      "https://podcasts.apple.com/us/podcast/credit-markets-in-2027-ai-software-and-defaults-in/id1456184829?i=1000808230892&uo=4"
     ]
   }
 }

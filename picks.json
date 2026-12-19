@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T15:45:18.966463+00:00",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T10:44:58.029035+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost",
-      "url": "https://www.wsj.com/economy/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22",
+      "title": "Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him",
+      "url": "https://www.wsj.com/economy/trade/eight-charts-showing-how-trumps-trade-breakup-will-outlast-him-7494854f",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -14,70 +14,60 @@
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Exclusive | Akzo Nobel, Axalta Outline $25 Billion Merger Details",
-      "url": "https://www.wsj.com/business/deals/akzo-nobel-axalta-outline-leadership-structure-ahead-of-25-billion-merger-c9763145",
-      "summary": "Akzo Nobel and Axalta detail terms of their $25 billion merger agreement.",
-      "storyKey": "akzonobel+axalta",
+      "title": "Bayer Partners With China’s Ribo in Up to $1 Billion Deal for Heart Drugs",
+      "url": "https://www.wsj.com/tech/biotech/bayer-partners-with-chinas-ribo-in-up-to-1-billion-deal-for-heart-drugs-b8a6f373",
+      "summary": "Bayer partners with China's Ribo in up to $1 billion deal for heart drugs.",
+      "storyKey": "bayer+ribo",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Anthropic’s End of the Beginning",
-      "url": "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc",
-      "summary": "Opinion piece argues Anthropic's AI progress marks \"the end of the beginning\" for the industry.",
-      "storyKey": "ai+anthropic",
+      "title": "Opinion | The Fed’s Inflation Target Will Hurt Our Kids",
+      "url": "https://www.wsj.com/opinion/the-feds-inflation-target-will-hurt-our-kids-6d87645c",
+      "summary": "Opinion argues the Fed's inflation target will harm future generations economically.",
+      "storyKey": "fed+inflationtarget",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
-      "url": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92",
-      "summary": "Google agrees to restrict AI for children in a $1 billion FTC settlement.",
-      "storyKey": "ftc+google",
+      "title": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+      "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
+      "summary": "OpenAI reverses summer safety shake-up after internal researcher clashes, per exclusive report.",
+      "storyKey": "openai+safety",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Walmart Heiress Paying $13 Billion to Expand a Sports Empire",
-      "url": "https://www.wsj.com/sports/basketball/nancy-walton-laurie-walmart-nba-las-vegas-510b4b17",
-      "summary": "Walmart heiress spends $13 billion to expand her growing sports ownership empire.",
-      "storyKey": "sportsempire+waltonfamily",
+      "title": "The Senate Will Vote on the College Sports Bill—Again. Here’s What to Know.",
+      "url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5",
+      "summary": "Senate to vote again on college sports bill affecting athlete compensation rules.",
+      "storyKey": "bill+college+sports",
       "source": "WSJ"
     }
   ],
   "research": [
     {
-      "firm": "Goldman Sachs",
-      "show": "The Markets",
-      "title": "Oil, Gold, and Copper: The Impact of Geopolitics and AI",
-      "url": "https://podcasts.apple.com/us/podcast/oil-gold-and-copper-the-impact-of-geopolitics-and-ai/id1683802600?i=1000808160453&uo=4",
-      "published": "2026-12-18T05:00:00+00:00",
-      "kind": "podcast",
-      "duration": "12 min",
-      "summary": "Oil price risks may skew to the upside going into 2027 having sold off materially after US midterm elections, says Sarah Kiernan, co-head of Global Commodities Sales and Global Commodities Financing & Structured Trading in Goldman Sachs FICC and Equities. On the Markets podcast, she notes that prices for refined oil products may normalize at a higher level due to pressure on refinery capacity. Kiernan also discusses how geopolitics and artificial intelligence are driving the markets for natural gas, gold, copper, and US power."
-    },
-    {
-      "firm": "Goldman Sachs",
-      "show": "Talks at GS",
-      "title": "Sal Khan on the Evolution of Learning in the AI Age",
-      "url": "https://podcasts.apple.com/us/podcast/sal-khan-on-the-evolution-of-learning-in-the-ai-age/id1373320104?i=1000808059639&uo=4",
-      "published": "2026-12-17T15:40:00+00:00",
-      "kind": "podcast",
-      "duration": "26 min",
-      "summary": "Education has long been constrained by geography, cost, and unequal access to one-on-one teaching support. In a Talks at GS session, Sal Khan, founder and CEO of the nonprofit Khan Academy, explains to Greg Shell of Goldman Sachs Asset Management how AI, combined with skilled teachers and evidence-based personalized learning, skilled teaching, and AI can broaden access to high-quality education to billions of people."
-    },
-    {
       "firm": "Morgan Stanley",
       "show": "Thoughts on the Market",
-      "title": "The CEO Agenda for 2027",
-      "url": "https://podcasts.apple.com/us/podcast/the-ceo-agenda-for-2027/id1466686717?i=1000808125023&uo=4",
-      "published": "2026-12-17T23:30:00+00:00",
+      "title": "How a Divided Washington Could Move Markets in 2027",
+      "url": "https://podcasts.apple.com/us/podcast/how-a-divided-washington-could-move-markets-in-2027/id1466686717?i=1000808309488&uo=4",
+      "published": "2026-12-18T21:30:00+00:00",
       "kind": "podcast",
-      "duration": "13 min",
-      "summary": "Description: Morgan Stanley's Co-Heads of Investment Banking, Mo Assomull and Eli Gross, sit down with Global Head of Fixed Income Research Andrew Sheets to discuss what is top of mind for CEOs and boards, including AI strategy, the cost of capital and the risks of standing still. Read more insights from Morgan Stanley."
+      "duration": "4 min",
+      "summary": "From trade tensions with China to domestic debates over the cost of powering AI, Ariana Salvatore, Head of Public Policy Research, examines the impact of the midterms in the year to come. Read more insights from Morgan Stanley."
+    },
+    {
+      "firm": "J.P. Morgan",
+      "show": "Making Sense",
+      "title": "Credit markets in 2027: AI, software and defaults in a high-for-long world",
+      "url": "https://podcasts.apple.com/us/podcast/credit-markets-in-2027-ai-software-and-defaults-in/id1456184829?i=1000808230892&uo=4",
+      "published": "2026-12-18T14:25:17+00:00",
+      "kind": "podcast",
+      "duration": "20 min",
+      "summary": "In this episode of Making Sense, Stephen Dulake, co-head of Fundamental Research, is joined by Jake Pollack, head of North American Credit Trading and Global Credit Financing, to discuss the outlook for credit markets in 2027. They take stock of recent volatility, investor positioning and market liquidity, then explore the scale of expected AI-related issuance and how investors are distinguishing hyperscalers from more capital-intensive neoclouds. The conversation also examines software refinancing risk, private credit, the effects of a higher-for-longer rate environment and the potential for more stress in leveraged loans."
     }
   ]
 }
