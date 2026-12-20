@@ -1,31 +1,4 @@
 {
-  "2026-11-28": [
-    {
-      "title": "Saudi Engineer Accused of Bugging OpenAI to Be Released on $1 Million Bond",
-      "url": "https://www.wsj.com/tech/saudi-engineer-accused-of-bugging-openai-to-be-released-on-1-million-bond-954f048e",
-      "storyKey": null
-    },
-    {
-      "title": "Analog Devices Profit, Revenue Rise but Forecast Is Mixed",
-      "url": "https://www.wsj.com/business/earnings/analog-devices-profit-revenue-rise-as-industrial-data-center-demand-surges-3dfef138",
-      "storyKey": "analog+devices+earnings"
-    },
-    {
-      "title": "Opinion | Nvidia and Failing U.S. Export Controls",
-      "url": "https://www.wsj.com/opinion/nvidia-chips-u-s-export-controls-china-jensen-huang-c457c915",
-      "storyKey": "controls+export+nvidia"
-    },
-    {
-      "title": "Cisco, OpenAI Launch Project to Safeguard Agentic AI",
-      "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
-      "storyKey": "agentic+cisco+openai"
-    },
-    {
-      "title": "A Family Feud as Big as Texas Hangs Over Houston’s NFL Team",
-      "url": "https://www.wsj.com/sports/football/houston-texans-mcnair-family-feud-6ac45e98",
-      "storyKey": "feud+houston+nfl"
-    }
-  ],
   "2026-11-29": [
     {
       "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’",
@@ -583,10 +556,34 @@
       "storyKey": "college+sportsbill"
     }
   ],
+  "2026-12-20": [
+    {
+      "title": "Philippine Central Bank Raises Rates for Fifth Time This Year",
+      "url": "https://www.wsj.com/economy/central-banking/philippine-central-bank-raises-rates-for-fifth-straight-meeting-5ea16f02",
+      "storyKey": "centralbank+philippines"
+    },
+    {
+      "title": "Nike Sales, Profit Fall as Turnaround Continues at Slow Pace",
+      "url": "https://www.wsj.com/business/earnings/nike-sales-profit-fall-as-turnaround-continues-at-slow-pace-d7ddf0e5",
+      "storyKey": "earnings+nike"
+    },
+    {
+      "title": "Opinion | The Legal Fight Over Prediction Markets",
+      "url": "https://www.wsj.com/opinion/states-sue-cftc-gambling-prediction-markets-28bef9da",
+      "storyKey": "markets+prediction"
+    },
+    {
+      "title": "We’re Finally Seeing a Desire for National AI Regulation",
+      "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927",
+      "storyKey": "ai+regulation"
+    },
+    {
+      "title": "The Most Popular Players in Baseball Are Ohtani, Judge…and Rocky Colavito?",
+      "url": "https://www.wsj.com/sports/baseball/rocky-colavito-baseball-reference-62a76769",
+      "storyKey": "baseball+popularity"
+    }
+  ],
   "_research": {
-    "2026-11-28": [
-      "https://podcasts.apple.com/us/podcast/a-new-season-of-what-should-i-do-with-my-money/id1466686717?i=1000804558462&uo=4"
-    ],
     "2026-11-29": [],
     "2026-11-30": [],
     "2026-12-01": [
@@ -647,6 +644,7 @@
     "2026-12-19": [
       "https://podcasts.apple.com/us/podcast/how-a-divided-washington-could-move-markets-in-2027/id1466686717?i=1000808309488&uo=4",
       "https://podcasts.apple.com/us/podcast/credit-markets-in-2027-ai-software-and-defaults-in/id1456184829?i=1000808230892&uo=4"
-    ]
+    ],
+    "2026-12-20": []
   }
 }

@@ -1,73 +1,52 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T14:58:37.788204+00:00",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T10:48:36.526309+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/chattanooga-mountain-real-estate-a3114bdb",
-      "summary": "",
-      "storyKey": null,
+      "title": "Philippine Central Bank Raises Rates for Fifth Time This Year",
+      "url": "https://www.wsj.com/economy/central-banking/philippine-central-bank-raises-rates-for-fifth-straight-meeting-5ea16f02",
+      "summary": "Philippine central bank raised rates for the fifth time this year, a notable policy tightening move.",
+      "storyKey": "centralbank+philippines",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "BT Group’s Rescue Deal for Telecom Rival TalkTalk Cleared by U.K. Government",
-      "url": "https://www.wsj.com/business/telecom/bt-groups-rescue-deal-for-telecom-rival-talktalk-cleared-by-u-k-government-16316ee3",
-      "summary": "U.K. government cleared BT Group's rescue deal to acquire rival telecom TalkTalk.",
-      "storyKey": "bt+talktalk",
+      "title": "Nike Sales, Profit Fall as Turnaround Continues at Slow Pace",
+      "url": "https://www.wsj.com/business/earnings/nike-sales-profit-fall-as-turnaround-continues-at-slow-pace-d7ddf0e5",
+      "summary": "Nike reported falling sales and profit, showing its turnaround remains slow-paced.",
+      "storyKey": "earnings+nike",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | The Fed’s Inflation Target Will Hurt Our Kids",
-      "url": "https://www.wsj.com/opinion/the-feds-inflation-target-will-hurt-our-kids-6d87645c",
-      "summary": "Opinion argues the Fed's inflation target policy will harm future generations economically.",
-      "storyKey": "fed+inflationtarget",
+      "title": "Opinion | The Legal Fight Over Prediction Markets",
+      "url": "https://www.wsj.com/opinion/states-sue-cftc-gambling-prediction-markets-28bef9da",
+      "summary": "Opinion column examines the legal battle over prediction markets' regulatory status.",
+      "storyKey": "markets+prediction",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
-      "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
-      "summary": "OpenAI reversed its summer safety restructuring after clashes with researchers, per exclusive report.",
-      "storyKey": "openai+safety",
+      "title": "We’re Finally Seeing a Desire for National AI Regulation",
+      "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927",
+      "summary": "Analysis argues a genuine push for national AI regulation is finally emerging.",
+      "storyKey": "ai+regulation",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Senate Will Vote on the College Sports Bill—Again. Here’s What to Know.",
-      "url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5",
-      "summary": "Senate to vote again on college sports bill affecting athlete compensation rules.",
-      "storyKey": "college+sportsbill",
+      "title": "The Most Popular Players in Baseball Are Ohtani, Judge…and Rocky Colavito?",
+      "url": "https://www.wsj.com/sports/baseball/rocky-colavito-baseball-reference-62a76769",
+      "summary": "Piece ranks baseball's most popular players, including Ohtani, Judge, and Rocky Colavito.",
+      "storyKey": "baseball+popularity",
       "source": "WSJ"
     }
   ],
-  "research": [
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "How a Divided Washington Could Move Markets in 2027",
-      "url": "https://podcasts.apple.com/us/podcast/how-a-divided-washington-could-move-markets-in-2027/id1466686717?i=1000808309488&uo=4",
-      "published": "2026-12-18T21:30:00+00:00",
-      "kind": "podcast",
-      "duration": "4 min",
-      "summary": "From trade tensions with China to domestic debates over the cost of powering AI, Ariana Salvatore, Head of Public Policy Research, examines the impact of the midterms in the year to come. Read more insights from Morgan Stanley."
-    },
-    {
-      "firm": "J.P. Morgan",
-      "show": "Making Sense",
-      "title": "Credit markets in 2027: AI, software and defaults in a high-for-long world",
-      "url": "https://podcasts.apple.com/us/podcast/credit-markets-in-2027-ai-software-and-defaults-in/id1456184829?i=1000808230892&uo=4",
-      "published": "2026-12-18T14:25:17+00:00",
-      "kind": "podcast",
-      "duration": "20 min",
-      "summary": "In this episode of Making Sense, Stephen Dulake, co-head of Fundamental Research, is joined by Jake Pollack, head of North American Credit Trading and Global Credit Financing, to discuss the outlook for credit markets in 2027. They take stock of recent volatility, investor positioning and market liquidity, then explore the scale of expected AI-related issuance and how investors are distinguishing hyperscalers from more capital-intensive neoclouds. The conversation also examines software refinancing risk, private credit, the effects of a higher-for-longer rate environment and the potential for more stress in leveraged loans."
-    }
-  ]
+  "research": []
 }
