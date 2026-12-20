@@ -1,23 +1,23 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T10:48:36.526309+00:00",
+  "generatedAt": "2026-12-20T15:14:34.832184+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Philippine Central Bank Raises Rates for Fifth Time This Year",
-      "url": "https://www.wsj.com/economy/central-banking/philippine-central-bank-raises-rates-for-fifth-straight-meeting-5ea16f02",
-      "summary": "Philippine central bank raised rates for the fifth time this year, a notable policy tightening move.",
-      "storyKey": "centralbank+philippines",
+      "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
+      "url": "https://www.wsj.com/economy/central-banking/new-york-feds-williams-further-tightening-will-likely-be-appropriate-next-year-bcf4577a",
+      "summary": "NY Fed's Williams says further tightening likely appropriate next year, signaling hawkish policy outlook.",
+      "storyKey": "fed+tightening",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Nike Sales, Profit Fall as Turnaround Continues at Slow Pace",
-      "url": "https://www.wsj.com/business/earnings/nike-sales-profit-fall-as-turnaround-continues-at-slow-pace-d7ddf0e5",
-      "summary": "Nike reported falling sales and profit, showing its turnaround remains slow-paced.",
-      "storyKey": "earnings+nike",
+      "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
+      "url": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15",
+      "summary": "BlackBerry raises outlook after demand drives jump in profit and revenue.",
+      "storyKey": "blackberry+earnings",
       "source": "WSJ"
     },
     {
@@ -25,7 +25,7 @@
       "label": "Op-Ed",
       "title": "Opinion | The Legal Fight Over Prediction Markets",
       "url": "https://www.wsj.com/opinion/states-sue-cftc-gambling-prediction-markets-28bef9da",
-      "summary": "Opinion column examines the legal battle over prediction markets' regulatory status.",
+      "summary": "Opinion piece examines the ongoing legal battle over prediction markets' regulatory status.",
       "storyKey": "markets+prediction",
       "source": "WSJ"
     },
@@ -34,17 +34,17 @@
       "label": "Tech",
       "title": "We’re Finally Seeing a Desire for National AI Regulation",
       "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927",
-      "summary": "Analysis argues a genuine push for national AI regulation is finally emerging.",
+      "summary": "Column argues a new desire for national AI regulation is finally emerging.",
       "storyKey": "ai+regulation",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Most Popular Players in Baseball Are Ohtani, Judge…and Rocky Colavito?",
-      "url": "https://www.wsj.com/sports/baseball/rocky-colavito-baseball-reference-62a76769",
-      "summary": "Piece ranks baseball's most popular players, including Ohtani, Judge, and Rocky Colavito.",
-      "storyKey": "baseball+popularity",
+      "title": "A Double-Overtime Miracle Just Decided the College Football Game of the Year",
+      "url": "https://www.wsj.com/sports/football/miami-texas-tech-college-football-playoff-263d4ae3",
+      "summary": "Double-overtime finish decides the college football game of the year.",
+      "storyKey": "cfb+playoff",
       "source": "WSJ"
     }
   ],

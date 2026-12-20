@@ -558,14 +558,14 @@
   ],
   "2026-12-20": [
     {
-      "title": "Philippine Central Bank Raises Rates for Fifth Time This Year",
-      "url": "https://www.wsj.com/economy/central-banking/philippine-central-bank-raises-rates-for-fifth-straight-meeting-5ea16f02",
-      "storyKey": "centralbank+philippines"
+      "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
+      "url": "https://www.wsj.com/economy/central-banking/new-york-feds-williams-further-tightening-will-likely-be-appropriate-next-year-bcf4577a",
+      "storyKey": "fed+tightening"
     },
     {
-      "title": "Nike Sales, Profit Fall as Turnaround Continues at Slow Pace",
-      "url": "https://www.wsj.com/business/earnings/nike-sales-profit-fall-as-turnaround-continues-at-slow-pace-d7ddf0e5",
-      "storyKey": "earnings+nike"
+      "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
+      "url": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15",
+      "storyKey": "blackberry+earnings"
     },
     {
       "title": "Opinion | The Legal Fight Over Prediction Markets",
@@ -578,9 +578,9 @@
       "storyKey": "ai+regulation"
     },
     {
-      "title": "The Most Popular Players in Baseball Are Ohtani, Judge…and Rocky Colavito?",
-      "url": "https://www.wsj.com/sports/baseball/rocky-colavito-baseball-reference-62a76769",
-      "storyKey": "baseball+popularity"
+      "title": "A Double-Overtime Miracle Just Decided the College Football Game of the Year",
+      "url": "https://www.wsj.com/sports/football/miami-texas-tech-college-football-playoff-263d4ae3",
+      "storyKey": "cfb+playoff"
     }
   ],
   "_research": {
