@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T15:14:34.832184+00:00",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T12:56:46.305694+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
-      "url": "https://www.wsj.com/economy/central-banking/new-york-feds-williams-further-tightening-will-likely-be-appropriate-next-year-bcf4577a",
-      "summary": "NY Fed's Williams says further tightening likely appropriate next year, signaling hawkish policy outlook.",
-      "storyKey": "fed+tightening",
+      "title": "U.S. PCE Inflation Data Could Move Treasury Yields, Dollar",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca",
+      "summary": "US PCE inflation data could move Treasury yields and the dollar, a key market signal.",
+      "storyKey": "inflation+pce",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
-      "url": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15",
-      "summary": "BlackBerry raises outlook after demand drives jump in profit and revenue.",
-      "storyKey": "blackberry+earnings",
+      "title": "French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi’s SFR",
+      "url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437",
+      "summary": "French telecom firms sign nearly $21.7 billion deal to acquire Patrick Drahi's SFR.",
+      "storyKey": "sfr+telecom",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | The Legal Fight Over Prediction Markets",
-      "url": "https://www.wsj.com/opinion/states-sue-cftc-gambling-prediction-markets-28bef9da",
-      "summary": "Opinion piece examines the ongoing legal battle over prediction markets' regulatory status.",
-      "storyKey": "markets+prediction",
+      "title": "Opinion | A Federal Reserve for Main Street",
+      "url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d",
+      "summary": "Opinion argues for reshaping the Federal Reserve's focus toward Main Street economic concerns.",
+      "storyKey": "fed+mainstreet",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "We’re Finally Seeing a Desire for National AI Regulation",
-      "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927",
-      "summary": "Column argues a new desire for national AI regulation is finally emerging.",
-      "storyKey": "ai+regulation",
+      "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+      "url": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5",
+      "summary": "Nvidia reportedly used compliance shortcuts and workarounds to succeed in the Chinese market.",
+      "storyKey": "china+nvidia",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "A Double-Overtime Miracle Just Decided the College Football Game of the Year",
-      "url": "https://www.wsj.com/sports/football/miami-texas-tech-college-football-playoff-263d4ae3",
-      "summary": "Double-overtime finish decides the college football game of the year.",
-      "storyKey": "cfb+playoff",
+      "title": "The NFL’s Hottest Quarterback Is Playing for a $250 Million Payday",
+      "url": "https://www.wsj.com/sports/football/bryce-young-carolina-panthers-124c2780",
+      "summary": "NFL's hottest quarterback is playing for a potential $250 million contract payday.",
+      "storyKey": "nfl+quarterback",
       "source": "WSJ"
     }
   ],
