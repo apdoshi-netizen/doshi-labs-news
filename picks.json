@@ -1,14 +1,14 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T12:56:46.305694+00:00",
+  "generatedAt": "2026-12-21T18:55:43.334293+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "U.S. PCE Inflation Data Could Move Treasury Yields, Dollar",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca",
-      "summary": "US PCE inflation data could move Treasury yields and the dollar, a key market signal.",
-      "storyKey": "inflation+pce",
+      "title": "U.S. Import Prices Increased in November",
+      "url": "https://www.wsj.com/economy/u-s-import-prices-increased-in-november-c95cd72d",
+      "summary": "U.S. import prices rose in November, a fresh inflation data point relevant to Fed policy outlook.",
+      "storyKey": "import+prices",
       "source": "WSJ"
     },
     {
@@ -16,8 +16,8 @@
       "label": "Micro",
       "title": "French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi’s SFR",
       "url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437",
-      "summary": "French telecom firms sign nearly $21.7 billion deal to acquire Patrick Drahi's SFR.",
-      "storyKey": "sfr+telecom",
+      "summary": "French telecom firms agreed a nearly $21.7 billion deal to acquire Drahi's SFR.",
+      "storyKey": "drahi+sfr",
       "source": "WSJ"
     },
     {
@@ -25,17 +25,17 @@
       "label": "Op-Ed",
       "title": "Opinion | A Federal Reserve for Main Street",
       "url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d",
-      "summary": "Opinion argues for reshaping the Federal Reserve's focus toward Main Street economic concerns.",
+      "summary": "Opinion argues for reshaping the Federal Reserve to better serve Main Street interests.",
       "storyKey": "fed+mainstreet",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
-      "url": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5",
-      "summary": "Nvidia reportedly used compliance shortcuts and workarounds to succeed in the Chinese market.",
-      "storyKey": "china+nvidia",
+      "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
+      "url": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020",
+      "summary": "OpenAI faces a delicate IPO tightrope navigating growth and scrutiny expected in 2027.",
+      "storyKey": "ipo+openai",
       "source": "WSJ"
     },
     {
@@ -43,10 +43,21 @@
       "label": "Sports",
       "title": "The NFL’s Hottest Quarterback Is Playing for a $250 Million Payday",
       "url": "https://www.wsj.com/sports/football/bryce-young-carolina-panthers-124c2780",
-      "summary": "NFL's hottest quarterback is playing for a potential $250 million contract payday.",
-      "storyKey": "nfl+quarterback",
+      "summary": "The NFL's hottest quarterback is set for a $250 million contract payday.",
+      "storyKey": "nfl+payday+qb",
       "source": "WSJ"
     }
   ],
-  "research": []
+  "research": [
+    {
+      "firm": "Goldman Sachs",
+      "show": "Talks at GS",
+      "title": "World Cup Star Sir Geoff Hurst and Grassroot Soccer's Rachel Riley MBE: The Power of Sport",
+      "url": "https://podcasts.apple.com/us/podcast/world-cup-star-sir-geoff-hurst-and-grassroot-soccers/id1373320104?i=1000808709273&uo=4",
+      "published": "2026-12-21T17:04:00+00:00",
+      "kind": "podcast",
+      "duration": "14 min",
+      "summary": "Grassroot Soccer has reached more than 25 million adolescents in over 60 countries, and leverages the power of soccer to equip young people with the life-saving information, services, and mentorship they need to live healthier lives. In a Talks at GS episode that marks 60 years since 1966, Sir Geoff Hurst, the star of England's 1966 World Cup-winning team, and Rachel Riley MBE, Grassroot Soccer's UK Board Chair & Global Ambassador, join fellow Grassroot Soccer Board member & Co-Head of Goldman Sachs’ Financial Institutions Group, Stephen Considine, for a conversation on Hurst's career, leadership, Grassroot Soccer's mission, mental health, and the enduring power of the game to inspire change."
+    }
+  ]
 }

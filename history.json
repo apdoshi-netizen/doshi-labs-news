@@ -558,14 +558,14 @@
   ],
   "2026-12-21": [
     {
-      "title": "U.S. PCE Inflation Data Could Move Treasury Yields, Dollar",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca",
-      "storyKey": "inflation+pce"
+      "title": "U.S. Import Prices Increased in November",
+      "url": "https://www.wsj.com/economy/u-s-import-prices-increased-in-november-c95cd72d",
+      "storyKey": "import+prices"
     },
     {
       "title": "French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi’s SFR",
       "url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437",
-      "storyKey": "sfr+telecom"
+      "storyKey": "drahi+sfr"
     },
     {
       "title": "Opinion | A Federal Reserve for Main Street",
@@ -573,14 +573,14 @@
       "storyKey": "fed+mainstreet"
     },
     {
-      "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
-      "url": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5",
-      "storyKey": "china+nvidia"
+      "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
+      "url": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020",
+      "storyKey": "ipo+openai"
     },
     {
       "title": "The NFL’s Hottest Quarterback Is Playing for a $250 Million Payday",
       "url": "https://www.wsj.com/sports/football/bryce-young-carolina-panthers-124c2780",
-      "storyKey": "nfl+quarterback"
+      "storyKey": "nfl+payday+qb"
     }
   ],
   "_research": {
@@ -645,6 +645,8 @@
       "https://podcasts.apple.com/us/podcast/credit-markets-in-2027-ai-software-and-defaults-in/id1456184829?i=1000808230892&uo=4"
     ],
     "2026-12-20": [],
-    "2026-12-21": []
+    "2026-12-21": [
+      "https://podcasts.apple.com/us/podcast/world-cup-star-sir-geoff-hurst-and-grassroot-soccers/id1373320104?i=1000808709273&uo=4"
+    ]
   }
 }
