@@ -1,23 +1,23 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T12:39:45.307599+00:00",
+  "generatedAt": "2026-12-22T16:43:58.038842+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "The Mighty Dollar Will Dent Corporate Profits",
-      "url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9",
-      "summary": "Strong dollar expected to weigh on corporate earnings, signaling broad cross-asset market impact.",
-      "storyKey": "corporateprofits+dollar",
+      "title": "Dollar Looks Overvalued Against Euro and Sterling",
+      "url": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea",
+      "summary": "Dollar appears overvalued versus euro and sterling, signaling potential currency shifts affecting global markets.",
+      "storyKey": "dollar+euro",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "France’s Safran Signs $570 Million Deal for American Engine-Parts Maker TGS",
-      "url": "https://www.wsj.com/business/deals/frances-safran-signs-570-million-deal-for-american-engine-parts-maker-tgs-39662387",
-      "summary": "France’s Safran signs $570 million deal to acquire American engine-parts maker TGS.",
-      "storyKey": "safran+tgs",
+      "title": "Shell to Sell Stake in Silicon Ranch to Apollo for $1.46 Billion",
+      "url": "https://www.wsj.com/business/energy-oil/shell-to-sell-stake-in-silicon-ranch-to-apollo-for-1-46-billion-4a69f35d",
+      "summary": "Shell to sell its Silicon Ranch stake to Apollo for $1.46 billion.",
+      "storyKey": "apollo+shell",
       "source": "WSJ"
     },
     {
@@ -25,26 +25,26 @@
       "label": "Op-Ed",
       "title": "Opinion | Canadian Patients Pay Twice for Healthcare",
       "url": "https://www.wsj.com/opinion/canadian-patients-pay-twice-for-healthcare-34dc0e35",
-      "summary": "Op-ed argues Canadian patients effectively pay twice under the country's healthcare system.",
+      "summary": "Opinion argues Canadian patients effectively pay twice for healthcare services.",
       "storyKey": "canada+healthcare",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
-      "url": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c",
-      "summary": "Venture-capital firms are betting more startups will reach trillion-dollar valuations.",
-      "storyKey": "trilliondollar+vc",
+      "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
+      "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4",
+      "summary": "Oracle says it's fully funded but needs OpenAI to secure its own financing.",
+      "storyKey": "openai+oracle",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "Exclusive | Infantino Pledged $75 Million at Trump’s Board of Peace—and Left FIFA in the Dark",
-      "url": "https://www.wsj.com/sports/soccer/infantino-trump-board-of-peace-fifa-dfd974d4",
-      "summary": "Infantino pledged $75 million at Trump’s Board of Peace, leaving FIFA uninformed.",
-      "storyKey": "boardofpeace+infantino",
+      "title": "The $14 Million Prank: NFL Fans Are Plotting to Financially Sabotage Their Rivals",
+      "url": "https://www.wsj.com/sports/football/caleb-williams-pro-bowl-bears-lions-5de40f5a",
+      "summary": "NFL fans plot a $14 million",
+      "storyKey": "nfl+sabotage",
       "source": "WSJ"
     }
   ],
