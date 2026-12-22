@@ -1,63 +1,73 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T18:55:43.334293+00:00",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T12:39:45.307599+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "U.S. Import Prices Increased in November",
-      "url": "https://www.wsj.com/economy/u-s-import-prices-increased-in-november-c95cd72d",
-      "summary": "U.S. import prices rose in November, a fresh inflation data point relevant to Fed policy outlook.",
-      "storyKey": "import+prices",
+      "title": "The Mighty Dollar Will Dent Corporate Profits",
+      "url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9",
+      "summary": "Strong dollar expected to weigh on corporate earnings, signaling broad cross-asset market impact.",
+      "storyKey": "corporateprofits+dollar",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi’s SFR",
-      "url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437",
-      "summary": "French telecom firms agreed a nearly $21.7 billion deal to acquire Drahi's SFR.",
-      "storyKey": "drahi+sfr",
+      "title": "France’s Safran Signs $570 Million Deal for American Engine-Parts Maker TGS",
+      "url": "https://www.wsj.com/business/deals/frances-safran-signs-570-million-deal-for-american-engine-parts-maker-tgs-39662387",
+      "summary": "France’s Safran signs $570 million deal to acquire American engine-parts maker TGS.",
+      "storyKey": "safran+tgs",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | A Federal Reserve for Main Street",
-      "url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d",
-      "summary": "Opinion argues for reshaping the Federal Reserve to better serve Main Street interests.",
-      "storyKey": "fed+mainstreet",
+      "title": "Opinion | Canadian Patients Pay Twice for Healthcare",
+      "url": "https://www.wsj.com/opinion/canadian-patients-pay-twice-for-healthcare-34dc0e35",
+      "summary": "Op-ed argues Canadian patients effectively pay twice under the country's healthcare system.",
+      "storyKey": "canada+healthcare",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
-      "url": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020",
-      "summary": "OpenAI faces a delicate IPO tightrope navigating growth and scrutiny expected in 2027.",
-      "storyKey": "ipo+openai",
+      "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
+      "url": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c",
+      "summary": "Venture-capital firms are betting more startups will reach trillion-dollar valuations.",
+      "storyKey": "trilliondollar+vc",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The NFL’s Hottest Quarterback Is Playing for a $250 Million Payday",
-      "url": "https://www.wsj.com/sports/football/bryce-young-carolina-panthers-124c2780",
-      "summary": "The NFL's hottest quarterback is set for a $250 million contract payday.",
-      "storyKey": "nfl+payday+qb",
+      "title": "Exclusive | Infantino Pledged $75 Million at Trump’s Board of Peace—and Left FIFA in the Dark",
+      "url": "https://www.wsj.com/sports/soccer/infantino-trump-board-of-peace-fifa-dfd974d4",
+      "summary": "Infantino pledged $75 million at Trump’s Board of Peace, leaving FIFA uninformed.",
+      "storyKey": "boardofpeace+infantino",
       "source": "WSJ"
     }
   ],
   "research": [
     {
       "firm": "Goldman Sachs",
-      "show": "Talks at GS",
-      "title": "World Cup Star Sir Geoff Hurst and Grassroot Soccer's Rachel Riley MBE: The Power of Sport",
-      "url": "https://podcasts.apple.com/us/podcast/world-cup-star-sir-geoff-hurst-and-grassroot-soccers/id1373320104?i=1000808709273&uo=4",
-      "published": "2026-12-21T17:04:00+00:00",
+      "show": "Exchanges",
+      "title": "What Rising Rates and AI Mean for US Banks and Asset Managers in 2027",
+      "url": "https://podcasts.apple.com/us/podcast/what-rising-rates-and-ai-mean-for-us-banks-and/id948913991?i=1000808795608&uo=4",
+      "published": "2026-12-22T05:00:00+00:00",
       "kind": "podcast",
-      "duration": "14 min",
-      "summary": "Grassroot Soccer has reached more than 25 million adolescents in over 60 countries, and leverages the power of soccer to equip young people with the life-saving information, services, and mentorship they need to live healthier lives. In a Talks at GS episode that marks 60 years since 1966, Sir Geoff Hurst, the star of England's 1966 World Cup-winning team, and Rachel Riley MBE, Grassroot Soccer's UK Board Chair & Global Ambassador, join fellow Grassroot Soccer Board member & Co-Head of Goldman Sachs’ Financial Institutions Group, Stephen Considine, for a conversation on Hurst's career, leadership, Grassroot Soccer's mission, mental health, and the enduring power of the game to inspire change."
+      "duration": "32 min",
+      "summary": "Higher rates can help bank margins, but too many hikes may weigh on consumer and corporate borrowing. Goldman Sachs Research's Richard Ramsden and Alex Blostein discuss how rising rates and AI are shaping the outlook for banks and asset managers on the Exchanges podcast."
+    },
+    {
+      "firm": "Morgan Stanley",
+      "show": "Thoughts on the Market",
+      "title": "AI and Quantum Raise the Cyber Stakes",
+      "url": "https://podcasts.apple.com/us/podcast/ai-and-quantum-raise-the-cyber-stakes/id1466686717?i=1000808748072&uo=4",
+      "published": "2026-12-21T22:00:00+00:00",
+      "kind": "podcast",
+      "duration": "11 min",
+      "summary": "Our cybersecurity and digital assets experts Meta Marshall and Felix Stratmann discuss what the recent NSA warning means for Bitcoin and corporate data, and how AI is changing the way businesses and investors protect themselves. Read more insights from Morgan Stanley."
     }
   ]
 }

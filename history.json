@@ -1,21 +1,4 @@
 {
-  "2026-11-30": [
-    {
-      "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
-      "url": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015",
-      "storyKey": "kinetik+targa"
-    },
-    {
-      "title": "Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
-      "url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a",
-      "storyKey": "ai+amodei+speedlimits"
-    },
-    {
-      "title": "The Super Bowl Champions Suddenly Have a Problem. It’s Their Quarterback.",
-      "url": "https://www.wsj.com/sports/football/sam-darnold-seattle-seahawks-drew-lock-6d94a9bd",
-      "storyKey": "champions+quarterback+superbowl"
-    }
-  ],
   "2026-12-01": [
     {
       "title": "Jensen Speaks, Stocks Rise and Bond Yields Jump | Markets P.M. for Dec. 1",
@@ -583,8 +566,34 @@
       "storyKey": "nfl+payday+qb"
     }
   ],
+  "2026-12-22": [
+    {
+      "title": "The Mighty Dollar Will Dent Corporate Profits",
+      "url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9",
+      "storyKey": "corporateprofits+dollar"
+    },
+    {
+      "title": "France’s Safran Signs $570 Million Deal for American Engine-Parts Maker TGS",
+      "url": "https://www.wsj.com/business/deals/frances-safran-signs-570-million-deal-for-american-engine-parts-maker-tgs-39662387",
+      "storyKey": "safran+tgs"
+    },
+    {
+      "title": "Opinion | Canadian Patients Pay Twice for Healthcare",
+      "url": "https://www.wsj.com/opinion/canadian-patients-pay-twice-for-healthcare-34dc0e35",
+      "storyKey": "canada+healthcare"
+    },
+    {
+      "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
+      "url": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c",
+      "storyKey": "trilliondollar+vc"
+    },
+    {
+      "title": "Exclusive | Infantino Pledged $75 Million at Trump’s Board of Peace—and Left FIFA in the Dark",
+      "url": "https://www.wsj.com/sports/soccer/infantino-trump-board-of-peace-fifa-dfd974d4",
+      "storyKey": "boardofpeace+infantino"
+    }
+  ],
   "_research": {
-    "2026-11-30": [],
     "2026-12-01": [
       "https://podcasts.apple.com/us/podcast/can-robots-make-america-build-again/id1466686717?i=1000805146850&uo=4",
       "https://podcasts.apple.com/us/podcast/former-speaker-of-the-house-paul-ryan-on-the/id1456184829?i=1000805106891&uo=4"
@@ -647,6 +656,10 @@
     "2026-12-20": [],
     "2026-12-21": [
       "https://podcasts.apple.com/us/podcast/world-cup-star-sir-geoff-hurst-and-grassroot-soccers/id1373320104?i=1000808709273&uo=4"
+    ],
+    "2026-12-22": [
+      "https://podcasts.apple.com/us/podcast/what-rising-rates-and-ai-mean-for-us-banks-and/id948913991?i=1000808795608&uo=4",
+      "https://podcasts.apple.com/us/podcast/ai-and-quantum-raise-the-cyber-stakes/id1466686717?i=1000808748072&uo=4"
     ]
   }
 }
