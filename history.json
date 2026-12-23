@@ -1,31 +1,4 @@
 {
-  "2026-12-01": [
-    {
-      "title": "Jensen Speaks, Stocks Rise and Bond Yields Jump | Markets P.M. for Dec. 1",
-      "url": "https://www.wsj.com/finance/stocks/jensen-speaks-083137f4",
-      "storyKey": null
-    },
-    {
-      "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand",
-      "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4",
-      "storyKey": null
-    },
-    {
-      "title": "Opinion | Why Chuck Schumer Kept His Job",
-      "url": "https://www.wsj.com/opinion/chuck-schumer-senate-democratic-leader-chris-van-hollen-e6d43079",
-      "storyKey": null
-    },
-    {
-      "title": "OpenAI’s IPO Countdown Clock Is Ticking",
-      "url": "https://www.wsj.com/tech/ai/openais-ipo-countdown-clock-is-ticking-7e12436c",
-      "storyKey": null
-    },
-    {
-      "title": "The Baseball Lockout Is Coming. The Mets Went on a $700 Million Spree Anyway.",
-      "url": "https://www.wsj.com/sports/baseball/baseball-lockout-mets-steve-cohen-05b1b313",
-      "storyKey": null
-    }
-  ],
   "2026-12-02": [
     {
       "title": "Treasury Yields Remain Elevated as Labor Data Comes In",
@@ -593,11 +566,34 @@
       "storyKey": "nfl+sabotage"
     }
   ],
+  "2026-12-23": [
+    {
+      "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
+      "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
+      "storyKey": "chip+tradewar+trump"
+    },
+    {
+      "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
+      "url": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353",
+      "storyKey": "access+versant"
+    },
+    {
+      "title": "The New Right’s Cobbler Economics",
+      "url": "https://www.wsj.com/opinion/free-expression/the-new-rights-cobbler-economics-12d17010",
+      "storyKey": "cobbler+economics"
+    },
+    {
+      "title": "OpenAI Is Stumbling at Exactly the Wrong Time",
+      "url": "https://www.wsj.com/tech/ai/openai-is-stumbling-at-exactly-the-wrong-time-4bce1c8c?mod",
+      "storyKey": "openai+stumbling"
+    },
+    {
+      "title": "A New Cap on Foreign Athletes Is Sending Shockwaves Through College Sports",
+      "url": "https://www.wsj.com/sports/foreign-athletes-protect-college-sports-act-dbab181d",
+      "storyKey": "college+foreigncap+sports"
+    }
+  ],
   "_research": {
-    "2026-12-01": [
-      "https://podcasts.apple.com/us/podcast/can-robots-make-america-build-again/id1466686717?i=1000805146850&uo=4",
-      "https://podcasts.apple.com/us/podcast/former-speaker-of-the-house-paul-ryan-on-the/id1456184829?i=1000805106891&uo=4"
-    ],
     "2026-12-02": [],
     "2026-12-03": [
       "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165&uo=4",
@@ -660,6 +656,9 @@
     "2026-12-22": [
       "https://podcasts.apple.com/us/podcast/what-rising-rates-and-ai-mean-for-us-banks-and/id948913991?i=1000808795608&uo=4",
       "https://podcasts.apple.com/us/podcast/ai-and-quantum-raise-the-cyber-stakes/id1466686717?i=1000808748072&uo=4"
+    ],
+    "2026-12-23": [
+      "https://podcasts.apple.com/us/podcast/ai-debt-supply-set-to-peak-in-2027/id1466686717?i=1000808932477&uo=4"
     ]
   }
 }
