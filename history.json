@@ -568,29 +568,29 @@
   ],
   "2026-12-24": [
     {
-      "title": "Oil Extends Losses as Middle East Supply Concerns Ease",
-      "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1",
-      "storyKey": null
+      "title": "U.S., China Extend Trade Truce to July",
+      "url": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a",
+      "storyKey": "china+trade+us"
     },
     {
-      "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
-      "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e",
-      "storyKey": null
+      "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
+      "url": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942",
+      "storyKey": "altria+imperial"
     },
     {
-      "title": "Opinion | Tariffs Aim at Canada, Hit an American Small Business",
-      "url": "https://www.wsj.com/opinion/tariffs-aim-at-canada-hit-an-american-small-business-5fa96530",
-      "storyKey": null
+      "title": "Opinion | In Defense of Consumerism",
+      "url": "https://www.wsj.com/opinion/free-expression/in-defense-of-consumerism-c8409586",
+      "storyKey": "consumerism+economics"
     },
     {
       "title": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
       "url": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd",
-      "storyKey": null
+      "storyKey": "ai+skhynix"
     },
     {
-      "title": "The Quad God. A Red Card. And a Last-Second Tip-In.",
+      "title": "The Quad God. A Red Card. And a Last-Second Tip-In—2026 in Sports.",
       "url": "https://www.wsj.com/sports/year-in-sports-olympics-world-cup-knicks-2b4111a6",
-      "storyKey": null
+      "storyKey": "2026+recap+sports"
     }
   ],
   "_research": {
@@ -660,6 +660,7 @@
       "https://podcasts.apple.com/us/podcast/ai-debt-supply-set-to-peak-in-2027/id1466686717?i=1000808932477&uo=4"
     ],
     "2026-12-24": [
+      "https://podcasts.apple.com/us/podcast/special-encore-2027-global-outlook-the-case-for/id1466686717?i=1000809248253&uo=4",
       "https://podcasts.apple.com/us/podcast/no-holiday-miracle-for-the-u-s-housing-market/id1466686717?i=1000809129561&uo=4"
     ]
   }
