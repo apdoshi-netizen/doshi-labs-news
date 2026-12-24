@@ -1,31 +1,4 @@
 {
-  "2026-12-02": [
-    {
-      "title": "Treasury Yields Remain Elevated as Labor Data Comes In",
-      "url": "https://www.wsj.com/finance/jgb-yields-rise-across-curve-as-chip-stocks-jump-b8a71a50",
-      "storyKey": "labor+treasury+yields"
-    },
-    {
-      "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
-      "url": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2",
-      "storyKey": "safran+theon"
-    },
-    {
-      "title": "Opinion | The Wrong Way to Shrink the Racial Wealth Gap",
-      "url": "https://www.wsj.com/opinion/the-wrong-way-to-shrink-the-racial-wealth-gap-01beb593",
-      "storyKey": "gap+racial+wealth"
-    },
-    {
-      "title": "NSA Urges Immediate Cryptographic Upgrade, Citing AI and Quantum Advances",
-      "url": "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc",
-      "storyKey": "cryptography+nsa"
-    },
-    {
-      "title": "A Leaner, Healthier Tiger Woods Is Making His Latest Comeback",
-      "url": "https://www.wsj.com/sports/golf/tiger-woods-masters-fd58d9d8",
-      "storyKey": "comeback+tiger+woods"
-    }
-  ],
   "2026-12-03": [
     {
       "title": "Eurozone Jobless Rate Hits 6.6%, Adding to Signs of Economic Strain",
@@ -593,8 +566,34 @@
       "storyKey": "college+foreigncap+sports"
     }
   ],
+  "2026-12-24": [
+    {
+      "title": "Oil Extends Losses as Middle East Supply Concerns Ease",
+      "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1",
+      "storyKey": null
+    },
+    {
+      "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+      "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e",
+      "storyKey": null
+    },
+    {
+      "title": "Opinion | Tariffs Aim at Canada, Hit an American Small Business",
+      "url": "https://www.wsj.com/opinion/tariffs-aim-at-canada-hit-an-american-small-business-5fa96530",
+      "storyKey": null
+    },
+    {
+      "title": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
+      "url": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd",
+      "storyKey": null
+    },
+    {
+      "title": "The Quad God. A Red Card. And a Last-Second Tip-In.",
+      "url": "https://www.wsj.com/sports/year-in-sports-olympics-world-cup-knicks-2b4111a6",
+      "storyKey": null
+    }
+  ],
   "_research": {
-    "2026-12-02": [],
     "2026-12-03": [
       "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165&uo=4",
       "https://podcasts.apple.com/us/podcast/u-s-china-tech-tensions-move-into-new-territory/id1466686717?i=1000805347218&uo=4"
@@ -659,6 +658,9 @@
     ],
     "2026-12-23": [
       "https://podcasts.apple.com/us/podcast/ai-debt-supply-set-to-peak-in-2027/id1466686717?i=1000808932477&uo=4"
+    ],
+    "2026-12-24": [
+      "https://podcasts.apple.com/us/podcast/no-holiday-miracle-for-the-u-s-housing-market/id1466686717?i=1000809129561&uo=4"
     ]
   }
 }

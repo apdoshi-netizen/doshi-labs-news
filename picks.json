@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T12:17:10.350134+00:00",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T12:25:10.561603+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
-      "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
-      "summary": "Trump says bill restricting chip exports to China will likely spark a trade war.",
-      "storyKey": "chip+tradewar+trump",
+      "title": "Oil Extends Losses as Middle East Supply Concerns Ease",
+      "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
-      "url": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353",
-      "summary": "Access Industries agrees to buy Brian Roberts's stake in Versant Media.",
-      "storyKey": "access+versant",
+      "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+      "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "The New Right’s Cobbler Economics",
-      "url": "https://www.wsj.com/opinion/free-expression/the-new-rights-cobbler-economics-12d17010",
-      "summary": "Column argues New Right's economic policies resemble \"cobbler economics\" fallacies.",
-      "storyKey": "cobbler+economics",
+      "title": "Opinion | Tariffs Aim at Canada, Hit an American Small Business",
+      "url": "https://www.wsj.com/opinion/tariffs-aim-at-canada-hit-an-american-small-business-5fa96530",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "OpenAI Is Stumbling at Exactly the Wrong Time",
-      "url": "https://www.wsj.com/tech/ai/openai-is-stumbling-at-exactly-the-wrong-time-4bce1c8c?mod",
-      "summary": "OpenAI faces setbacks at a critical moment for the AI industry.",
-      "storyKey": "openai+stumbling",
+      "title": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
+      "url": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "A New Cap on Foreign Athletes Is Sending Shockwaves Through College Sports",
-      "url": "https://www.wsj.com/sports/foreign-athletes-protect-college-sports-act-dbab181d",
-      "summary": "New cap on foreign athletes shakes up college sports economics.",
-      "storyKey": "college+foreigncap+sports",
+      "title": "The Quad God. A Red Card. And a Last-Second Tip-In.",
+      "url": "https://www.wsj.com/sports/year-in-sports-olympics-world-cup-knicks-2b4111a6",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     }
   ],
@@ -52,12 +52,12 @@
     {
       "firm": "Morgan Stanley",
       "show": "Thoughts on the Market",
-      "title": "AI Debt Supply Set to Peak in 2027",
-      "url": "https://podcasts.apple.com/us/podcast/ai-debt-supply-set-to-peak-in-2027/id1466686717?i=1000808932477&uo=4",
-      "published": "2026-12-22T21:00:00+00:00",
+      "title": "No Holiday Miracle for the U.S. Housing Market",
+      "url": "https://podcasts.apple.com/us/podcast/no-holiday-miracle-for-the-u-s-housing-market/id1466686717?i=1000809129561&uo=4",
+      "published": "2026-12-23T21:00:00+00:00",
       "kind": "podcast",
-      "duration": "5 min",
-      "summary": "Our Chief Fixed Income Strategist Vishy Tirupattur looks back at how credit markets funded the AI buildout in 2026 and explains why 2027 could be the peak year for issuance of AI-related bonds. Read more insights from Morgan Stanley."
+      "duration": "6 min",
+      "summary": "Our Co-Heads of Securitized Products Research, Jay Bacow and Jim Egan, explain why mortgage rates are likely to stay high in 2027, why home prices should hold up and how new bank capital rules could help homebuyers. Read more insights from Morgan Stanley."
     }
   ]
 }
