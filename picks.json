@@ -1,73 +1,52 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T16:29:09.385364+00:00",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T12:10:53.667948+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "U.S., China Extend Trade Truce to July",
-      "url": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a",
-      "summary": "US and China extended their tariff truce through July, easing trade war tensions.",
-      "storyKey": "china+trade+us",
+      "title": "U.S. Dollar Little Changed",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
-      "url": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942",
-      "summary": "Altria and Japan Tobacco submitted a final $38.6 billion bid to acquire Imperial Brands.",
-      "storyKey": "altria+imperial",
+      "title": "Exclusive | Jim Carrey Sells Oceanfront Hawaii Home for $30 Million",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/jim-carrey-hawaii-home-f6cff28a",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | In Defense of Consumerism",
-      "url": "https://www.wsj.com/opinion/free-expression/in-defense-of-consumerism-c8409586",
-      "summary": "Opinion piece defends consumerism amid cultural criticism of consumer spending habits.",
-      "storyKey": "consumerism+economics",
+      "title": "Opinion | America’s Quiet Capitalist Boom",
+      "url": "https://www.wsj.com/opinion/small-business-applications-entrepreneurship-15957159",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
-      "url": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd",
-      "summary": "SK Hynix plans a $10 billion AI-related investment push starting next year.",
-      "storyKey": "ai+skhynix",
+      "title": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
+      "url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Quad God. A Red Card. And a Last-Second Tip-In—2026 in Sports.",
-      "url": "https://www.wsj.com/sports/year-in-sports-olympics-world-cup-knicks-2b4111a6",
-      "summary": "A retrospective on defining 2026 sports moments, from a red card to a buz",
-      "storyKey": "2026+recap+sports",
+      "title": "They Call Him ‘Tommy Cutlets.’ He Just Saved New England’s Season.",
+      "url": "https://www.wsj.com/sports/football/tommy-cutlets-new-england-patriots-9d22d669",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     }
   ],
-  "research": [
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "Special Encore: 2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-      "url": "https://podcasts.apple.com/us/podcast/special-encore-2027-global-outlook-the-case-for/id1466686717?i=1000809248253&uo=4",
-      "published": "2026-12-24T14:00:00+00:00",
-      "kind": "podcast",
-      "duration": "8 min",
-      "summary": "Original Release Date: November 17, 2026 In Part Two of their Outlook conversation, Global Chief Economist Seth Carpenter and Global Cross-Asset Strategist Serena Tang discuss the 2027 investment outlook, including where the call could be wrong and how the U.S. midterm elections factor in. Read more insights from Morgan Stanley."
-    },
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "No Holiday Miracle for the U.S. Housing Market",
-      "url": "https://podcasts.apple.com/us/podcast/no-holiday-miracle-for-the-u-s-housing-market/id1466686717?i=1000809129561&uo=4",
-      "published": "2026-12-23T21:00:00+00:00",
-      "kind": "podcast",
-      "duration": "6 min",
-      "summary": "Our Co-Heads of Securitized Products Research, Jay Bacow and Jim Egan, explain why mortgage rates are likely to stay high in 2027, why home prices should hold up and how new bank capital rules could help homebuyers. Read more insights from Morgan Stanley."
-    }
-  ]
+  "research": []
 }
