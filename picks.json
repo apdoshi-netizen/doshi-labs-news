@@ -1,12 +1,12 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T12:10:53.667948+00:00",
+  "generatedAt": "2026-12-25T16:34:29.439013+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "U.S. Dollar Little Changed",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2",
+      "title": "Ambiguous Retirement Rule Clouds New York Fed Chief’s Future",
+      "url": "https://www.wsj.com/economy/central-banking/ambiguous-retirement-rule-clouds-new-york-fed-chiefs-future-08c4c39e",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -14,8 +14,8 @@
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Exclusive | Jim Carrey Sells Oceanfront Hawaii Home for $30 Million",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/jim-carrey-hawaii-home-f6cff28a",
+      "title": "His $3.5 Million Montauk House Was Assembled Like an IKEA Bookcase",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/prefabricated-house-montauk-cf9f9159",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -41,9 +41,9 @@
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "They Call Him ‘Tommy Cutlets.’ He Just Saved New England’s Season.",
-      "url": "https://www.wsj.com/sports/football/tommy-cutlets-new-england-patriots-9d22d669",
-      "summary": "",
+      "title": "",
+      "url": "",
+      "summary": "No WSJ pick today.",
       "storyKey": null,
       "source": "WSJ"
     }
