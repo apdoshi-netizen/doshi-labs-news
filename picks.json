@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T16:34:29.439013+00:00",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T11:39:37.291856+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Ambiguous Retirement Rule Clouds New York Fed Chief’s Future",
-      "url": "https://www.wsj.com/economy/central-banking/ambiguous-retirement-rule-clouds-new-york-fed-chiefs-future-08c4c39e",
-      "summary": "",
-      "storyKey": null,
+      "title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
+      "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a",
+      "summary": "US and China renew trade pause for six months, extending tariff truce and supporting market stability.",
+      "storyKey": "china+trade+truce",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "His $3.5 Million Montauk House Was Assembled Like an IKEA Bookcase",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/prefabricated-house-montauk-cf9f9159",
-      "summary": "",
-      "storyKey": null,
+      "title": "Exclusive | Sports Streamer DAZN Expects $6.3 Billion in 2026 Revenue",
+      "url": "https://www.wsj.com/business/earnings/sports-streamer-dazn-expects-6-3-billion-in-2026-revenue-b1ffc59e",
+      "summary": "Sports streamer DAZN projects $6.3 billion in 2026 revenue, highlighting major growth in sports media.",
+      "storyKey": "dazn+streaming",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | America’s Quiet Capitalist Boom",
-      "url": "https://www.wsj.com/opinion/small-business-applications-entrepreneurship-15957159",
-      "summary": "",
-      "storyKey": null,
+      "title": "Opinion | The Cost of Auto Tariffs: $103 Billion",
+      "url": "https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786",
+      "summary": "Opinion piece estimates auto tariffs have cost the economy $103 billion, questioning trade policy impact.",
+      "storyKey": "auto+cost+tariffs",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
-      "url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
-      "summary": "",
-      "storyKey": null,
+      "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+      "summary": "North Korean hackers used American AI tools to steal faces, files and cryptocurrency in sophisticated scheme.",
+      "storyKey": "ai+hackers+northkorea",
       "source": "WSJ"
     },
     {
