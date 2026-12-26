@@ -1,23 +1,23 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T11:39:37.291856+00:00",
+  "generatedAt": "2026-12-26T15:41:16.912675+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
       "title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
       "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a",
-      "summary": "US and China renew trade pause for six months, extending tariff truce and supporting market stability.",
-      "storyKey": "china+trade+truce",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Exclusive | Sports Streamer DAZN Expects $6.3 Billion in 2026 Revenue",
-      "url": "https://www.wsj.com/business/earnings/sports-streamer-dazn-expects-6-3-billion-in-2026-revenue-b1ffc59e",
-      "summary": "Sports streamer DAZN projects $6.3 billion in 2026 revenue, highlighting major growth in sports media.",
-      "storyKey": "dazn+streaming",
+      "title": "Exclusive | Jim Carrey Sells Oceanfront Hawaii Home for $30 Million",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/jim-carrey-hawaii-home-f6cff28a",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
@@ -25,8 +25,8 @@
       "label": "Op-Ed",
       "title": "Opinion | The Cost of Auto Tariffs: $103 Billion",
       "url": "https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786",
-      "summary": "Opinion piece estimates auto tariffs have cost the economy $103 billion, questioning trade policy impact.",
-      "storyKey": "auto+cost+tariffs",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
@@ -34,16 +34,16 @@
       "label": "Tech",
       "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
       "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
-      "summary": "North Korean hackers used American AI tools to steal faces, files and cryptocurrency in sophisticated scheme.",
-      "storyKey": "ai+hackers+northkorea",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "",
-      "url": "",
-      "summary": "No WSJ pick today.",
+      "title": "It’s All Finally Coming Together for the NFL’s Most Tortured Team",
+      "url": "https://www.wsj.com/sports/football/buffalo-bills-josh-allen-denver-broncos-b2a62508",
+      "summary": "",
       "storyKey": null,
       "source": "WSJ"
     }
