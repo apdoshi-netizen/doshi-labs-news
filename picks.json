@@ -1,23 +1,23 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T11:46:36.972723+00:00",
+  "generatedAt": "2026-12-27T16:09:11.751694+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "AI Is Killing Jobs, Just Not in the Way We Expected | Careers & Leadership for Dec. 23",
-      "url": "https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a",
-      "summary": "",
-      "storyKey": null,
+      "title": "Dollar on Track for Best Year Since 2015",
+      "url": "https://www.wsj.com/finance/currencies/dollar-on-track-for-best-year-since-2015-44f027f9",
+      "summary": "Dollar set for its best annual performance since 2015, reflecting broad market shifts.",
+      "storyKey": "dollar+strength",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
-      "url": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb",
-      "summary": "",
-      "storyKey": null,
+      "title": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
+      "url": "https://www.wsj.com/tech/biotech/ipsen-licenses-cancer-drug-candidate-from-corellia-for-up-to-880-million-654b1716",
+      "summary": "Ipsen licenses a cancer drug candidate from Corellia in a deal worth up to $880 million.",
+      "storyKey": "corellia+ipsen",
       "source": "WSJ"
     },
     {
@@ -25,17 +25,17 @@
       "label": "Op-Ed",
       "title": "Opinion | A GOP Tax Embarrassment",
       "url": "https://www.wsj.com/opinion/tas-act-tax-preparers-regulation-congress-gop-1d861d67?mod",
-      "summary": "",
-      "storyKey": null,
+      "summary": "Opinion piece calls a GOP tax measure an embarrassment, offering policy critique.",
+      "storyKey": "gop+tax",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
-      "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790",
-      "summary": "",
-      "storyKey": null,
+      "title": "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI",
+      "url": "https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c",
+      "summary": "Review of \"Artificial,\" dramatizing Sam Altman and OpenAI's inner turmoil.",
+      "storyKey": "altman+openai",
       "source": "WSJ"
     },
     {
@@ -43,8 +43,8 @@
       "label": "Sports",
       "title": "It’s the Hottest Sport for Girls—and a Gold Rush for Private Equity",
       "url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
-      "summary": "",
-      "storyKey": null,
+      "summary": "Girls' sport surges in popularity, drawing a private-equity investment gold rush.",
+      "storyKey": "equity+girls+private+sport",
       "source": "WSJ"
     }
   ],
