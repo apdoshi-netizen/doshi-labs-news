@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T15:41:16.912675+00:00",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T11:46:36.972723+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
-      "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a",
+      "title": "AI Is Killing Jobs, Just Not in the Way We Expected | Careers & Leadership for Dec. 23",
+      "url": "https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -14,8 +14,8 @@
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Exclusive | Jim Carrey Sells Oceanfront Hawaii Home for $30 Million",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/jim-carrey-hawaii-home-f6cff28a",
+      "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
+      "url": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -23,8 +23,8 @@
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | The Cost of Auto Tariffs: $103 Billion",
-      "url": "https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786",
+      "title": "Opinion | A GOP Tax Embarrassment",
+      "url": "https://www.wsj.com/opinion/tas-act-tax-preparers-regulation-congress-gop-1d861d67?mod",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -32,8 +32,8 @@
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
-      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+      "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+      "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"
@@ -41,8 +41,8 @@
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "It’s All Finally Coming Together for the NFL’s Most Tortured Team",
-      "url": "https://www.wsj.com/sports/football/buffalo-bills-josh-allen-denver-broncos-b2a62508",
+      "title": "It’s the Hottest Sport for Girls—and a Gold Rush for Private Equity",
+      "url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
       "summary": "",
       "storyKey": null,
       "source": "WSJ"

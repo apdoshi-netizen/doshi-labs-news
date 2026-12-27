@@ -1,31 +1,4 @@
 {
-  "2026-12-05": [
-    {
-      "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
-      "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad",
-      "storyKey": "centralbanks+fed"
-    },
-    {
-      "title": "Scotiabank Quarterly Earnings Rise With Fall in Credit-Loss Provision",
-      "url": "https://www.wsj.com/finance/banking/scotiabank-quarterly-earnings-rise-with-fall-in-credit-loss-provision-65ebbedb",
-      "storyKey": "earnings+scotiabank"
-    },
-    {
-      "title": "Opinion | Congress Can Make a Deal on Tariffs",
-      "url": "https://www.wsj.com/opinion/congress-can-make-a-deal-on-tariffs-fe7e4772",
-      "storyKey": "congress+tariffs"
-    },
-    {
-      "title": "Nvidia Should Not Be Too Big to Fail",
-      "url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea",
-      "storyKey": "nvidia+systemicrisk"
-    },
-    {
-      "title": "What the Baseball Lockout Is Really About",
-      "url": "https://www.wsj.com/sports/baseball/what-the-baseball-lockout-is-really-about-2d8c6daa",
-      "storyKey": "baseball+lockout"
-    }
-  ],
   "2026-12-06": [
     {
       "title": "ECB’s Lane Says Financial Tightening May Ease Need For Rate Rises",
@@ -588,10 +561,34 @@
       "storyKey": null
     }
   ],
+  "2026-12-27": [
+    {
+      "title": "AI Is Killing Jobs, Just Not in the Way We Expected | Careers & Leadership for Dec. 23",
+      "url": "https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a",
+      "storyKey": null
+    },
+    {
+      "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
+      "url": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb",
+      "storyKey": null
+    },
+    {
+      "title": "Opinion | A GOP Tax Embarrassment",
+      "url": "https://www.wsj.com/opinion/tas-act-tax-preparers-regulation-congress-gop-1d861d67?mod",
+      "storyKey": null
+    },
+    {
+      "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+      "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790",
+      "storyKey": null
+    },
+    {
+      "title": "It’s the Hottest Sport for Girls—and a Gold Rush for Private Equity",
+      "url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
+      "storyKey": null
+    }
+  ],
   "_research": {
-    "2026-12-05": [
-      "https://podcasts.apple.com/us/podcast/fixed-income-enters-2027-on-firmer-footing/id1466686717?i=1000805768496&uo=4"
-    ],
     "2026-12-06": [],
     "2026-12-07": [
       "https://podcasts.apple.com/us/podcast/2027-market-outlook-resilient-markets-evolving-risks/id1456184829?i=1000806203206&uo=4"
@@ -648,6 +645,7 @@
       "https://podcasts.apple.com/us/podcast/no-holiday-miracle-for-the-u-s-housing-market/id1466686717?i=1000809129561&uo=4"
     ],
     "2026-12-25": [],
-    "2026-12-26": []
+    "2026-12-26": [],
+    "2026-12-27": []
   }
 }
