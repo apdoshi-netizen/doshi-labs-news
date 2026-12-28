@@ -1,31 +1,4 @@
 {
-  "2026-12-06": [
-    {
-      "title": "ECB’s Lane Says Financial Tightening May Ease Need For Rate Rises",
-      "url": "https://www.wsj.com/economy/global/ecbs-lane-says-financial-tightening-may-ease-need-for-rate-rises-7772bf4b",
-      "storyKey": "ecb+lane+tightening"
-    },
-    {
-      "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
-      "url": "https://www.wsj.com/us-news/law/nvidia-investigation-who-is-joon-kim-60081d11",
-      "storyKey": "investigation+lawyer+nvidia"
-    },
-    {
-      "title": "Opinion | Trump’s Tariffs Don’t Work",
-      "url": "https://www.wsj.com/opinion/trumps-tariffs-dont-work-8ca12115",
-      "storyKey": "column+tariffs+trump"
-    },
-    {
-      "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
-      "url": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a",
-      "storyKey": "anthropic+openai+security"
-    },
-    {
-      "title": "The College Football Playoff Field Is Set. Here’s What You Need to Know.",
-      "url": "https://www.wsj.com/sports/football/the-college-football-playoff-field-is-set-heres-what-you-need-to-know-2b31457a",
-      "storyKey": "college+football+playoff"
-    }
-  ],
   "2026-12-07": [
     {
       "title": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation",
@@ -588,8 +561,34 @@
       "storyKey": "equity+girls+private+sport"
     }
   ],
+  "2026-12-28": [
+    {
+      "title": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
+      "url": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2",
+      "storyKey": null
+    },
+    {
+      "title": "P&G Is Watching Store Shelves to Keep Products in Stock",
+      "url": "https://www.wsj.com/logistics-report/p-g-is-watching-store-shelves-to-keep-products-in-stock-68c0a28b",
+      "storyKey": null
+    },
+    {
+      "title": "Opinion | Our Income Taxes That Aren’t Income Taxes",
+      "url": "https://www.wsj.com/opinion/our-income-taxes-that-arent-income-taxes-ea14d3c5",
+      "storyKey": null
+    },
+    {
+      "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
+      "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836",
+      "storyKey": null
+    },
+    {
+      "title": "The Quarterback Nightmare Upending the NFL’s Playoff Race",
+      "url": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
+      "storyKey": null
+    }
+  ],
   "_research": {
-    "2026-12-06": [],
     "2026-12-07": [
       "https://podcasts.apple.com/us/podcast/2027-market-outlook-resilient-markets-evolving-risks/id1456184829?i=1000806203206&uo=4"
     ],
@@ -646,6 +645,7 @@
     ],
     "2026-12-25": [],
     "2026-12-26": [],
-    "2026-12-27": []
+    "2026-12-27": [],
+    "2026-12-28": []
   }
 }

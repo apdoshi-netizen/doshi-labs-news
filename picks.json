@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T16:09:11.751694+00:00",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T14:13:41.103036+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Dollar on Track for Best Year Since 2015",
-      "url": "https://www.wsj.com/finance/currencies/dollar-on-track-for-best-year-since-2015-44f027f9",
-      "summary": "Dollar set for its best annual performance since 2015, reflecting broad market shifts.",
-      "storyKey": "dollar+strength",
+      "title": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
+      "url": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
-      "url": "https://www.wsj.com/tech/biotech/ipsen-licenses-cancer-drug-candidate-from-corellia-for-up-to-880-million-654b1716",
-      "summary": "Ipsen licenses a cancer drug candidate from Corellia in a deal worth up to $880 million.",
-      "storyKey": "corellia+ipsen",
+      "title": "P&G Is Watching Store Shelves to Keep Products in Stock",
+      "url": "https://www.wsj.com/logistics-report/p-g-is-watching-store-shelves-to-keep-products-in-stock-68c0a28b",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | A GOP Tax Embarrassment",
-      "url": "https://www.wsj.com/opinion/tas-act-tax-preparers-regulation-congress-gop-1d861d67?mod",
-      "summary": "Opinion piece calls a GOP tax measure an embarrassment, offering policy critique.",
-      "storyKey": "gop+tax",
+      "title": "Opinion | Our Income Taxes That Aren’t Income Taxes",
+      "url": "https://www.wsj.com/opinion/our-income-taxes-that-arent-income-taxes-ea14d3c5",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI",
-      "url": "https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c",
-      "summary": "Review of \"Artificial,\" dramatizing Sam Altman and OpenAI's inner turmoil.",
-      "storyKey": "altman+openai",
+      "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
+      "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "It’s the Hottest Sport for Girls—and a Gold Rush for Private Equity",
-      "url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
-      "summary": "Girls' sport surges in popularity, drawing a private-equity investment gold rush.",
-      "storyKey": "equity+girls+private+sport",
+      "title": "The Quarterback Nightmare Upending the NFL’s Playoff Race",
+      "url": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     }
   ],
