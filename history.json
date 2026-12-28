@@ -563,29 +563,29 @@
   ],
   "2026-12-28": [
     {
-      "title": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
-      "url": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2",
-      "storyKey": null
+      "title": "Dollar Strengthens After U.S. Attack on Cuba",
+      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed",
+      "storyKey": "cuba+dollar"
     },
     {
-      "title": "P&G Is Watching Store Shelves to Keep Products in Stock",
-      "url": "https://www.wsj.com/logistics-report/p-g-is-watching-store-shelves-to-keep-products-in-stock-68c0a28b",
-      "storyKey": null
+      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
+      "url": "https://www.wsj.com/health/healthcare/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-6bd77835",
+      "storyKey": "surgerypartners+unitedhealth"
     },
     {
-      "title": "Opinion | Our Income Taxes That Aren’t Income Taxes",
-      "url": "https://www.wsj.com/opinion/our-income-taxes-that-arent-income-taxes-ea14d3c5",
-      "storyKey": null
+      "title": "Opinion | No Social Security Free Ride",
+      "url": "https://www.wsj.com/opinion/no-social-security-free-ride-7b573873",
+      "storyKey": "policy+socialsecurity"
     },
     {
-      "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
-      "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836",
-      "storyKey": null
+      "title": "AI’s Impact on Jobs Is Becoming Clearer",
+      "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a",
+      "storyKey": "ai+jobs"
     },
     {
-      "title": "The Quarterback Nightmare Upending the NFL’s Playoff Race",
-      "url": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
-      "storyKey": null
+      "title": "The Massive Pay Cut Behind College Football’s Best Quarterback",
+      "url": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
+      "storyKey": "cfb+qbpay"
     }
   ],
   "_research": {
@@ -646,6 +646,8 @@
     "2026-12-25": [],
     "2026-12-26": [],
     "2026-12-27": [],
-    "2026-12-28": []
+    "2026-12-28": [
+      "https://podcasts.apple.com/us/podcast/special-encore-from-market-caution-to-conviction/id1466686717?i=1000809784588&uo=4"
+    ]
   }
 }

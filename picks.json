@@ -1,52 +1,63 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T14:13:41.103036+00:00",
+  "generatedAt": "2026-12-28T19:59:55.142747+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
-      "url": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2",
-      "summary": "",
-      "storyKey": null,
+      "title": "Dollar Strengthens After U.S. Attack on Cuba",
+      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed",
+      "summary": "Dollar strengthens broadly after U.S. military attack on Cuba roils global currency markets.",
+      "storyKey": "cuba+dollar",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "P&G Is Watching Store Shelves to Keep Products in Stock",
-      "url": "https://www.wsj.com/logistics-report/p-g-is-watching-store-shelves-to-keep-products-in-stock-68c0a28b",
-      "summary": "",
-      "storyKey": null,
+      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
+      "url": "https://www.wsj.com/health/healthcare/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-6bd77835",
+      "summary": "UnitedHealth Group makes unsolicited takeover bid for Surgery Partners, a major healthcare M&A move.",
+      "storyKey": "surgerypartners+unitedhealth",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Our Income Taxes That Aren’t Income Taxes",
-      "url": "https://www.wsj.com/opinion/our-income-taxes-that-arent-income-taxes-ea14d3c5",
-      "summary": "",
-      "storyKey": null,
+      "title": "Opinion | No Social Security Free Ride",
+      "url": "https://www.wsj.com/opinion/no-social-security-free-ride-7b573873",
+      "summary": "Opinion argues against expanding Social Security benefits, framing it as a fiscal policy debate.",
+      "storyKey": "policy+socialsecurity",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
-      "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836",
-      "summary": "",
-      "storyKey": null,
+      "title": "AI’s Impact on Jobs Is Becoming Clearer",
+      "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a",
+      "summary": "Opinion/analysis piece says AI's impact on job losses is becoming clearer and measurable.",
+      "storyKey": "ai+jobs",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Quarterback Nightmare Upending the NFL’s Playoff Race",
-      "url": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
-      "summary": "",
-      "storyKey": null,
+      "title": "The Massive Pay Cut Behind College Football’s Best Quarterback",
+      "url": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
+      "summary": "College football's best quarterback took a massive pay cut, highlighting shifting NIL economics.",
+      "storyKey": "cfb+qbpay",
       "source": "WSJ"
     }
   ],
-  "research": []
+  "research": [
+    {
+      "firm": "Morgan Stanley",
+      "show": "Thoughts on the Market",
+      "title": "Special Encore: From Market Caution to Conviction",
+      "url": "https://podcasts.apple.com/us/podcast/special-encore-from-market-caution-to-conviction/id1466686717?i=1000809784588&uo=4",
+      "published": "2026-12-28T14:00:00+00:00",
+      "kind": "podcast",
+      "duration": "6 min",
+      "summary": "Original Release Date: November 30, 2026 After months of uncertainty for investors, our CIO and Chief U.S. Equity Strategist Mike Wilson thinks it's time to shift gears and play offense. Listen to the episode here."
+    }
+  ]
 }
