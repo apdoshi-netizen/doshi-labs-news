@@ -1,14 +1,14 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T13:29:43.581355+00:00",
+  "generatedAt": "2026-12-29T17:14:52.159468+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
       "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
       "url": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
-      "summary": "Chinese automakers build EVs in Spain to sidestep Europe's tariffs on Chinese-made electric vehicles.",
-      "storyKey": "china+ev+spain",
+      "summary": "Chinese carmakers sidestep EU tariffs by building EVs in Spain, reshaping trade and auto-market dynamics.",
+      "storyKey": "china+spain+tariffs",
       "source": "WSJ"
     },
     {
@@ -23,10 +23,10 @@
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Democrats’ New $25 Minimum Wage",
-      "url": "https://www.wsj.com/opinion/kamala-harris-25-an-hour-minimum-wage-congress-democrats-4769a448",
-      "summary": "Opinion column criticizes Democrats' proposal for a $25 minimum wage policy.",
-      "storyKey": "democrats+minimum+wage",
+      "title": "Opinion | Should Credit-Card Interest Rates Be Capped?",
+      "url": "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe",
+      "summary": "Opinion argues over whether to cap credit-card interest rates, weighing consumer protection against credit access.",
+      "storyKey": "creditcard+rates",
       "source": "WSJ"
     },
     {
@@ -34,8 +34,8 @@
       "label": "Tech",
       "title": "Ohio State’s Risky Bet on an ‘AI-First’ Education",
       "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
-      "summary": "Ohio State University takes a risky bet on an \"AI-first\" education model.",
-      "storyKey": "ai+ohio+state",
+      "summary": "Ohio State’s “AI-first” education strategy examined as a risky bet reshaping university curriculum.",
+      "storyKey": "aifirst+ohiostate",
       "source": "WSJ"
     },
     {
@@ -43,10 +43,21 @@
       "label": "Sports",
       "title": "The College Football Playoff Team Backed by Private Equity",
       "url": "https://www.wsj.com/sports/football/utah-utes-playoff-private-equity-6e65aec0",
-      "summary": "A College Football Playoff team is backed by private equity investment, per report.",
-      "storyKey": "cfb+equity+private",
+      "summary": "Private equity backing emerges behind a College Football Playoff team, highlighting sports finance trend.",
+      "storyKey": "cfb+privateequity",
       "source": "WSJ"
     }
   ],
-  "research": []
+  "research": [
+    {
+      "firm": "Morgan Stanley",
+      "show": "Thoughts on the Market",
+      "title": "Special Encore: The Tension Between Equities and Bonds",
+      "url": "https://podcasts.apple.com/us/podcast/special-encore-the-tension-between-equities-and-bonds/id1466686717?i=1000809962503&uo=4",
+      "published": "2026-12-29T14:00:00+00:00",
+      "kind": "podcast",
+      "duration": "6 min",
+      "summary": "Original Release Date: October 2, 2026 Our Global Head of Fixed Income Research Andrew Sheets examines what rising rates could mean for equity valuations, earnings and investor appetite. Read more insights from Morgan Stanley."
+    }
+  ]
 }

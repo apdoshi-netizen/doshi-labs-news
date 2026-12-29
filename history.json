@@ -565,7 +565,7 @@
     {
       "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
       "url": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
-      "storyKey": "china+ev+spain"
+      "storyKey": "china+spain+tariffs"
     },
     {
       "title": "Paid Program: The Stakes for Social Security",
@@ -573,19 +573,19 @@
       "storyKey": null
     },
     {
-      "title": "Opinion | Democrats’ New $25 Minimum Wage",
-      "url": "https://www.wsj.com/opinion/kamala-harris-25-an-hour-minimum-wage-congress-democrats-4769a448",
-      "storyKey": "democrats+minimum+wage"
+      "title": "Opinion | Should Credit-Card Interest Rates Be Capped?",
+      "url": "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe",
+      "storyKey": "creditcard+rates"
     },
     {
       "title": "Ohio State’s Risky Bet on an ‘AI-First’ Education",
       "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
-      "storyKey": "ai+ohio+state"
+      "storyKey": "aifirst+ohiostate"
     },
     {
       "title": "The College Football Playoff Team Backed by Private Equity",
       "url": "https://www.wsj.com/sports/football/utah-utes-playoff-private-equity-6e65aec0",
-      "storyKey": "cfb+equity+private"
+      "storyKey": "cfb+privateequity"
     }
   ],
   "_research": {
@@ -646,6 +646,8 @@
     "2026-12-28": [
       "https://podcasts.apple.com/us/podcast/special-encore-from-market-caution-to-conviction/id1466686717?i=1000809784588&uo=4"
     ],
-    "2026-12-29": []
+    "2026-12-29": [
+      "https://podcasts.apple.com/us/podcast/special-encore-the-tension-between-equities-and-bonds/id1466686717?i=1000809962503&uo=4"
+    ]
   }
 }
