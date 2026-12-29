@@ -1,63 +1,52 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T19:59:55.142747+00:00",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T13:29:43.581355+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "Dollar Strengthens After U.S. Attack on Cuba",
-      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed",
-      "summary": "Dollar strengthens broadly after U.S. military attack on Cuba roils global currency markets.",
-      "storyKey": "cuba+dollar",
+      "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+      "url": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
+      "summary": "Chinese automakers build EVs in Spain to sidestep Europe's tariffs on Chinese-made electric vehicles.",
+      "storyKey": "china+ev+spain",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
-      "url": "https://www.wsj.com/health/healthcare/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-6bd77835",
-      "summary": "UnitedHealth Group makes unsolicited takeover bid for Surgery Partners, a major healthcare M&A move.",
-      "storyKey": "surgerypartners+unitedhealth",
+      "title": "Paid Program: The Stakes for Social Security",
+      "url": "https://partners.wsj.com/aarp/protecting-retirement/why-congress-must-not-cut-social-security/",
+      "summary": "",
+      "storyKey": null,
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | No Social Security Free Ride",
-      "url": "https://www.wsj.com/opinion/no-social-security-free-ride-7b573873",
-      "summary": "Opinion argues against expanding Social Security benefits, framing it as a fiscal policy debate.",
-      "storyKey": "policy+socialsecurity",
+      "title": "Opinion | Democrats’ New $25 Minimum Wage",
+      "url": "https://www.wsj.com/opinion/kamala-harris-25-an-hour-minimum-wage-congress-democrats-4769a448",
+      "summary": "Opinion column criticizes Democrats' proposal for a $25 minimum wage policy.",
+      "storyKey": "democrats+minimum+wage",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "AI’s Impact on Jobs Is Becoming Clearer",
-      "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a",
-      "summary": "Opinion/analysis piece says AI's impact on job losses is becoming clearer and measurable.",
-      "storyKey": "ai+jobs",
+      "title": "Ohio State’s Risky Bet on an ‘AI-First’ Education",
+      "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+      "summary": "Ohio State University takes a risky bet on an \"AI-first\" education model.",
+      "storyKey": "ai+ohio+state",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Massive Pay Cut Behind College Football’s Best Quarterback",
-      "url": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
-      "summary": "College football's best quarterback took a massive pay cut, highlighting shifting NIL economics.",
-      "storyKey": "cfb+qbpay",
+      "title": "The College Football Playoff Team Backed by Private Equity",
+      "url": "https://www.wsj.com/sports/football/utah-utes-playoff-private-equity-6e65aec0",
+      "summary": "A College Football Playoff team is backed by private equity investment, per report.",
+      "storyKey": "cfb+equity+private",
       "source": "WSJ"
     }
   ],
-  "research": [
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "Special Encore: From Market Caution to Conviction",
-      "url": "https://podcasts.apple.com/us/podcast/special-encore-from-market-caution-to-conviction/id1466686717?i=1000809784588&uo=4",
-      "published": "2026-12-28T14:00:00+00:00",
-      "kind": "podcast",
-      "duration": "6 min",
-      "summary": "Original Release Date: November 30, 2026 After months of uncertainty for investors, our CIO and Chief U.S. Equity Strategist Mike Wilson thinks it's time to shift gears and play offense. Listen to the episode here."
-    }
-  ]
+  "research": []
 }
