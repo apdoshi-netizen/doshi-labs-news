@@ -1,63 +1,52 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T17:14:52.159468+00:00",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T12:48:41.175213+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
-      "url": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
-      "summary": "Chinese carmakers sidestep EU tariffs by building EVs in Spain, reshaping trade and auto-market dynamics.",
-      "storyKey": "china+spain+tariffs",
+      "title": "U.S. 7-Year Treasury Auction Draws Weaker-Than-Expected Demand",
+      "url": "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32",
+      "summary": "Weak demand at 7-year Treasury auction signals investor caution, market-moving bond yield implications.",
+      "storyKey": "auction+treasury",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Paid Program: The Stakes for Social Security",
-      "url": "https://partners.wsj.com/aarp/protecting-retirement/why-congress-must-not-cut-social-security/",
-      "summary": "",
-      "storyKey": null,
+      "title": "Reckitt Benckiser to Pay Up to $425 Million to Settle Baby-Formula Lawsuits",
+      "url": "https://www.wsj.com/business/reckitt-benckiser-to-pay-up-to-425-million-to-settle-baby-formula-lawsuits-5aa06e3f",
+      "summary": "Reckitt Benckiser to pay up to $425 million settling baby-formula lawsuits, a major legal settlement.",
+      "storyKey": "babyformula+reckitt",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Should Credit-Card Interest Rates Be Capped?",
-      "url": "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe",
-      "summary": "Opinion argues over whether to cap credit-card interest rates, weighing consumer protection against credit access.",
-      "storyKey": "creditcard+rates",
+      "title": "Opinion | Break Up the Car-Dealer Cartel",
+      "url": "https://www.wsj.com/opinion/break-up-the-car-dealer-cartel-ec07ca66",
+      "summary": "Opinion argues for breaking up the car-dealer cartel, an economics/business policy argument.",
+      "storyKey": "car+cartel+dealer",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Ohio State’s Risky Bet on an ‘AI-First’ Education",
-      "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
-      "summary": "Ohio State’s “AI-first” education strategy examined as a risky bet reshaping university curriculum.",
-      "storyKey": "aifirst+ohiostate",
+      "title": "Google Says Hackers Stole Code From Two Gemini Models",
+      "url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e",
+      "summary": "Hackers stole code from two Google Gemini AI models, a notable security breach.",
+      "storyKey": "gemini+google+hack",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The College Football Playoff Team Backed by Private Equity",
-      "url": "https://www.wsj.com/sports/football/utah-utes-playoff-private-equity-6e65aec0",
-      "summary": "Private equity backing emerges behind a College Football Playoff team, highlighting sports finance trend.",
-      "storyKey": "cfb+privateequity",
+      "title": "The Quarterback Nightmare Upending the NFL’s Playoff Race",
+      "url": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
+      "summary": "The quarterback crisis is reshaping the NFL's playoff race, the most consequential sports story available.",
+      "storyKey": "nfl+playoff+qb",
       "source": "WSJ"
     }
   ],
-  "research": [
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "Special Encore: The Tension Between Equities and Bonds",
-      "url": "https://podcasts.apple.com/us/podcast/special-encore-the-tension-between-equities-and-bonds/id1466686717?i=1000809962503&uo=4",
-      "published": "2026-12-29T14:00:00+00:00",
-      "kind": "podcast",
-      "duration": "6 min",
-      "summary": "Original Release Date: October 2, 2026 Our Global Head of Fixed Income Research Andrew Sheets examines what rising rates could mean for equity valuations, earnings and investor appetite. Read more insights from Morgan Stanley."
-    }
-  ]
+  "research": []
 }

@@ -1,31 +1,4 @@
 {
-  "2026-12-08": [
-    {
-      "title": "Canada’s Trade Surplus Narrows in October With Drop in Aircraft, Gold Shipments",
-      "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685",
-      "storyKey": null
-    },
-    {
-      "title": "Nvidia Raised Doubts but Bayer Shows Flat Structures Work",
-      "url": "https://www.wsj.com/business/nvidia-raised-doubts-but-bayer-shows-flat-structures-work-b9003f38",
-      "storyKey": null
-    },
-    {
-      "title": "Opinion | Buffett and Huang: The Best and Worst of American Business",
-      "url": "https://www.wsj.com/opinion/the-best-and-worst-of-american-business-6d545b71",
-      "storyKey": null
-    },
-    {
-      "title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It",
-      "url": "https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088",
-      "storyKey": null
-    },
-    {
-      "title": "The Chess Kingpin Accused of Masterminding a $4 Billion Fraud",
-      "url": "https://www.wsj.com/sports/timur-turlov-chess-fide-sec-fraud-4b0f94f2",
-      "storyKey": null
-    }
-  ],
   "2026-12-09": [
     {
       "title": "Fed Hikes Rates Again and Signals More Increases Are Likely",
@@ -588,8 +561,34 @@
       "storyKey": "cfb+privateequity"
     }
   ],
+  "2026-12-30": [
+    {
+      "title": "U.S. 7-Year Treasury Auction Draws Weaker-Than-Expected Demand",
+      "url": "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32",
+      "storyKey": "auction+treasury"
+    },
+    {
+      "title": "Reckitt Benckiser to Pay Up to $425 Million to Settle Baby-Formula Lawsuits",
+      "url": "https://www.wsj.com/business/reckitt-benckiser-to-pay-up-to-425-million-to-settle-baby-formula-lawsuits-5aa06e3f",
+      "storyKey": "babyformula+reckitt"
+    },
+    {
+      "title": "Opinion | Break Up the Car-Dealer Cartel",
+      "url": "https://www.wsj.com/opinion/break-up-the-car-dealer-cartel-ec07ca66",
+      "storyKey": "car+cartel+dealer"
+    },
+    {
+      "title": "Google Says Hackers Stole Code From Two Gemini Models",
+      "url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e",
+      "storyKey": "gemini+google+hack"
+    },
+    {
+      "title": "The Quarterback Nightmare Upending the NFL’s Playoff Race",
+      "url": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
+      "storyKey": "nfl+playoff+qb"
+    }
+  ],
   "_research": {
-    "2026-12-08": [],
     "2026-12-09": [
       "https://podcasts.apple.com/us/podcast/why-scale-matters-more-in-an-uncertain-economy/id948913991?i=1000806495577&uo=4",
       "https://podcasts.apple.com/us/podcast/microsofts-amy-hood-on-making-ai-spending-count/id1373320104?i=1000806454287&uo=4",
@@ -648,6 +647,7 @@
     ],
     "2026-12-29": [
       "https://podcasts.apple.com/us/podcast/special-encore-the-tension-between-equities-and-bonds/id1466686717?i=1000809962503&uo=4"
-    ]
+    ],
+    "2026-12-30": []
   }
 }
