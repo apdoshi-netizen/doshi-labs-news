@@ -1,32 +1,32 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:48:41.175213+00:00",
+  "generatedAt": "2026-12-30T16:59:17.942605+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
       "title": "U.S. 7-Year Treasury Auction Draws Weaker-Than-Expected Demand",
       "url": "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32",
-      "summary": "Weak demand at 7-year Treasury auction signals investor caution, market-moving bond yield implications.",
+      "summary": "7-year Treasury auction showed weaker-than-expected demand, signaling investor caution ahead of key Fed decisions.",
       "storyKey": "auction+treasury",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Reckitt Benckiser to Pay Up to $425 Million to Settle Baby-Formula Lawsuits",
-      "url": "https://www.wsj.com/business/reckitt-benckiser-to-pay-up-to-425-million-to-settle-baby-formula-lawsuits-5aa06e3f",
-      "summary": "Reckitt Benckiser to pay up to $425 million settling baby-formula lawsuits, a major legal settlement.",
-      "storyKey": "babyformula+reckitt",
+      "title": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center",
+      "url": "https://www.wsj.com/business/energy-oil/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center-1b0070d2",
+      "summary": "NRG Energy plans a $3.2 billion gas plant to power a hyperscaler's data center.",
+      "storyKey": "hyperscaler+nrg",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Break Up the Car-Dealer Cartel",
-      "url": "https://www.wsj.com/opinion/break-up-the-car-dealer-cartel-ec07ca66",
-      "summary": "Opinion argues for breaking up the car-dealer cartel, an economics/business policy argument.",
-      "storyKey": "car+cartel+dealer",
+      "title": "Opinion | Why Gov. Wes Moore Rejects a Federal Tax Credit",
+      "url": "https://www.wsj.com/opinion/why-gov-wes-moore-rejects-a-federal-tax-credit-78327f65",
+      "summary": "Maryland Gov. Wes Moore explains why he rejects a federal tax credit in this opinion piece.",
+      "storyKey": "moore+taxcredit",
       "source": "WSJ"
     },
     {
@@ -34,7 +34,7 @@
       "label": "Tech",
       "title": "Google Says Hackers Stole Code From Two Gemini Models",
       "url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e",
-      "summary": "Hackers stole code from two Google Gemini AI models, a notable security breach.",
+      "summary": "Google says hackers stole code from two of its Gemini AI models, raising security concerns.",
       "storyKey": "gemini+google+hack",
       "source": "WSJ"
     },
@@ -43,10 +43,21 @@
       "label": "Sports",
       "title": "The Quarterback Nightmare Upending the NFL’s Playoff Race",
       "url": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
-      "summary": "The quarterback crisis is reshaping the NFL's playoff race, the most consequential sports story available.",
-      "storyKey": "nfl+playoff+qb",
+      "summary": "The quarterback shortage crisis is upending several teams' NFL playoff chances this season.",
+      "storyKey": "nfl+playoffs",
       "source": "WSJ"
     }
   ],
-  "research": []
+  "research": [
+    {
+      "firm": "Morgan Stanley",
+      "show": "Thoughts on the Market",
+      "title": "Special Encore: Midterms Could Delay the AI Buildout, Not Derail It",
+      "url": "https://podcasts.apple.com/us/podcast/special-encore-midterms-could-delay-the-ai-buildout/id1466686717?i=1000810123990&uo=4",
+      "published": "2026-12-30T14:00:00+00:00",
+      "kind": "podcast",
+      "duration": "5 min",
+      "summary": "Original Release Date: November 11, 2026 Concerns over electricity bills and water use are turning into political action. Our Head of Public Policy Research Ariana Salvatore breaks down what the midterms mean for the data center pipeline, hyperscaler CapEx and investors. Read more insights from Morgan Stanley."
+    }
+  ]
 }

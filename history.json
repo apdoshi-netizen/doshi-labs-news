@@ -568,14 +568,14 @@
       "storyKey": "auction+treasury"
     },
     {
-      "title": "Reckitt Benckiser to Pay Up to $425 Million to Settle Baby-Formula Lawsuits",
-      "url": "https://www.wsj.com/business/reckitt-benckiser-to-pay-up-to-425-million-to-settle-baby-formula-lawsuits-5aa06e3f",
-      "storyKey": "babyformula+reckitt"
+      "title": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center",
+      "url": "https://www.wsj.com/business/energy-oil/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center-1b0070d2",
+      "storyKey": "hyperscaler+nrg"
     },
     {
-      "title": "Opinion | Break Up the Car-Dealer Cartel",
-      "url": "https://www.wsj.com/opinion/break-up-the-car-dealer-cartel-ec07ca66",
-      "storyKey": "car+cartel+dealer"
+      "title": "Opinion | Why Gov. Wes Moore Rejects a Federal Tax Credit",
+      "url": "https://www.wsj.com/opinion/why-gov-wes-moore-rejects-a-federal-tax-credit-78327f65",
+      "storyKey": "moore+taxcredit"
     },
     {
       "title": "Google Says Hackers Stole Code From Two Gemini Models",
@@ -585,7 +585,7 @@
     {
       "title": "The Quarterback Nightmare Upending the NFL’s Playoff Race",
       "url": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
-      "storyKey": "nfl+playoff+qb"
+      "storyKey": "nfl+playoffs"
     }
   ],
   "_research": {
@@ -648,6 +648,8 @@
     "2026-12-29": [
       "https://podcasts.apple.com/us/podcast/special-encore-the-tension-between-equities-and-bonds/id1466686717?i=1000809962503&uo=4"
     ],
-    "2026-12-30": []
+    "2026-12-30": [
+      "https://podcasts.apple.com/us/podcast/special-encore-midterms-could-delay-the-ai-buildout/id1466686717?i=1000810123990&uo=4"
+    ]
   }
 }
