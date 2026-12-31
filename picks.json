@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T13:04:17.465750+00:00",
+  "generatedAt": "2026-12-31T17:10:13.843875+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
       "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
       "url": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
-      "summary": "Fed officials worried this month that inflation progress has stalled, signaling policy caution.",
-      "storyKey": "fed+inflation+stall",
+      "summary": "Fed officials this month expressed worry that inflation progress has stalled, per minutes.",
+      "storyKey": "fed+inflation",
       "source": "WSJ"
     },
     {
@@ -23,28 +23,28 @@
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | The End of the Bangladesh Miracle",
-      "url": "https://www.wsj.com/opinion/the-end-of-the-bangladesh-miracle-7f3bef2a",
-      "summary": "Opinion argues the \"Bangladesh Miracle\" economic growth story is now ending.",
-      "storyKey": "bangladesh+economy",
+      "title": "Opinion | Chicago’s Lesson in Socialism",
+      "url": "https://www.wsj.com/opinion/chicago-city-council-budget-taxes-ecea4473",
+      "summary": "Opinion column examines Chicago's experience as a cautionary lesson about socialist policy.",
+      "storyKey": "chicago+socialism",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
-      "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
-      "summary": "U.S. urges faster shift from older encryption after AI uncovered security flaws.",
-      "storyKey": "ai+encryption",
+      "title": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans",
+      "url": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df",
+      "summary": "Meta's AI chief faces backlash over remarks disparaging humans, raising scrutiny of AI leadership.",
+      "storyKey": "ai+chief+meta",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Undersized Quarterback Who Led Utah to Its First Ever CFP Win",
-      "url": "https://www.wsj.com/sports/football/utah-devon-dampier-miami-college-football-playoff-707fc9fe",
-      "summary": "Undersized quarterback led Utah to its first-ever College Football Playoff win.",
-      "storyKey": "cfp+utah",
+      "title": "The Bill Belichick NFL Coaching Debate Gets a Noisy Revival",
+      "url": "https://www.wsj.com/sports/football/bill-belichick-nfl-coaching-debate-cowboys-81a15b78",
+      "summary": "Bill Belichick's NFL coaching prospects spark renewed, noisy debate among analysts and fans.",
+      "storyKey": "belichick+coaching",
       "source": "WSJ"
     }
   ],
