@@ -1,63 +1,52 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T16:59:17.942605+00:00",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T13:04:17.465750+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "U.S. 7-Year Treasury Auction Draws Weaker-Than-Expected Demand",
-      "url": "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32",
-      "summary": "7-year Treasury auction showed weaker-than-expected demand, signaling investor caution ahead of key Fed decisions.",
-      "storyKey": "auction+treasury",
+      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+      "url": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
+      "summary": "Fed officials worried this month that inflation progress has stalled, signaling policy caution.",
+      "storyKey": "fed+inflation+stall",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center",
-      "url": "https://www.wsj.com/business/energy-oil/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center-1b0070d2",
-      "summary": "NRG Energy plans a $3.2 billion gas plant to power a hyperscaler's data center.",
-      "storyKey": "hyperscaler+nrg",
+      "title": "Oura Removes Pricing, Size from IPO Filing",
+      "url": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc",
+      "summary": "Oura removed pricing and size details from its IPO filing ahead of planned offering.",
+      "storyKey": "ipo+oura",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Why Gov. Wes Moore Rejects a Federal Tax Credit",
-      "url": "https://www.wsj.com/opinion/why-gov-wes-moore-rejects-a-federal-tax-credit-78327f65",
-      "summary": "Maryland Gov. Wes Moore explains why he rejects a federal tax credit in this opinion piece.",
-      "storyKey": "moore+taxcredit",
+      "title": "Opinion | The End of the Bangladesh Miracle",
+      "url": "https://www.wsj.com/opinion/the-end-of-the-bangladesh-miracle-7f3bef2a",
+      "summary": "Opinion argues the \"Bangladesh Miracle\" economic growth story is now ending.",
+      "storyKey": "bangladesh+economy",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Google Says Hackers Stole Code From Two Gemini Models",
-      "url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e",
-      "summary": "Google says hackers stole code from two of its Gemini AI models, raising security concerns.",
-      "storyKey": "gemini+google+hack",
+      "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+      "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
+      "summary": "U.S. urges faster shift from older encryption after AI uncovered security flaws.",
+      "storyKey": "ai+encryption",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "The Quarterback Nightmare Upending the NFL’s Playoff Race",
-      "url": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
-      "summary": "The quarterback shortage crisis is upending several teams' NFL playoff chances this season.",
-      "storyKey": "nfl+playoffs",
+      "title": "The Undersized Quarterback Who Led Utah to Its First Ever CFP Win",
+      "url": "https://www.wsj.com/sports/football/utah-devon-dampier-miami-college-football-playoff-707fc9fe",
+      "summary": "Undersized quarterback led Utah to its first-ever College Football Playoff win.",
+      "storyKey": "cfp+utah",
       "source": "WSJ"
     }
   ],
-  "research": [
-    {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "Special Encore: Midterms Could Delay the AI Buildout, Not Derail It",
-      "url": "https://podcasts.apple.com/us/podcast/special-encore-midterms-could-delay-the-ai-buildout/id1466686717?i=1000810123990&uo=4",
-      "published": "2026-12-30T14:00:00+00:00",
-      "kind": "podcast",
-      "duration": "5 min",
-      "summary": "Original Release Date: November 11, 2026 Concerns over electricity bills and water use are turning into political action. Our Head of Public Policy Research Ariana Salvatore breaks down what the midterms mean for the data center pipeline, hyperscaler CapEx and investors. Read more insights from Morgan Stanley."
-    }
-  ]
+  "research": []
 }

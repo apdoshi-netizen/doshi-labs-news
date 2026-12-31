@@ -1,31 +1,4 @@
 {
-  "2026-12-09": [
-    {
-      "title": "Fed Hikes Rates Again and Signals More Increases Are Likely",
-      "url": "https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b",
-      "storyKey": "centralbanks+fed"
-    },
-    {
-      "title": "Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push",
-      "url": "https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37",
-      "storyKey": "modexus+samsung"
-    },
-    {
-      "title": "Opinion | The Working Man’s Interest Rate Hike",
-      "url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-interest-rates-081b2e5a",
-      "storyKey": "fed+ratehike+workers"
-    },
-    {
-      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-      "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
-      "storyKey": "anthropic+competition+openai"
-    },
-    {
-      "title": "The Transformation That Saved the Steelers’ Season From Aaron Rodgers",
-      "url": "https://www.wsj.com/sports/football/pittsburgh-steelers-aaron-rodgers-mason-rudolph-fc5ce098",
-      "storyKey": "rodgers+steelers"
-    }
-  ],
   "2026-12-10": [
     {
       "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
@@ -588,13 +561,34 @@
       "storyKey": "nfl+playoffs"
     }
   ],
+  "2026-12-31": [
+    {
+      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+      "url": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
+      "storyKey": "fed+inflation+stall"
+    },
+    {
+      "title": "Oura Removes Pricing, Size from IPO Filing",
+      "url": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc",
+      "storyKey": "ipo+oura"
+    },
+    {
+      "title": "Opinion | The End of the Bangladesh Miracle",
+      "url": "https://www.wsj.com/opinion/the-end-of-the-bangladesh-miracle-7f3bef2a",
+      "storyKey": "bangladesh+economy"
+    },
+    {
+      "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+      "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
+      "storyKey": "ai+encryption"
+    },
+    {
+      "title": "The Undersized Quarterback Who Led Utah to Its First Ever CFP Win",
+      "url": "https://www.wsj.com/sports/football/utah-devon-dampier-miami-college-football-playoff-707fc9fe",
+      "storyKey": "cfp+utah"
+    }
+  ],
   "_research": {
-    "2026-12-09": [
-      "https://podcasts.apple.com/us/podcast/why-scale-matters-more-in-an-uncertain-economy/id948913991?i=1000806495577&uo=4",
-      "https://podcasts.apple.com/us/podcast/microsofts-amy-hood-on-making-ai-spending-count/id1373320104?i=1000806454287&uo=4",
-      "https://podcasts.apple.com/us/podcast/why-the-market-can-outrun-the-economy/id1466686717?i=1000806637075&uo=4",
-      "https://podcasts.apple.com/us/podcast/the-wages-of-sin-the-enormous-pre-ipo/id1367963156?i=1000806578679&uo=4"
-    ],
     "2026-12-10": [
       "https://podcasts.apple.com/us/podcast/harvey-ceo-winston-weinberg-on-the-future-of/id1373320104?i=1000806837028&uo=4"
     ],
@@ -650,6 +644,7 @@
     ],
     "2026-12-30": [
       "https://podcasts.apple.com/us/podcast/special-encore-midterms-could-delay-the-ai-buildout/id1466686717?i=1000810123990&uo=4"
-    ]
+    ],
+    "2026-12-31": []
   }
 }
