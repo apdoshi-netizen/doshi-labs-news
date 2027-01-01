@@ -1,31 +1,4 @@
 {
-  "2026-12-10": [
-    {
-      "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
-      "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108",
-      "storyKey": null
-    },
-    {
-      "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
-      "url": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987",
-      "storyKey": null
-    },
-    {
-      "title": "Opinion | Healthcare Isn’t a Normal Competitive Market",
-      "url": "https://www.wsj.com/opinion/healthcare-isnt-a-normal-competitive-market-fa48213d",
-      "storyKey": null
-    },
-    {
-      "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
-      "url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679",
-      "storyKey": null
-    },
-    {
-      "title": "How a Salary Cap Would Reshape Major League Baseball, in Charts",
-      "url": "https://www.wsj.com/sports/baseball/mlb-lockout-salary-cap-891d6e57",
-      "storyKey": null
-    }
-  ],
   "2026-12-11": [
     {
       "title": "Inflation Was 3.7% in November, Helped by Falling Gas Prices",
@@ -588,10 +561,34 @@
       "storyKey": "belichick+coaching"
     }
   ],
+  "2027-01-01": [
+    {
+      "title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
+      "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106",
+      "storyKey": "treasury+yield"
+    },
+    {
+      "title": "Exclusive | FAA Inks Deal for Stake in AI Technology Contractor",
+      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+      "storyKey": "ai+contractor+faa"
+    },
+    {
+      "title": "Opinion | Another Wild Week in AI",
+      "url": "https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06",
+      "storyKey": "ai+wildweek"
+    },
+    {
+      "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
+      "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd",
+      "storyKey": "google+meta+tiktok"
+    },
+    {
+      "title": "A Modest Wishlist: What We Would Change About Sports in 2027",
+      "url": "https://www.wsj.com/sports/what-we-would-change-about-sports-in-2027-e03edbc6",
+      "storyKey": "2027+sports+wishlist"
+    }
+  ],
   "_research": {
-    "2026-12-10": [
-      "https://podcasts.apple.com/us/podcast/harvey-ceo-winston-weinberg-on-the-future-of/id1373320104?i=1000806837028&uo=4"
-    ],
     "2026-12-11": [
       "https://podcasts.apple.com/us/podcast/is-the-bond-market-ready-for-more-rate-hikes/id1683802600?i=1000806901867&uo=4",
       "https://podcasts.apple.com/us/podcast/south-koreas-next-act-after-chip-boom/id1466686717?i=1000807060540&uo=4"
@@ -645,6 +642,9 @@
     "2026-12-30": [
       "https://podcasts.apple.com/us/podcast/special-encore-midterms-could-delay-the-ai-buildout/id1466686717?i=1000810123990&uo=4"
     ],
-    "2026-12-31": []
+    "2026-12-31": [],
+    "2027-01-01": [
+      "https://podcasts.apple.com/us/podcast/special-encore-the-feds-path-to-more-hikes/id1466686717?i=1000810290458&uo=4"
+    ]
   }
 }
