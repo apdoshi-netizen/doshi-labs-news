@@ -1,13 +1,13 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T13:38:02.410267+00:00",
+  "generatedAt": "2027-01-01T17:22:50.632590+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
       "title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
       "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106",
-      "summary": "US 10-year Treasury yield closed 2026 above 5%, signaling broad bond market tightening.",
+      "summary": "10-year Treasury yield closed 2026 above 5%, signaling persistent rate pressure across markets.",
       "storyKey": "treasury+yield",
       "source": "WSJ"
     },
@@ -16,7 +16,7 @@
       "label": "Micro",
       "title": "Exclusive | FAA Inks Deal for Stake in AI Technology Contractor",
       "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
-      "summary": "FAA struck exclusive deal for a stake in an AI technology contractor.",
+      "summary": "FAA signs deal taking a stake in an AI technology contractor, a notable public-private tech tie-up.",
       "storyKey": "ai+contractor+faa",
       "source": "WSJ"
     },
@@ -25,7 +25,7 @@
       "label": "Op-Ed",
       "title": "Opinion | Another Wild Week in AI",
       "url": "https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06",
-      "summary": "Opinion column reflects on another turbulent week for AI markets and industry.",
+      "summary": "Opinion piece reflects on another turbulent week in the AI industry amid rapid developments.",
       "storyKey": "ai+wildweek",
       "source": "WSJ"
     },
@@ -34,7 +34,7 @@
       "label": "Tech",
       "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
       "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd",
-      "summary": "Meta, Google and TikTok lost bid to block California's child social-media law.",
+      "summary": "Meta, Google and TikTok lose bid to block California’s child social-media regulation law.",
       "storyKey": "google+meta+tiktok",
       "source": "WSJ"
     },
@@ -43,21 +43,21 @@
       "label": "Sports",
       "title": "A Modest Wishlist: What We Would Change About Sports in 2027",
       "url": "https://www.wsj.com/sports/what-we-would-change-about-sports-in-2027-e03edbc6",
-      "summary": "Opinion piece outlines wishlist of changes fans want for sports in 2027.",
-      "storyKey": "2027+sports+wishlist",
+      "summary": "Column outlines wishlist of changes desired for sports industry entering 2027.",
+      "storyKey": "sports+wishlist",
       "source": "WSJ"
     }
   ],
   "research": [
     {
-      "firm": "Morgan Stanley",
-      "show": "Thoughts on the Market",
-      "title": "Special Encore: The Fed's Path to More Hikes",
-      "url": "https://podcasts.apple.com/us/podcast/special-encore-the-feds-path-to-more-hikes/id1466686717?i=1000810290458&uo=4",
-      "published": "2026-12-31T14:00:00+00:00",
+      "firm": "J.P. Morgan",
+      "show": "Eye on the Market",
+      "title": "Eye on the Market Outlook 2027: One Trick Pony",
+      "url": "https://podcasts.apple.com/us/podcast/eye-on-the-market-outlook-2027-one-trick-pony/id1367963156?i=1000810434776&uo=4",
+      "published": "2027-01-01T13:33:11+00:00",
       "kind": "podcast",
-      "duration": "12 min",
-      "summary": "Original Release Date: December 10, 2026 November inflation data came in as expected a day after the Fed raised interest rates and signaled more hikes in 2027. Our Global Head of Macro Strategy Matthew Hornbach and Chief U.S. Economist Michael Gapen discuss what the Fed’s decision and the inflation figures could mean for markets. Read more insights from Morgan Stanley."
+      "duration": "40 min",
+      "summary": "While the AI trade should deliver better returns than in 2026, the time has come for investors over-exposed to the One Trick Pony of AI to diversify into other sectors such as healthcare, supply chain resilience and industrials."
     }
   ]
 }
