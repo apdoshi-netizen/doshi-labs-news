@@ -1,31 +1,4 @@
 {
-  "2026-12-11": [
-    {
-      "title": "Inflation Was 3.7% in November, Helped by Falling Gas Prices",
-      "url": "https://www.wsj.com/economy/cpi-inflation-report-november-2026-6e5b4cf9",
-      "storyKey": "cpi+data+inflation"
-    },
-    {
-      "title": "Exclusive | Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
-      "url": "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027",
-      "storyKey": null
-    },
-    {
-      "title": "Opinion | Does Anyone in Washington Want to Avoid a Debt Crisis?",
-      "url": "https://www.wsj.com/opinion/does-anyone-in-washington-want-to-avoid-a-debt-crisis-49f31d3b",
-      "storyKey": "crisis+debt+washington"
-    },
-    {
-      "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "storyKey": "financials+openai"
-    },
-    {
-      "title": "The Rigged Fights at the Center of the UFC Fixing Scandal",
-      "url": "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f",
-      "storyKey": "fixing+scandal+ufc"
-    }
-  ],
   "2026-12-12": [
     {
       "title": "Gold Dipped After Fed Decision",
@@ -588,11 +561,34 @@
       "storyKey": "sports+wishlist"
     }
   ],
+  "2027-01-02": [
+    {
+      "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
+      "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754",
+      "storyKey": "canada+tariff+trump"
+    },
+    {
+      "title": "Getty Images Expects to Emerge From Bankruptcy Soon",
+      "url": "https://www.wsj.com/business/getty-images-expects-to-emerge-from-bankruptcy-soon-6cc507e3",
+      "storyKey": "bankruptcy+getty"
+    },
+    {
+      "title": "Opinion | How ObamaCare Became a Subsidy for the Wealthy",
+      "url": "https://www.wsj.com/opinion/how-obamacare-became-a-subsidy-for-the-wealthy-ec452ed0",
+      "storyKey": "obamacare+subsidy"
+    },
+    {
+      "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+      "url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
+      "storyKey": "ai+lawfirms"
+    },
+    {
+      "title": "He Was a Zero-Star Recruit. Now He’s Notre Dame’s Biggest Gamebreaker.",
+      "url": "https://www.wsj.com/sports/football/jordan-faison-notre-dame-college-football-playoff-d381bffa",
+      "storyKey": "dame+notre+recruit"
+    }
+  ],
   "_research": {
-    "2026-12-11": [
-      "https://podcasts.apple.com/us/podcast/is-the-bond-market-ready-for-more-rate-hikes/id1683802600?i=1000806901867&uo=4",
-      "https://podcasts.apple.com/us/podcast/south-koreas-next-act-after-chip-boom/id1466686717?i=1000807060540&uo=4"
-    ],
     "2026-12-12": [],
     "2026-12-13": [],
     "2026-12-14": [],
@@ -645,6 +641,7 @@
     "2026-12-31": [],
     "2027-01-01": [
       "https://podcasts.apple.com/us/podcast/eye-on-the-market-outlook-2027-one-trick-pony/id1367963156?i=1000810434776&uo=4"
-    ]
+    ],
+    "2027-01-02": []
   }
 }

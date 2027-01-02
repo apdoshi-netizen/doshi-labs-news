@@ -1,63 +1,52 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T17:22:50.632590+00:00",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T12:11:25.141898+00:00",
   "picks": [
     {
       "slot": "Macro",
       "label": "Macro",
-      "title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
-      "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106",
-      "summary": "10-year Treasury yield closed 2026 above 5%, signaling persistent rate pressure across markets.",
-      "storyKey": "treasury+yield",
+      "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
+      "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754",
+      "summary": "Trump's auto-tariff hike sets up further trade talks with Canada, per fresh WSJ report.",
+      "storyKey": "canada+tariff+trump",
       "source": "WSJ"
     },
     {
       "slot": "Industry / Company / Transaction",
       "label": "Micro",
-      "title": "Exclusive | FAA Inks Deal for Stake in AI Technology Contractor",
-      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
-      "summary": "FAA signs deal taking a stake in an AI technology contractor, a notable public-private tech tie-up.",
-      "storyKey": "ai+contractor+faa",
+      "title": "Getty Images Expects to Emerge From Bankruptcy Soon",
+      "url": "https://www.wsj.com/business/getty-images-expects-to-emerge-from-bankruptcy-soon-6cc507e3",
+      "summary": "Getty Images expected to emerge from bankruptcy soon, signaling resolution of financial restructuring.",
+      "storyKey": "bankruptcy+getty",
       "source": "WSJ"
     },
     {
       "slot": "Op-Ed",
       "label": "Op-Ed",
-      "title": "Opinion | Another Wild Week in AI",
-      "url": "https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06",
-      "summary": "Opinion piece reflects on another turbulent week in the AI industry amid rapid developments.",
-      "storyKey": "ai+wildweek",
+      "title": "Opinion | How ObamaCare Became a Subsidy for the Wealthy",
+      "url": "https://www.wsj.com/opinion/how-obamacare-became-a-subsidy-for-the-wealthy-ec452ed0",
+      "summary": "Opinion argues ObamaCare evolved into a subsidy benefiting wealthier Americans rather than the poor.",
+      "storyKey": "obamacare+subsidy",
       "source": "WSJ"
     },
     {
       "slot": "Tech",
       "label": "Tech",
-      "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
-      "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd",
-      "summary": "Meta, Google and TikTok lose bid to block California’s child social-media regulation law.",
-      "storyKey": "google+meta+tiktok",
+      "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+      "url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
+      "summary": "Law firms anticipated an AI-driven downturn but instead experienced a business boom, WSJ reports.",
+      "storyKey": "ai+lawfirms",
       "source": "WSJ"
     },
     {
       "slot": "Sports",
       "label": "Sports",
-      "title": "A Modest Wishlist: What We Would Change About Sports in 2027",
-      "url": "https://www.wsj.com/sports/what-we-would-change-about-sports-in-2027-e03edbc6",
-      "summary": "Column outlines wishlist of changes desired for sports industry entering 2027.",
-      "storyKey": "sports+wishlist",
+      "title": "He Was a Zero-Star Recruit. Now He’s Notre Dame’s Biggest Gamebreaker.",
+      "url": "https://www.wsj.com/sports/football/jordan-faison-notre-dame-college-football-playoff-d381bffa",
+      "summary": "Zero-star recruit becomes Notre Dame's standout gamebreaker, per fresh WSJ sports feature.",
+      "storyKey": "dame+notre+recruit",
       "source": "WSJ"
     }
   ],
-  "research": [
-    {
-      "firm": "J.P. Morgan",
-      "show": "Eye on the Market",
-      "title": "Eye on the Market Outlook 2027: One Trick Pony",
-      "url": "https://podcasts.apple.com/us/podcast/eye-on-the-market-outlook-2027-one-trick-pony/id1367963156?i=1000810434776&uo=4",
-      "published": "2027-01-01T13:33:11+00:00",
-      "kind": "podcast",
-      "duration": "40 min",
-      "summary": "While the AI trade should deliver better returns than in 2026, the time has come for investors over-exposed to the One Trick Pony of AI to diversify into other sectors such as healthcare, supply chain resilience and industrials."
-    }
-  ]
+  "research": []
 }
